@@ -1,0 +1,45 @@
+@import '@/styles';
+
+.console-title--wrapper {
+  width: 100%;
+  margin: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+
+  &:first-child {
+    margin-left: 0;
+  }
+
+  &:last-child {
+    margin-right: 0;
+  }
+
+  h3 {
+    font-family: $default-font-family;
+    font-size: $h3-desktop;
+    text-align: center;
+  }
+
+  &__selected {
+    h3 {
+      text-decoration: underline;
+      font-weight: bold;
+    }
+
+    .img--wrapper {
+      transform: scale(1.1);
+    }
+  }
+
+  .img--wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 100%;
+    height: 50%;
+    transition: transform 0.3s ease-in-out;
+  }
+}

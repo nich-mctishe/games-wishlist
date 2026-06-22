@@ -1,0 +1,29 @@
+@import '@/styles';
+
+.game-item--wrapper {
+  display: inline-block;
+  width: 50%;
+
+  h3 {
+    font-family: $default-font-family;
+    font-size: $h3-desktop;
+    font-weight: bold;
+    text-align: left;
+  }
+}
+
+.game-item--meta {
+  display: inline-block;
+  width: 100%;
+
+  p {
+    display: inline-block;
+    margin: 0.5rem 1rem 0 0;
+  }
+
+}
+
+.game-item--additional {
+  min-height: 30px;
+  margin-top: 1rem;
+}

@@ -1,0 +1,639 @@
+{
+  "consoles": [
+    {
+      "name": "Nintendo Switch",
+      "slug": "nintendo-switch",
+      "owned": false
+    },
+    {
+      "name": "PlayStation 4",
+      "slug": "ps4",
+      "owned": true
+    },
+    {
+      "name": "Xbox Series X",
+      "slug": "xbox-series-x",
+      "owned": false
+    },
+    {
+      "name": "PlayStation 5",
+      "slug": "ps5",
+      "owned": false
+    },
+    {
+      "name": "Mac",
+      "slug": "mac",
+      "owned": true
+    },
+    {
+      "name": "Android",
+      "slug": "android",
+      "owned": true
+    }
+  ],
+  "games": [
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "slug": "the-legend-of-zelda-breath-of-the-wild",
+      "consoles": [
+        "nintendo-switch"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "The Last of Us Part II",
+      "slug": "the-last-of-us-part-2",
+      "consoles": [
+        "ps4",
+        "ps5"
+      ],
+      "owned": false,
+      "played": true
+    },
+    {
+      "name": "Halo Infinite",
+      "slug": "halo-infinite",
+      "consoles": [
+        "xbox-series-x"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "slug": "cyberpunk-2077",
+      "consoles": [
+        "ps4",
+        "xbox-series-x"
+      ],
+      "owned": true,
+      "ownedOn": [
+        "ps4"
+      ],
+      "played": false
+    },
+    {
+      "name": "Horizon: Forbidden West",
+      "slug": "horizon-forbidden-west",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Final Fantasy 7 Rebirth",
+      "slug": "final-fantasy-7-rebirth",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Satisfactory",
+      "slug": "satisfactory",
+      "consoles": [
+        "mac"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Manor Lords",
+      "slug": "manor-lords",
+      "consoles": [
+        "xbox-series-x",
+        "mac"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Silent Hill",
+      "slug": "silent-hill",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Silent Hill 2",
+      "slug": "silent-hill-2",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Resident Evil",
+      "slug": "resident-evil",
+      "consoles": [
+        "ps4"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Resident Evil 2",
+      "slug": "resident-evil-2",
+      "consoles": [
+        "ps4"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "The Legend of Zelda: Echoes of Wisdom",
+      "slug": "the-legend-of-zelda-echoes-of-wisdom",
+      "consoles": [
+        "nintendo-switch"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild 2",
+      "slug": "the-legend-of-zelda-breath-of-the-wild-2",
+      "consoles": [
+        "nintendo-switch"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "The Legend of Zelda: Links Awakening",
+      "slug": "the-legend-of-zelda-links-awakening",
+      "consoles": [
+        "nintendo-switch"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Star Wars Outlaws",
+      "slug": "star-wars-outlaws",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Gran Turismo 7",
+      "slug": "gran-turismo-7",
+      "consoles": [
+        "ps4",
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Starfield",
+      "slug": "starfield",
+      "consoles": [
+        "xbox-series-x"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Company of Heroes 3",
+      "slug": "company-of-heroes-3",
+      "consoles": [
+        "mac",
+        "xbox-series-x"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Watch Dogs Legion",
+      "slug": "watch-dogs-legion",
+      "consoles": [
+        "ps4"
+      ],
+      "owned": true,
+      "ownedOn": [
+        "ps4"
+      ],
+      "played": false
+    },
+    {
+      "name": "Crusader Kings 3",
+      "slug": "crusader-kings-3",
+      "consoles": [
+        "mac",
+        "xbox-series-x",
+        "ps5"
+      ],
+      "owned": true,
+      "ownedOn": [
+        "mac"
+      ],
+      "played": false
+    },
+    {
+      "name": "Civilisation 6",
+      "slug": "civilisation-6",
+      "consoles": [
+        "mac",
+        "android",
+        "xbox-series-x"
+      ],
+      "owned": true,
+      "ownedOn": [
+        "mac"
+      ],
+      "played": false
+    },
+    {
+      "name": "Civilisation 7",
+      "slug": "civilisation-7",
+      "consoles": [
+        "mac"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Victoria 3",
+      "slug": "victoria-3",
+      "consoles": [
+        "mac"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Annno 1800\\",
+      "slug": "anno-1800",
+      "consoles": [
+        "mac"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "GTA 6",
+      "slug": "gta-6",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Intergalactic",
+      "slug": "intergalactic",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Ghost of Shushima",
+      "slug": "ghost-of-shushima",
+      "consoles": [
+        "ps4",
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Final Fantasy 16",
+      "slug": "final-fantasy-16",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Final Fantasy 15",
+      "slug": "final-fantasy-15",
+      "consoles": [
+        "ps4",
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Stray",
+      "slug": "stray",
+      "consoles": [
+        "ps4",
+        "ps5",
+        "xbox-series-x"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Far Cry 6",
+      "slug": "far-cry-6",
+      "consoles": [
+        "ps4",
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Hogwarts Legacy",
+      "slug": "hogwarts-legacy",
+      "consoles": [
+        "nintendo-switch",
+        "xbox-series-x",
+        "ps4",
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Elden Ring",
+      "slug": "elden-ring",
+      "consoles": [
+        "ps4",
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Kingdom Come: Deliverance",
+      "slug": "kingdom-come-deliverance",
+      "consoles": [
+        "ps4"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Sudden Strike 4",
+      "slug": "sudden-strike-4",
+      "consoles": [
+        "mac",
+        "ps4"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "The Settlers: New Allies",
+      "slug": "the-settlers-new-allies",
+      "consoles": [
+        "mac",
+        "ps4"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Cities Skylines 2",
+      "slug": "cities-skylines-2",
+      "consoles": [
+        "mac"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "God of War",
+      "slug": "god-of-war",
+      "consoles": [
+        "ps4"
+      ],
+      "owned": true,
+      "ownedOn": [
+        "ps4"
+      ],
+      "played": false
+    },
+    {
+      "name": "Black Myth: Wukong",
+      "slug": "black-myth-wukong",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Star Trek: Resurgence",
+      "slug": "star-trek-resurgence",
+      "consoles": [
+        "ps4",
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Alien Isolation",
+      "slug": "alien-isolation",
+      "consoles": [
+        "ps4",
+        "ps5",
+        "android",
+        "mac"
+      ],
+      "owned": true,
+      "ownedOn": [
+        "mac"
+      ],
+      "played": false
+    },
+    {
+      "name": "Gas Station Simulator",
+      "slug": "gas-station-simulator",
+      "consoles": [
+        "mac",
+        "ps4"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Gangs of Sherwood",
+      "slug": "gangs-of-sherwood",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Skull & Bones",
+      "slug": "skull-and-bones",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Outer Wilds",
+      "slug": "outer-wilds",
+      "consoles": [
+        "ps4",
+        "ps5",
+        "nintendo-switch"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Riders Republic",
+      "slug": "riders-republic",
+      "consoles": [
+        "ps4",
+        "ps5",
+        "xbox-series-x"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Death Stranding",
+      "slug": "death-stranding",
+      "consoles": [
+        "ps4",
+        "ps5",
+        "xbox-series-x"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Death Stranding 2",
+      "slug": "death-stranding-2",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Ghost of Yotai",
+      "slug": "ghost-of-yotai",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Resident Evil Village",
+      "slug": "resident-evil-village",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "The Precinct",
+      "slug": "the-precinct",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Pacific Drive",
+      "slug": "pacific-drive",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "It takes two",
+      "slug": "it-takes-two",
+      "consoles": [
+        "ps4",
+        "nintendo-switch",
+        "xbox-series-x"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "The Oregon Trail",
+      "slug": "the-oregon-trail",
+      "consoles": [
+        "nintendo-switch"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "What Remains of Edith Finch",
+      "slug": "what-remains-of-edith-finch",
+      "consoles": [
+        "ps4",
+        "nintendo-switch"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Pokemon: Scarlet and Violet",
+      "slug": "pokemon-scarlet-and-violet",
+      "consoles": [
+        "nintendo-switch"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Forza Horizon 5",
+      "slug": "forza-horizon-5",
+      "consoles": [
+        "xbox-series-x"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Radio Commander",
+      "slug": "radio-commander",
+      "consoles": [
+        "mac",
+        "ps4",
+        "nintendo-switch"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Radio Commander: Pacific",
+      "slug": "radio-commander-pacific",
+      "consoles": [
+        "ps5"
+      ],
+      "owned": false,
+      "played": false
+    },
+    {
+      "name": "Mario Kart 8",
+      "slug": "mario-kart-8",
+      "consoles": [
+        "nintendo-switch"
+      ],
+      "owned": false,
+      "played": false
+    }
+  ]
+}
