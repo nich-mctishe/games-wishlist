@@ -1,0 +1,26 @@
+import { pickBestIgdbMatch } from '../lib/pick-best-igdb-match'
+import type { ArtManifestEntry } from '../types/art-manifest-entry'
+import type { Game } from '../types/game'
+import type { IgdbClient } from '../types/igdb-client'
+
+export async function resolveCoverForGame(
+  game: Game,
+  overrideId: number | undefined,
+  client: Pick<IgdbClient, 'searchByName' | 'findById'>
+): Promise<ArtManifestEntry | undefined> {
+  if (overrideId !== undefined) {
+    const [chosen] = (await client.findById(overrideId))
+      .filter(({ cover }) => cover)
+
+    return chosen
+      ? {
+        igdbId: chosen.id,
+        igdbName: chosen.name,
+        imageId: chosen.cover!.image_id,
+        matchKind: 'override',
+      }
+      : undefined
+  }
+
+  return pickBestIgdbMatch(game.name, await client.searchByName(game.name))
+}

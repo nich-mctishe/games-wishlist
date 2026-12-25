@@ -1,0 +1,8 @@
+# Maps a game slug to the IGDB game id whose cover should be used.
+#
+# Cover art is matched automatically by title. When the sync report lists a
+# game as "closest" (not exact) or "not found", look the game up on igdb.com,
+# add `slug: <id>` below, then run:  yarn art:fetch --refresh <slug>
+#
+# Example:
+#   civilisation-6: 1234
