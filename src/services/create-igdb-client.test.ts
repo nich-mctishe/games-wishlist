@@ -45,6 +45,19 @@ describe('Testing createIgdbClient settings fetchJsonImplementation', () => {
       })
     })
 
+    describe('When several games are found by id', () => {
+      it('Then it should send one query listing every id', async () => {
+        const client = createIgdbClient(buildIgdbSettings(), fetchJson)
+
+        await client.findByIds([4, 5, 6])
+
+        const [, options] = fetchJson.mock.calls.at(-1) as unknown as
+          [string, { body: string }]
+
+        expect(options.body).toContain('where id = (4,5,6);')
+      })
+    })
+
     describe('When the client is only authenticated', () => {
       it('Then it should request a token and make no IGDB query', async () => {
         fetchJson.mockClear()
@@ -64,6 +77,29 @@ describe('Testing createIgdbClient settings fetchJsonImplementation', () => {
         await expect(
           createIgdbClient(buildIgdbSettings(), fetchJson).authenticate()
         ).rejects.toThrow('HTTP 401')
+      })
+    })
+  })
+
+  describe('Given a fake network that answers time-to-beat queries', () => {
+    const fetchJson = vi.fn(async (url: string) =>
+      url.endsWith('/token')
+        ? { access_token: 'tok' }
+        : [{ game_id: 4, normally: 7200 }]
+    )
+
+    describe('When times to beat are found for several games', () => {
+      it('Then it should query game_time_to_beats once with every id and return the rows', async () => {
+        const client = createIgdbClient(buildIgdbSettings(), fetchJson)
+
+        await expect(client.findTimesToBeat([4, 5]))
+          .resolves.toEqual([{ game_id: 4, normally: 7200 }])
+
+        const [url, options] = fetchJson.mock.calls.at(-1) as unknown as
+          [string, { body: string }]
+
+        expect(url).toBe('https://api.test/v4/game_time_to_beats')
+        expect(options.body).toContain('where game_id = (4,5);')
       })
     })
   })

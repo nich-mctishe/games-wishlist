@@ -27,6 +27,8 @@ function buildDependencies(
         buildIgdbGame({ id: 5, name, cover: { image_id: 'co5' } }),
       ]),
       findById: vi.fn(),
+      findTimesToBeat: vi.fn(),
+      findByIds: vi.fn(),
       ...clientOverrides,
     }),
     downloadImage: vi.fn(async () => new Uint8Array([7, 7])),

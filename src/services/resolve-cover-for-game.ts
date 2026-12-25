@@ -6,7 +6,8 @@ import type { IgdbClient } from '../types/igdb-client'
 export async function resolveCoverForGame(
   game: Game,
   overrideId: number | undefined,
-  client: Pick<IgdbClient, 'searchByName' | 'findById'>
+  client: Pick<IgdbClient, 'searchByName' | 'findById'>,
+  wantedPlatformIds: number[] = []
 ): Promise<ArtManifestEntry | undefined> {
   if (overrideId !== undefined) {
     const [chosen] = (await client.findById(overrideId))
@@ -22,5 +23,9 @@ export async function resolveCoverForGame(
       : undefined
   }
 
-  return pickBestIgdbMatch(game.name, await client.searchByName(game.name))
+  return pickBestIgdbMatch(
+    game.name,
+    await client.searchByName(game.name),
+    wantedPlatformIds
+  )
 }

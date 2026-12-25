@@ -1,8 +1,11 @@
 import { buildArtFileName } from '../lib/build-art-file-name'
 import { buildIgdbCoverUrl } from '../lib/build-igdb-cover-url'
 import { findArtTasks } from '../lib/find-art-tasks'
+import { findPlatformIdsForGame } from '../lib/find-platform-ids-for-game'
+import { findSharedIgdbIds } from '../lib/find-shared-igdb-ids'
 import { findUnknownSlugs } from '../lib/find-unknown-slugs'
 import type { ArtManifest } from '../types/art-manifest'
+import type { Console } from '../types/console'
 import type { CoverArtPorts } from '../types/cover-art-ports'
 import type { Game } from '../types/game'
 import type { IgdbOverrides } from '../types/igdb-overrides'
@@ -11,6 +14,7 @@ import { resolveCoverForGame } from './resolve-cover-for-game'
 
 export type SyncCoverArtInput = {
   games: Game[]
+  consoles: Console[]
   manifest: ArtManifest
   overrides: IgdbOverrides
   existingFileNames: string[]
@@ -44,6 +48,8 @@ export async function syncCoverArt(
       Object.keys(input.overrides),
       input.games
     ),
+    sharedCovers: [],
+    staleCoverSlugs: findUnknownSlugs(Object.keys(input.manifest), input.games),
   }
   let hasQueriedIgdb = false
 
@@ -68,7 +74,8 @@ export async function syncCoverArt(
         const resolved = await resolveCoverForGame(
           game,
           input.overrides[game.slug],
-          ports.client
+          ports.client,
+          findPlatformIdsForGame(game, input.consoles)
         )
 
         if (!resolved) {
@@ -99,6 +106,8 @@ export async function syncCoverArt(
       })
     }
   }
+
+  report.sharedCovers = findSharedIgdbIds(manifest)
 
   return { manifest, report }
 }

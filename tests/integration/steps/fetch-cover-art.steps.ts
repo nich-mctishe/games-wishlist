@@ -29,8 +29,18 @@ const searchedNames = (world: PipelineWorld): string[] =>
 Given(
   'IGDB knows these games:',
   function (this: PipelineWorld, table: DataTable) {
-    for (const { name, id, image } of table.hashes()) {
-      this.server.addGame({ id: Number(id), name, imageId: image })
+    for (const row of table.hashes()) {
+      const { name, id, image, platforms, summary, genres, hours } = row
+
+      this.server.addGame({
+        id: Number(id),
+        name,
+        imageId: image,
+        platforms: platforms ? platforms.split(',').map(Number) : undefined,
+        summary: summary || undefined,
+        genres: genres ? genres.split(',') : undefined,
+        hoursToBeat: hours ? Number(hours) : undefined,
+      })
     }
   }
 )
@@ -52,6 +62,24 @@ Given(
     imageId: string
   ) {
     this.server.addSearchResult(searchedName, { id, name: foundName, imageId })
+  }
+)
+
+Given(
+  'a search for {string} on IGDB returns, in this order:',
+  function (this: PipelineWorld, searchedName: string, table: DataTable) {
+    for (const row of table.hashes()) {
+      this.server.addSearchResult(searchedName, {
+        id: Number(row.id),
+        name: row.name,
+        imageId: row.image,
+        type: row.type || undefined,
+        year: row.year ? Number(row.year) : undefined,
+        platforms: row.platforms
+          ? row.platforms.split(',').map(Number)
+          : undefined,
+      })
+    }
   }
 )
 
@@ -162,6 +190,13 @@ Then(
   'the art manifest records {string} as a {string} match',
   async function (this: PipelineWorld, slug: string, matchKind: string) {
     assert.equal((await readManifest(this))[slug]?.matchKind, matchKind)
+  }
+)
+
+Then(
+  'the art manifest records {string} as IGDB game {int}',
+  async function (this: PipelineWorld, slug: string, id: number) {
+    assert.equal((await readManifest(this))[slug]?.igdbId, id)
   }
 )
 

@@ -59,6 +59,7 @@ Feature: Fetching cover art
     And the art manifest records "civilisation-6" as a "closest" match
     And the output mentions "Needs review"
     And the output mentions "civilisation-6"
+    And the output mentions "yarn art:search"
 
   Scenario: A game IGDB has never heard of is reported, not fatal
     Given the wishlist also contains "Totally Unknown Game"
@@ -98,3 +99,32 @@ Feature: Fetching cover art
     When I fetch the cover art
     Then the command succeeds
     And the art folder contains "stray.jpg" and "alien-isolation.jpg"
+
+  Scenario: A bundle that IGDB lists first is not chosen over the game
+    Given the wishlist also contains "Halo Infinite"
+    And a search for "Halo Infinite" on IGDB returns, in this order:
+      | name                     | id | image   | type      | year | platforms |
+      | Halo Infinite Collection | 31 | cobundl | Bundle    | 2022 | 167       |
+      | Halo Infinite            | 32 | cohalo  | Main Game | 2021 | 167       |
+    When I fetch the cover art
+    Then the command succeeds
+    And the art manifest records "halo-infinite" as IGDB game 32
+    And the art manifest records "halo-infinite" as an "exact" match
+
+  Scenario: The release on the game's console is chosen over another platform's
+    Given the wishlist also contains "Silent Hill 2"
+    And a search for "Silent Hill 2" on IGDB returns, in this order:
+      | name         | id | image   | type      | year | platforms |
+      | Silent Hill 2 | 41 | coold   | Main Game | 2001 | 8         |
+      | Silent Hill 2 | 42 | conew   | Remake    | 2024 | 167,6     |
+    When I fetch the cover art
+    Then the command succeeds
+    And the art manifest records "silent-hill-2" as IGDB game 42
+    And the art manifest records "silent-hill-2" as an "exact" match
+
+  Scenario: A title with an accent is searched for without it
+    Given the wishlist also contains "Ghost of Yōtei"
+    And IGDB knows game id 55 named "Ghost of Yotei" with image "coghost"
+    When I fetch the cover art
+    Then the command succeeds
+    And the art manifest records "ghost-of-y-tei" as IGDB game 55

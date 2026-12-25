@@ -88,4 +88,36 @@ describe('Testing resolveCoverForGame game overrideId client', () => {
       })
     })
   })
+
+  describe('Given a bundle that IGDB lists before the game, on a wanted platform', () => {
+    const client = {
+      searchByName: vi.fn().mockResolvedValue([
+        buildIgdbGame({
+          id: 1,
+          name: 'Stray Collection',
+          game_type: { type: 'Bundle' },
+        }),
+        buildIgdbGame({
+          id: 2,
+          name: 'Stray',
+          game_type: { type: 'Main Game' },
+          platforms: [167],
+        }),
+      ]),
+      findById: vi.fn(),
+    }
+
+    describe('When the cover is resolved with the PS5 platform id', () => {
+      it('Then it should choose the game, not the bundle', async () => {
+        const entry = await resolveCoverForGame(
+          buildGame({ name: 'Stray' }),
+          undefined,
+          client,
+          [167]
+        )
+
+        expect(entry).toMatchObject({ igdbId: 2, matchKind: 'exact' })
+      })
+    })
+  })
 })

@@ -1,4 +1,5 @@
 import type { CoverArtPorts } from '../types/cover-art-ports'
+import { buildConsole } from '../testing/build-console'
 import { buildGame } from '../testing/build-game'
 import { buildIgdbGame } from '../testing/build-igdb-game'
 import type { SyncCoverArtResult } from './sync-cover-art'
@@ -19,6 +20,8 @@ function buildPorts(overrides: Partial<CoverArtPorts> = {}): CoverArtPorts {
         buildIgdbGame({ id: name.length, name, cover: { image_id: 'co1' } }),
       ]),
       findById: vi.fn(),
+      findTimesToBeat: vi.fn(),
+      findByIds: vi.fn(),
     },
     downloadImage: vi.fn(async () => new Uint8Array([1, 2, 3])),
     saveImage: vi.fn(async () => undefined),
@@ -29,6 +32,7 @@ function buildPorts(overrides: Partial<CoverArtPorts> = {}): CoverArtPorts {
 
 const baseInput = {
   games: [] as ReturnType<typeof buildGame>[],
+  consoles: [] as ReturnType<typeof buildConsole>[],
   manifest: {},
   overrides: {},
   existingFileNames: [] as string[],
@@ -158,6 +162,8 @@ describe('Testing syncCoverArt input ports', () => {
         authenticate: vi.fn(async () => undefined),
         searchByName: vi.fn(),
         findById,
+        findTimesToBeat: vi.fn(),
+        findByIds: vi.fn(),
       },
     })
     const input = {
@@ -197,6 +203,8 @@ describe('Testing syncCoverArt input ports', () => {
               name === 'Nothing' ? [] : [buildIgdbGame({ name })]
             ),
             findById: vi.fn(),
+            findTimesToBeat: vi.fn(),
+            findByIds: vi.fn(),
           },
           downloadImage: vi.fn()
             .mockRejectedValueOnce(new Error('HTTP 500'))
@@ -286,6 +294,62 @@ describe('Testing syncCoverArt input ports', () => {
 
         expect(report.downloaded).toEqual([])
         expect(report.alreadyCached).toBe(0)
+      })
+    })
+  })
+
+  describe('Given a PS5 game and IGDB results for two platforms', () => {
+    const input = {
+      ...baseInput,
+      games: [buildGame({ name: 'Silent Hill 2', slug: 'silent-hill-2', consoles: ['ps5'] })],
+      consoles: [buildConsole({ slug: 'ps5', igdbPlatformIds: [167] })],
+    }
+    let ports = buildPorts()
+
+    describe('When the art is synced', () => {
+      beforeEach(async () => {
+        ports = buildPorts()
+        vi.mocked(ports.client.searchByName).mockResolvedValue([
+          buildIgdbGame({ id: 1, name: 'Silent Hill 2', platforms: [9] }),
+          buildIgdbGame({ id: 2, name: 'Silent Hill 2', platforms: [167] }),
+        ])
+        await syncCoverArt(input, ports)
+      })
+
+      it('Then the release on the console\'s platform should be chosen', () => {
+        expect(ports.client.searchByName).toHaveBeenCalledWith('Silent Hill 2')
+        expect(ports.saveImage).toHaveBeenCalledTimes(1)
+      })
+
+      it('And the report should record it as an exact match', async () => {
+        const result = await syncCoverArt(input, ports)
+
+        expect(result.report.downloaded[0]).toMatchObject({
+          igdbId: 2,
+          matchKind: 'exact',
+        })
+      })
+    })
+  })
+
+  describe('Given two games that resolve to one IGDB game and a stale manifest entry', () => {
+    const input = {
+      ...baseInput,
+      games: [
+        buildGame({ name: 'Same', slug: 'one' }),
+        buildGame({ name: 'Same', slug: 'two' }),
+      ],
+      manifest: { gone: cachedEntry },
+      existingFileNames: ['gone.jpg'],
+    }
+
+    describe('When the art is synced', () => {
+      it('Then the report should flag the shared cover and the stale one', async () => {
+        const result = await syncCoverArt(input, buildPorts())
+
+        expect(result.report.sharedCovers)
+          .toEqual([{ igdbId: 4, slugs: ['one', 'two'] }])
+        expect(result.report.staleCoverSlugs).toEqual(['gone'])
       })
     })
   })

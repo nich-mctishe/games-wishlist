@@ -6,6 +6,13 @@ export type CatalogueGame = {
   id: number
   name: string
   imageId: string
+  type?: string
+  year?: number
+  platforms?: number[]
+  summary?: string
+  genres?: string[]
+  // Normal-pace hours; the mock reports them to the endpoint in seconds.
+  hoursToBeat?: number
 }
 
 export type RecordedRequest = {
@@ -90,6 +97,10 @@ export class MockIgdbServer {
       return this.handleGames(request, body, response)
     }
 
+    if (path === '/api/game_time_to_beats') {
+      return this.handleTimesToBeat(request, body, response)
+    }
+
     if (path.startsWith('/images/t_cover_big/')) {
       return this.handleImage(path, response)
     }
@@ -122,17 +133,54 @@ export class MockIgdbServer {
     }
 
     const searchMatch = /search "((?:[^"\\]|\\.)*)"/.exec(body)
-    const idMatch = /where id = (\d+);/.exec(body)
+    const idMatch = /where id = \(?([\d,]+)\)?;/.exec(body)
     const results = searchMatch
       ? this.searches.get(searchMatch[1]) ?? []
-      : [this.gamesById.get(Number(idMatch?.[1]))].filter(Boolean)
+      : (idMatch?.[1].split(',') ?? [])
+        .map((id) => this.gamesById.get(Number(id)))
+        .filter(Boolean)
 
     response.writeHead(200, { 'Content-Type': 'application/json' })
     response.end(JSON.stringify(results.map((game) => ({
       id: game!.id,
       name: game!.name,
       cover: { id: 1, image_id: game!.imageId },
+      ...(game!.type && { game_type: { type: game!.type } }),
+      ...(game!.year && {
+        first_release_date: Date.UTC(game!.year, 5, 1) / 1000,
+      }),
+      ...(game!.platforms && { platforms: game!.platforms }),
+      ...(game!.summary && { summary: game!.summary }),
+      ...(game!.genres && {
+        genres: game!.genres.map((name, index) => ({ id: index + 1, name })),
+      }),
     }))))
+  }
+
+  private handleTimesToBeat(
+    request: IncomingMessage,
+    body: string,
+    response: ServerResponse
+  ): void {
+    if (request.headers.authorization !== 'Bearer test-token') {
+      response.writeHead(401).end()
+
+      return
+    }
+
+    const ids = /where game_id = \(?([\d,]+)\)?;/.exec(body)?.[1].split(',') ?? []
+    const rows = ids
+      .map((id) => this.gamesById.get(Number(id)))
+      .filter((game) => game?.hoursToBeat)
+      .map((game) => ({
+        id: game!.id,
+        game_id: game!.id,
+        normally: game!.hoursToBeat! * 3600,
+        count: 5,
+      }))
+
+    response.writeHead(200, { 'Content-Type': 'application/json' })
+    response.end(JSON.stringify(rows))
   }
 
   private handleImage(path: string, response: ServerResponse): void {

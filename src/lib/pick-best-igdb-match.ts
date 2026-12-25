@@ -1,34 +1,33 @@
 import type { ArtManifestEntry } from '../types/art-manifest-entry'
 import type { IgdbGame } from '../types/igdb-game'
-import { normalizeGameName } from './normalize-game-name'
+import { rankIgdbCandidates } from './rank-igdb-candidates'
 
-function toEntry(
-  candidate: IgdbGame,
-  matchKind: ArtManifestEntry['matchKind']
-): ArtManifestEntry {
-  return {
-    igdbId: candidate.id,
-    igdbName: candidate.name,
-    imageId: candidate.cover!.image_id,
-    matchKind,
-  }
-}
-
-// An exact (normalised) name match is trusted. Otherwise the top result with a
-// cover is used but flagged "closest" so a human reviews it.
+// The best-ranked candidate with a cover is used. It is trusted ("exact")
+// only when its title matches, it is a playable release rather than a bundle
+// or DLC, and it was not released on some other platform entirely. Anything
+// else is flagged "closest" so that a human reviews it.
 export function pickBestIgdbMatch(
   gameName: string,
-  candidates: IgdbGame[]
+  candidates: IgdbGame[],
+  wantedPlatformIds: number[] = []
 ): ArtManifestEntry | undefined {
-  const withCover = candidates.filter((candidate) => candidate.cover)
-  const wanted = normalizeGameName(gameName)
-  const exact = withCover.find(
-    (candidate) => normalizeGameName(candidate.name) === wanted
+  const [best] = rankIgdbCandidates(
+    gameName,
+    candidates.filter((candidate) => candidate.cover),
+    wantedPlatformIds
   )
 
-  if (exact) {
-    return toEntry(exact, 'exact')
+  if (!best) {
+    return undefined
   }
 
-  return withCover.length > 0 ? toEntry(withCover[0], 'closest') : undefined
+  const isConfident =
+    best.isNameMatch && best.isPreferredType && best.platformScore > 0
+
+  return {
+    igdbId: best.candidate.id,
+    igdbName: best.candidate.name,
+    imageId: best.candidate.cover!.image_id,
+    matchKind: isConfident ? 'exact' : 'closest',
+  }
 }

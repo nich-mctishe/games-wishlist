@@ -1,4 +1,5 @@
 import type { ArtManifestEntry } from './art-manifest-entry'
+import type { SharedCover } from './shared-cover'
 
 export type DownloadedCover = {
   slug: string
@@ -14,4 +15,6 @@ export type SyncReport = {
   alreadyCached: number
   unknownRefreshSlugs: string[]
   unusedOverrideSlugs: string[]
+  sharedCovers: SharedCover[]
+  staleCoverSlugs: string[]
 }

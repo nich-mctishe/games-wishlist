@@ -54,6 +54,7 @@ export async function runFetchCoverArt(
     const result = await syncCoverArt(
       {
         games: wishlist.games,
+        consoles: wishlist.consoles,
         manifest,
         overrides,
         existingFileNames,
