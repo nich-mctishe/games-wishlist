@@ -1,0 +1,10 @@
+import type { ViewOptions } from '../types/view-options'
+
+export const ALL_CONSOLES = 'all'
+
+export const DEFAULT_VIEW_OPTIONS: ViewOptions = {
+  console: ALL_CONSOLES,
+  searchTerm: '',
+  hideOwned: false,
+  sortBy: 'name',
+}

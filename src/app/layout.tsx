@@ -1,27 +1,18 @@
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata } from 'next'
+import type { ReactNode } from 'react'
+import { AppProviders } from '../components/app-providers'
 
 export const metadata: Metadata = {
-  title: "Games Wishlist",
-  description: "A wishlist of video games I want to play",
-};
+  title: 'Games Wishlist',
+  description: 'A wishlist of video games I want to play',
+}
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  const style = {
-    background: '#eeeeee', 
-    margin: 0, 
-    padding: 0
-  }
-
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" style={style}>
-      <body style={style}>
-        {children}
+    <html lang="en">
+      <body>
+        <AppProviders>{children}</AppProviders>
       </body>
     </html>
-  );
+  )
 }

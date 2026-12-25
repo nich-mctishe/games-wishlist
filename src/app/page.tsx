@@ -1,37 +1,24 @@
-"use client"
+import Container from '@mui/material/Container'
+import Typography from '@mui/material/Typography'
+import { WishlistView } from '../components/wishlist-view'
+import { getBasePath } from '../lib/get-base-path'
+import { loadWishlistWithArt } from '../services/load-wishlist-with-art'
 
-import { consoles, games } from "../config/wishlist.json";
-import { Game } from "@/types/game";
-import Games from "@/components/games";
-import Nav from "@/components/nav";
-import styles from "./page.module.scss";
-import { useEffect, useState } from "react";
-
-export default function Home() {
-  const navItems = consoles
-  const [selectedConsole, setSelectedConsole] = useState<string>(consoles[0].slug);
-  const [selectedGames, setSelectedGames] = useState<Game[]>([]);
-
-  useEffect(() => {
-    setSelectedGames(games.filter((game: Game) => game.consoles.includes(selectedConsole)));
-  }, [selectedConsole]);
-
-  const clickHandler = (slug: string) => {
-    console.log(slug);
-    setSelectedConsole(slug);
-  }
+// A server component: the wishlist is read and validated while the site is
+// built, so the published page is plain static HTML.
+export default async function HomePage() {
+  const { consoles, games } = await loadWishlistWithArt(
+    process.env,
+    process.cwd(),
+    getBasePath()
+  )
 
   return (
-    <div className={styles.wrapper}>
-      <header>
-        <h1>Video Games Wishlist</h1>
-      </header>
-      <section className={styles.nav}>
-        <Nav navItems={navItems} selectedItem={selectedConsole} clickHandler={clickHandler} />
-      </section>
-      <section className="games">
-        <Games games={selectedGames} chosenConsole={selectedConsole} consoles={consoles} />  
-      </section>
-    </div>
-  );
+    <Container maxWidth="lg" component="main" sx={{ py: 4 }}>
+      <Typography variant="h3" component="h1" align="center" gutterBottom>
+        Video Games Wishlist
+      </Typography>
+      <WishlistView consoles={consoles} games={games} />
+    </Container>
+  )
 }
