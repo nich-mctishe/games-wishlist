@@ -47,7 +47,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^9",
     "eslint-config-next": "^16.5.3",
-    "eslint-plugin-unicorn": "^63",
+    "eslint-plugin-unicorn": "^81",
     "jsdom": "^31.3.0",
     "tsx": "^4.23.16",
     "typescript": "^5",
