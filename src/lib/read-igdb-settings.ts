@@ -33,8 +33,6 @@ export function readIgdbSettings(environment: Environment): IgdbSettings {
     tokenUrl: environment.IGDB_TOKEN_URL ||
       'https://id.twitch.tv/oauth2/token',
     apiUrl: environment.IGDB_API_URL || 'https://api.igdb.com/v4',
-    imageBaseUrl: environment.IGDB_IMAGE_BASE_URL ||
-      'https://images.igdb.com/igdb/image/upload',
     requestDelayMilliseconds,
   }
 }

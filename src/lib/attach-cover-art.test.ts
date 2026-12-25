@@ -2,8 +2,8 @@ import type { GameWithArt } from '../types/game-with-art'
 import { buildGame } from '../testing/build-game'
 import { attachCoverArt } from './attach-cover-art'
 
-describe('Testing attachCoverArt games:Game[] manifest:ArtManifest basePath:string', () => {
-  describe('Given "stray" has art in the manifest and "halo" does not, with base path "/site"', () => {
+describe('Testing attachCoverArt games:Game[] manifest:ArtManifest imageBaseUrl:string', () => {
+  describe('Given "stray" has art in the manifest and "halo" does not, with image host "https://images.test"', () => {
     const games = [buildGame({ slug: 'stray' }), buildGame({ slug: 'halo' })]
     const manifest = {
       stray: {
@@ -17,15 +17,16 @@ describe('Testing attachCoverArt games:Game[] manifest:ArtManifest basePath:stri
 
     describe('When the art is attached', () => {
       beforeEach(() => {
-        result = attachCoverArt(games, manifest, '/site')
+        result = attachCoverArt(games, manifest, 'https://images.test')
       })
 
       afterEach(() => {
         result = null
       })
 
-      it('Then "stray" should get a base-path-prefixed art URL', () => {
-        expect(result![0].artUrl).toBe('/site/art/stray.jpg')
+      it('Then "stray" should link straight to its IGDB cover', () => {
+        expect(result![0].artUrl)
+          .toBe('https://images.test/t_cover_big/co1.jpg')
       })
 
       it('And "halo" should have no art URL at all', () => {

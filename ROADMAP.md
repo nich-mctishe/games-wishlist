@@ -102,11 +102,11 @@ manual steps. (Needs the one-time settings above.)
 ## Phase 3 — Cover art (IGDB) (done in code)
 
 - [x] `yarn art:fetch` (`tools/fetch-cover-art.ts`): for each game lacking art,
-      query IGDB through the Twitch client-credentials flow and download the
-      cover to `public/art/<slug>.jpg`.
+      query IGDB through the Twitch client-credentials flow and record the
+      match and its image id. The page links to IGDB's image host, so no
+      image is stored in the repository.
 - [x] Cache: `config/art-manifest.json` records which IGDB game each cover came
-      from; games in it are never queried again, and a deleted image is
-      restored without a lookup. Matching prefers real games over bundles and
+      from; games in it are never queried again. Matching prefers real games over bundles and
       DLC and the platforms each game is wanted on. Wrong matches are fixed by
       hand in `config/igdb-overrides.yaml` (find ids with `yarn art:search`);
       non-exact matches are flagged in the report. `--refresh <slug>` fetches one game again.

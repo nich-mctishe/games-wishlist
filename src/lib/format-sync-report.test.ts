@@ -3,10 +3,10 @@ import { formatSyncReport } from './format-sync-report'
 
 function buildReport(overrides: Partial<SyncReport> = {}): SyncReport {
   return {
-    downloaded: [],
+    matched: [],
     notFound: [],
     failed: [],
-    alreadyCached: 0,
+    alreadyMatched: 0,
     unknownRefreshSlugs: [],
     unusedOverrideSlugs: [],
     sharedCovers: [],
@@ -16,12 +16,12 @@ function buildReport(overrides: Partial<SyncReport> = {}): SyncReport {
 }
 
 describe('Testing formatSyncReport report:SyncReport', () => {
-  describe('Given a run that downloaded nothing and found nothing wrong', () => {
+  describe('Given a run that matched nothing new and found nothing wrong', () => {
     let text: string | null = null
 
     describe('When the report is formatted', () => {
       beforeEach(() => {
-        text = formatSyncReport(buildReport({ alreadyCached: 61 }))
+        text = formatSyncReport(buildReport({ alreadyMatched: 61 }))
       })
 
       afterEach(() => {
@@ -29,8 +29,8 @@ describe('Testing formatSyncReport report:SyncReport', () => {
       })
 
       it('Then it should show the counts', () => {
-        expect(text).toContain('- Downloaded: 0')
-        expect(text).toContain('- Already cached: 61')
+        expect(text).toContain('- Matched: 0')
+        expect(text).toContain('- Already matched: 61')
       })
 
       it('And it should have no problem sections', () => {
@@ -41,7 +41,7 @@ describe('Testing formatSyncReport report:SyncReport', () => {
 
   describe('Given every kind of finding', () => {
     const report = buildReport({
-      downloaded: [
+      matched: [
         { slug: 'stray', igdbName: 'Stray', igdbId: 1, matchKind: 'exact' },
         {
           slug: 'civilisation-6',
@@ -91,7 +91,7 @@ describe('Testing formatSyncReport report:SyncReport', () => {
       })
 
       it('And it should say which stale covers to delete', () => {
-        expect(text).toContain('delete public/art/renamed-game.jpg')
+        expect(text).toContain('`renamed-game`: delete its entry')
       })
 
       it('And it should list not-found, failed, unknown and unused slugs', () => {

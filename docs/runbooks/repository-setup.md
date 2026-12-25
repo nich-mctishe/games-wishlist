@@ -99,7 +99,7 @@ Then fetch the first covers:
 yarn art:fetch                 # needs the credentials above
 ```
 
-Commit `public/art/` and `config/art-manifest.json` afterwards, or let the
+Commit `config/art-manifest.json` afterwards, or let the
 **Update cover art** workflow do it: run it once from the Actions tab.
 
 ## 7. Run the production build locally

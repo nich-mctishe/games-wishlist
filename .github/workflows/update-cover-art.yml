@@ -55,7 +55,7 @@ jobs:
             arguments=(--refresh "$REFRESH_SLUGS")
           fi
 
-          # A failing game must not discard the art that did download, so keep
+          # A failing game must not discard the matches that did succeed, so keep
           # the exit code, open the pull request, then fail the job afterwards.
           set +e
           yarn art:fetch "${arguments[@]}" > art-report.md 2>&1
@@ -86,14 +86,13 @@ jobs:
       # workflows, so CI would never run on them. Provide ART_PR_TOKEN (a
       # fine-grained token with contents and pull-requests write) to fix that;
       # see docs/runbooks/repository-setup.md.
-      - name: Open a pull request with the new art
+      - name: Open a pull request with the new matches
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.ART_PR_TOKEN || secrets.GITHUB_TOKEN }}
           branch: automation/cover-art
           delete-branch: true
           add-paths: |
-            public/art
             config/art-manifest.json
             config/game-facts.json
           commit-message: Update cover art

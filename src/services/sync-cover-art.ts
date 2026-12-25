@@ -1,6 +1,4 @@
-import { buildArtFileName } from '../lib/build-art-file-name'
-import { buildIgdbCoverUrl } from '../lib/build-igdb-cover-url'
-import { findArtTasks } from '../lib/find-art-tasks'
+import { findGamesNeedingCovers } from '../lib/find-games-needing-covers'
 import { findPlatformIdsForGame } from '../lib/find-platform-ids-for-game'
 import { findSharedIgdbIds } from '../lib/find-shared-igdb-ids'
 import { findUnknownSlugs } from '../lib/find-unknown-slugs'
@@ -17,9 +15,7 @@ export type SyncCoverArtInput = {
   consoles: Console[]
   manifest: ArtManifest
   overrides: IgdbOverrides
-  existingFileNames: string[]
   refreshSlugs: string[]
-  imageBaseUrl: string
 }
 
 export type SyncCoverArtResult = {
@@ -31,18 +27,17 @@ export async function syncCoverArt(
   input: SyncCoverArtInput,
   ports: CoverArtPorts
 ): Promise<SyncCoverArtResult> {
-  const tasks = findArtTasks(
+  const pending = findGamesNeedingCovers(
     input.games,
     input.manifest,
-    input.existingFileNames,
     input.refreshSlugs
   )
   const manifest: ArtManifest = { ...input.manifest }
   const report: SyncReport = {
-    downloaded: [],
+    matched: [],
     notFound: [],
     failed: [],
-    alreadyCached: input.games.length - tasks.length,
+    alreadyMatched: input.games.length - pending.length,
     unknownRefreshSlugs: findUnknownSlugs(input.refreshSlugs, input.games),
     unusedOverrideSlugs: findUnknownSlugs(
       Object.keys(input.overrides),
@@ -55,45 +50,34 @@ export async function syncCoverArt(
 
   // Only ask Twitch for a token when IGDB actually has to be queried. A bad
   // credential then fails the whole run once, instead of once per game.
-  if (tasks.some(({ action }) => action === 'resolve')) {
+  if (pending.length > 0) {
     await ports.client.authenticate()
   }
 
-  for (const { game, action } of tasks) {
+  for (const game of pending) {
     try {
-      let entry = manifest[game.slug]
-
-      if (action === 'resolve') {
-        // Space out IGDB queries to stay inside its rate limit.
-        if (hasQueriedIgdb) {
-          await ports.pause()
-        }
-
-        hasQueriedIgdb = true
-
-        const resolved = await resolveCoverForGame(
-          game,
-          input.overrides[game.slug],
-          ports.client,
-          findPlatformIdsForGame(game, input.consoles)
-        )
-
-        if (!resolved) {
-          report.notFound.push(game.slug)
-
-          continue
-        }
-
-        entry = resolved
+      // Space out IGDB queries to stay inside its rate limit.
+      if (hasQueriedIgdb) {
+        await ports.pause()
       }
 
-      const image = await ports.downloadImage(
-        buildIgdbCoverUrl(entry.imageId, input.imageBaseUrl)
+      hasQueriedIgdb = true
+
+      const entry = await resolveCoverForGame(
+        game,
+        input.overrides[game.slug],
+        ports.client,
+        findPlatformIdsForGame(game, input.consoles)
       )
 
-      await ports.saveImage(buildArtFileName(game.slug), image)
+      if (!entry) {
+        report.notFound.push(game.slug)
+
+        continue
+      }
+
       manifest[game.slug] = entry
-      report.downloaded.push({
+      report.matched.push({
         slug: game.slug,
         igdbName: entry.igdbName,
         igdbId: entry.igdbId,

@@ -1,6 +1,5 @@
 import { Then } from '@cucumber/cucumber'
 import assert from 'node:assert/strict'
-import { readdir } from 'node:fs/promises'
 import type { PipelineWorld } from '../support/world'
 
 Then('the command succeeds', function (this: PipelineWorld) {
@@ -29,10 +28,3 @@ Then(
     )
   }
 )
-
-Then('the art folder is empty', async function (this: PipelineWorld) {
-  const names = await readdir(this.absolutePath('public/art'))
-    .catch(() => [] as string[])
-
-  assert.deepEqual(names, [])
-})

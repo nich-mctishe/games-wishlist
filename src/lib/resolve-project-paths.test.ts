@@ -20,7 +20,6 @@ describe('Testing resolveProjectPaths environment:Environment workingDirectory:s
           wishlistFile: '/project/config/wishlist.yaml',
           igdbOverridesFile: '/project/config/igdb-overrides.yaml',
           artManifestFile: '/project/config/art-manifest.json',
-          artDirectory: '/project/public/art',
           gameFactsFile: '/project/config/game-facts.json',
         })
       })
@@ -30,7 +29,7 @@ describe('Testing resolveProjectPaths environment:Environment workingDirectory:s
   describe('Given overrides: one relative, one absolute and one empty', () => {
     const environment = {
       WISHLIST_FILE: 'fixtures/list.yaml',
-      ART_DIRECTORY: '/elsewhere/art',
+      IGDB_OVERRIDES_FILE: '/elsewhere/overrides.yaml',
       ART_MANIFEST_FILE: '',
     }
     let paths: ProjectPaths | null = null
@@ -50,7 +49,7 @@ describe('Testing resolveProjectPaths environment:Environment workingDirectory:s
       })
 
       it('And an absolute value should be kept as it is', () => {
-        expect(paths!.artDirectory).toBe('/elsewhere/art')
+        expect(paths!.igdbOverridesFile).toBe('/elsewhere/overrides.yaml')
       })
 
       it('And an empty value should fall back to the default', () => {

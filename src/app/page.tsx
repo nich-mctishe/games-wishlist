@@ -3,7 +3,6 @@ import Link from '@mui/material/Link'
 import Typography from '@mui/material/Typography'
 import { visuallyHidden } from '../lib/visually-hidden'
 import { WishlistView } from '../components/wishlist-view'
-import { getBasePath } from '../lib/get-base-path'
 import { loadWishlistWithArt } from '../services/load-wishlist-with-art'
 
 // A server component: the wishlist is read and validated while the site is
@@ -11,8 +10,7 @@ import { loadWishlistWithArt } from '../services/load-wishlist-with-art'
 export default async function HomePage() {
   const { consoles, games } = await loadWishlistWithArt(
     process.env,
-    process.cwd(),
-    getBasePath()
+    process.cwd()
   )
 
   return (

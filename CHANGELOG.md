@@ -31,9 +31,11 @@ All notable changes to this project are documented here. The format follows
   system.
 - The current view (console, search, filters, sort) is kept in the address bar,
   so any filtered view can be bookmarked or shared.
-- Cover art from IGDB, fetched once, committed to `public/art/` and recorded in
-  `config/art-manifest.json`. `yarn art:fetch` only queries games it has not
-  seen, and flags matches that were not exact for review.
+- Cover art from IGDB. `yarn art:fetch` matches each game once and records the
+  IGDB game and image id in `config/art-manifest.json`; the page links straight
+  to IGDB's image host, so no images are stored in the repository. It only
+  queries games it has not seen, and flags matches that were not exact for
+  review.
 - Cover matching considers the kind of release (a game, not a bundle, DLC or
   update), the platforms the game is wanted on, and roman against arabic
   numerals. Titles with accents are searched without them, because IGDB's
@@ -55,7 +57,7 @@ All notable changes to this project are documented here. The format follows
   above the tabs lists what you own and what you want, and a game card marks
   consoles you do not own as "(wishlist)". PC is a console you can own or want.
 - The sync report warns when two entries resolve to the same IGDB game, and
-  when cached covers belong to games no longer on the wishlist.
+  when recorded covers belong to games no longer on the wishlist.
 - `yarn art:search "<name>"` lists what IGDB has under a name, best match first,
   with each result's id, type, year and which of your consoles it is on, so the
   right id can be copied into `config/igdb-overrides.yaml`.

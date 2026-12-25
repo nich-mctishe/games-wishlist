@@ -7,8 +7,8 @@ import {
 import { loadWishlistWithArt } from './load-wishlist-with-art'
 import type { WishlistWithArt } from './load-wishlist-with-art'
 
-describe('Testing loadWishlistWithArt environment:Environment workingDirectory:string basePath:string', () => {
-  describe('Given a project with two games, art for one, and base path "/site"', () => {
+describe('Testing loadWishlistWithArt environment:Environment workingDirectory:string', () => {
+  describe('Given a project with two games, art for one', () => {
     let directory: string | null = null
     let result: WishlistWithArt | null = null
 
@@ -45,24 +45,18 @@ describe('Testing loadWishlistWithArt environment:Environment workingDirectory:s
 
     describe('When the wishlist is loaded with its art', () => {
       beforeEach(async () => {
-        result = await loadWishlistWithArt({}, directory!, '/site')
+        result = await loadWishlistWithArt({}, directory!)
       })
 
       it('Then it should return the consoles', () => {
         expect(result!.consoles.map(({ slug }) => slug)).toEqual(['mac'])
       })
 
-      it('And only the game with art should have an art URL', () => {
-        expect(result!.games.map(({ artUrl }) => artUrl))
-          .toEqual([undefined, '/site/art/stray.jpg'])
-      })
-    })
-
-    describe('When no base path is configured', () => {
-      it('Then art URLs should start at the site root', async () => {
-        const loaded = await loadWishlistWithArt({}, directory!, '')
-
-        expect(loaded.games[1].artUrl).toBe('/art/stray.jpg')
+      it('And only the game with art should link to its IGDB cover', () => {
+        expect(result!.games.map(({ artUrl }) => artUrl)).toEqual([
+          undefined,
+          'https://images.igdb.com/igdb/image/upload/t_cover_big/co1.jpg',
+        ])
       })
     })
   })

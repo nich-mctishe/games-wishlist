@@ -29,7 +29,6 @@ Before(async function (this: PipelineWorld) {
     IGDB_CLIENT_SECRET: CLIENT_SECRET,
     IGDB_TOKEN_URL: `${this.server.baseUrl}/token`,
     IGDB_API_URL: `${this.server.baseUrl}/api`,
-    IGDB_IMAGE_BASE_URL: `${this.server.baseUrl}/images`,
     IGDB_REQUEST_DELAY_MILLISECONDS: '0',
   }
 })

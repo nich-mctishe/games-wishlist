@@ -23,8 +23,6 @@ function buildPorts(overrides: Partial<CoverArtPorts> = {}): CoverArtPorts {
       findTimesToBeat: vi.fn(),
       findByIds: vi.fn(),
     },
-    downloadImage: vi.fn(async () => new Uint8Array([1, 2, 3])),
-    saveImage: vi.fn(async () => undefined),
     pause: vi.fn(async () => undefined),
     ...overrides,
   }
@@ -35,13 +33,11 @@ const baseInput = {
   consoles: [] as ReturnType<typeof buildConsole>[],
   manifest: {},
   overrides: {},
-  existingFileNames: [] as string[],
   refreshSlugs: [] as string[],
-  imageBaseUrl: 'https://images.test/upload',
 }
 
 describe('Testing syncCoverArt input ports', () => {
-  describe('Given one cached game and two new games', () => {
+  describe('Given one matched game and two new games', () => {
     const input = {
       ...baseInput,
       games: [
@@ -50,7 +46,6 @@ describe('Testing syncCoverArt input ports', () => {
         buildGame({ name: 'Halo', slug: 'halo' }),
       ],
       manifest: { cached: cachedEntry },
-      existingFileNames: ['cached.jpg'],
     }
     const ports = buildPorts()
     let result: SyncCoverArtResult | null = null
@@ -64,24 +59,13 @@ describe('Testing syncCoverArt input ports', () => {
         result = null
       })
 
-      it('Then only the new games should be downloaded and saved', () => {
-        expect(result!.report.downloaded.map(({ slug }) => slug))
+      it('Then only the new games should be matched', () => {
+        expect(result!.report.matched.map(({ slug }) => slug))
           .toEqual(['stray', 'halo'])
-        expect(ports.saveImage).toHaveBeenCalledWith(
-          'stray.jpg',
-          new Uint8Array([1, 2, 3])
-        )
-        expect(ports.saveImage).toHaveBeenCalledTimes(2)
       })
 
-      it('And the images should come from the IGDB cover URL', () => {
-        expect(ports.downloadImage).toHaveBeenCalledWith(
-          'https://images.test/upload/t_cover_big/co1.jpg'
-        )
-      })
-
-      it('And the cached game should be counted but never queried', () => {
-        expect(result!.report.alreadyCached).toBe(1)
+      it('And the matched game should be counted but never queried', () => {
+        expect(result!.report.alreadyMatched).toBe(1)
         expect(ports.client.searchByName).not.toHaveBeenCalledWith('Cached')
       })
 
@@ -100,35 +84,12 @@ describe('Testing syncCoverArt input ports', () => {
     })
   })
 
-  describe('Given a game whose manifest entry exists but whose file is missing', () => {
-    const ports = buildPorts()
-    const input = {
-      ...baseInput,
-      games: [buildGame({ slug: 'lost' })],
-      manifest: { lost: cachedEntry },
-    }
-
-    describe('When the art is synced', () => {
-      it('Then it should re-download from the known image without asking IGDB', async () => {
-        const { report } = await syncCoverArt(input, ports)
-
-        expect(report.downloaded).toHaveLength(1)
-        expect(ports.client.searchByName).not.toHaveBeenCalled()
-        expect(ports.downloadImage).toHaveBeenCalledWith(
-          'https://images.test/upload/t_cover_big/co3.jpg'
-        )
-        expect(ports.pause).not.toHaveBeenCalled()
-      })
-    })
-  })
-
-  describe('Given a refresh request for a cached game plus an unknown slug', () => {
+  describe('Given a refresh request for a matched game plus an unknown slug', () => {
     const ports = buildPorts()
     const input = {
       ...baseInput,
       games: [buildGame({ name: 'Stray', slug: 'stray' })],
       manifest: { stray: cachedEntry },
-      existingFileNames: ['stray.jpg'],
       refreshSlugs: ['stray', 'ghost'],
     }
     let result: SyncCoverArtResult | null = null
@@ -142,9 +103,9 @@ describe('Testing syncCoverArt input ports', () => {
         result = null
       })
 
-      it('Then it should resolve and download it again', () => {
+      it('Then it should ask IGDB about it again', () => {
         expect(ports.client.searchByName).toHaveBeenCalledWith('Stray')
-        expect(result!.report.downloaded).toHaveLength(1)
+        expect(result!.report.matched).toHaveLength(1)
       })
 
       it('And it should report the unknown slug', () => {
@@ -182,7 +143,7 @@ describe('Testing syncCoverArt input ports', () => {
     })
   })
 
-  describe('Given IGDB has nothing for one game and the image host fails for another', () => {
+  describe('Given IGDB has nothing for one game and errors for another', () => {
     const input = {
       ...baseInput,
       games: [
@@ -199,16 +160,17 @@ describe('Testing syncCoverArt input ports', () => {
         result = await syncCoverArt(input, buildPorts({
           client: {
             authenticate: vi.fn(async () => undefined),
-            searchByName: vi.fn(async (name: string) =>
-              name === 'Nothing' ? [] : [buildIgdbGame({ name })]
-            ),
+            searchByName: vi.fn(async (name: string) => {
+              if (name === 'Broken') {
+                throw new Error('HTTP 500')
+              }
+
+              return name === 'Nothing' ? [] : [buildIgdbGame({ name })]
+            }),
             findById: vi.fn(),
             findTimesToBeat: vi.fn(),
             findByIds: vi.fn(),
           },
-          downloadImage: vi.fn()
-            .mockRejectedValueOnce(new Error('HTTP 500'))
-            .mockResolvedValue(new Uint8Array([9])),
         }))
       })
 
@@ -223,7 +185,7 @@ describe('Testing syncCoverArt input ports', () => {
       it('And the failure should be recorded without stopping the run', () => {
         expect(result!.report.failed)
           .toEqual([{ slug: 'broken', reason: 'HTTP 500' }])
-        expect(result!.report.downloaded.map(({ slug }) => slug))
+        expect(result!.report.matched.map(({ slug }) => slug))
           .toEqual(['fine'])
       })
 
@@ -233,13 +195,12 @@ describe('Testing syncCoverArt input ports', () => {
     })
   })
 
-  describe('Given every game is already cached', () => {
+  describe('Given every game is already matched', () => {
     const ports = buildPorts()
     const input = {
       ...baseInput,
       games: [buildGame({ slug: 'cached' })],
       manifest: { cached: cachedEntry },
-      existingFileNames: ['cached.jpg'],
     }
 
     describe('When the art is synced', () => {
@@ -292,8 +253,8 @@ describe('Testing syncCoverArt input ports', () => {
       it('Then it should report nothing to do', async () => {
         const { report } = await syncCoverArt(baseInput, buildPorts())
 
-        expect(report.downloaded).toEqual([])
-        expect(report.alreadyCached).toBe(0)
+        expect(report.matched).toEqual([])
+        expect(report.alreadyMatched).toBe(0)
       })
     })
   })
@@ -318,13 +279,13 @@ describe('Testing syncCoverArt input ports', () => {
 
       it('Then the release on the console\'s platform should be chosen', () => {
         expect(ports.client.searchByName).toHaveBeenCalledWith('Silent Hill 2')
-        expect(ports.saveImage).toHaveBeenCalledTimes(1)
+        expect(ports.client.searchByName).toHaveBeenCalledTimes(1)
       })
 
       it('And the report should record it as an exact match', async () => {
         const result = await syncCoverArt(input, ports)
 
-        expect(result.report.downloaded[0]).toMatchObject({
+        expect(result.report.matched[0]).toMatchObject({
           igdbId: 2,
           matchKind: 'exact',
         })
@@ -340,7 +301,6 @@ describe('Testing syncCoverArt input ports', () => {
         buildGame({ name: 'Same', slug: 'two' }),
       ],
       manifest: { gone: cachedEntry },
-      existingFileNames: ['gone.jpg'],
     }
 
     describe('When the art is synced', () => {

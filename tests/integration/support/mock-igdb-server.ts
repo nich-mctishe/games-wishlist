@@ -28,7 +28,7 @@ export class MockIgdbServer {
   rejectCredentials = false
   private readonly searches = new Map<string, CatalogueGame[]>()
   private readonly gamesById = new Map<number, CatalogueGame>()
-  private readonly failingImageIds = new Set<string>()
+  private readonly failingSearches = new Set<string>()
   private server: Server | undefined
   private port = 0
 
@@ -49,8 +49,8 @@ export class MockIgdbServer {
     ])
   }
 
-  failImage(imageId: string): void {
-    this.failingImageIds.add(imageId)
+  failSearchFor(searchedName: string): void {
+    this.failingSearches.add(searchedName)
   }
 
   clearRequests(): void {
@@ -101,10 +101,6 @@ export class MockIgdbServer {
       return this.handleTimesToBeat(request, body, response)
     }
 
-    if (path.startsWith('/images/t_cover_big/')) {
-      return this.handleImage(path, response)
-    }
-
     response.writeHead(404).end()
   }
 
@@ -133,6 +129,13 @@ export class MockIgdbServer {
     }
 
     const searchMatch = /search "((?:[^"\\]|\\.)*)"/.exec(body)
+
+    if (searchMatch && this.failingSearches.has(searchMatch[1])) {
+      response.writeHead(500).end()
+
+      return
+    }
+
     const idMatch = /where id = \(?([\d,]+)\)?;/.exec(body)
     const results = searchMatch
       ? this.searches.get(searchMatch[1]) ?? []
@@ -181,18 +184,5 @@ export class MockIgdbServer {
 
     response.writeHead(200, { 'Content-Type': 'application/json' })
     response.end(JSON.stringify(rows))
-  }
-
-  private handleImage(path: string, response: ServerResponse): void {
-    const imageId = path.split('/').pop()!.replace('.jpg', '')
-
-    if (this.failingImageIds.has(imageId)) {
-      response.writeHead(500).end()
-
-      return
-    }
-
-    response.writeHead(200, { 'Content-Type': 'image/jpeg' })
-    response.end(Buffer.from(`JPEG:${imageId}`))
   }
 }

@@ -1,7 +1,7 @@
 import type { ArtManifestEntry } from './art-manifest-entry'
 import type { SharedCover } from './shared-cover'
 
-export type DownloadedCover = {
+export type MatchedCover = {
   slug: string
   igdbName: string
   igdbId: number
@@ -9,10 +9,10 @@ export type DownloadedCover = {
 }
 
 export type SyncReport = {
-  downloaded: DownloadedCover[]
+  matched: MatchedCover[]
   notFound: string[]
   failed: { slug: string, reason: string }[]
-  alreadyCached: number
+  alreadyMatched: number
   unknownRefreshSlugs: string[]
   unusedOverrideSlugs: string[]
   sharedCovers: SharedCover[]

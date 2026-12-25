@@ -34,12 +34,14 @@ Pull requests run the same check.
 
 ## Cover art
 
-Covers come from [IGDB](https://www.igdb.com) and are committed to
-`public/art/`, so the published site never depends on IGDB being reachable.
+Covers come from [IGDB](https://www.igdb.com). Nothing is downloaded or
+stored: `config/art-manifest.json` records which IGDB game each title matched
+and its image id, and the page links straight to IGDB's image host. If that
+host is unreachable a cover simply does not load.
 
 ```bash
 cp .env.example .env.local      # or export the variables from ~/.zshrc
-yarn art:fetch                  # fetch covers for games that have none
+yarn art:fetch                  # match games that have no cover yet
 yarn art:fetch --refresh stray  # fetch one game's cover again
 yarn art:search "Silent Hill"    # list IGDB candidates and ids, best first
 yarn facts:fetch            # save IGDB synopsis, genres, time to beat
@@ -75,7 +77,6 @@ yarn availability --apply      # add the consoles IGDB lists (--prune also remov
 
 ```
 config/            wishlist.yaml (the data), art manifest, IGDB overrides
-public/art/        cover images, one per game
 src/
   app/             Next.js page and layout (thin)
   components/      one MUI component per folder, with its test

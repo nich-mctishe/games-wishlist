@@ -1,13 +1,10 @@
 import { Given, Then, When } from '@cucumber/cucumber'
 import type { DataTable } from '@cucumber/cucumber'
 import assert from 'node:assert/strict'
-import { readFile, readdir, rm, writeFile } from 'node:fs/promises'
+import { access, readFile, writeFile } from 'node:fs/promises'
 import { CLIENT_SECRET } from '../support/mock-igdb-server'
 import { runCommand } from '../support/run-command'
 import type { PipelineWorld } from '../support/world'
-
-const readArtFolder = (world: PipelineWorld) =>
-  readdir(world.absolutePath('public/art')).catch(() => [] as string[])
 
 const readManifest = async (world: PipelineWorld) =>
   JSON.parse(await readFile(world.absolutePath('config/art-manifest.json'), 'utf8'))
@@ -94,9 +91,9 @@ Given(
 )
 
 Given(
-  'the image host fails for image {string}',
-  function (this: PipelineWorld, imageId: string) {
-    this.server.failImage(imageId)
+  'IGDB fails when it is searched for {string}',
+  function (this: PipelineWorld, searchedName: string) {
+    this.server.failSearchFor(searchedName)
   }
 )
 
@@ -128,13 +125,6 @@ Given('the cover art has already been fetched', async function (this: PipelineWo
   this.server.clearRequests()
 })
 
-Given(
-  'the image {string} has been deleted',
-  async function (this: PipelineWorld, fileName: string) {
-    await rm(this.absolutePath(`public/art/${fileName}`))
-  }
-)
-
 When('I fetch the cover art', async function (this: PipelineWorld) {
   await fetchCoverArt(this, [])
 })
@@ -147,35 +137,9 @@ When(
 )
 
 Then(
-  'the art folder contains {string} and {string}',
-  async function (this: PipelineWorld, first: string, second: string) {
-    const names = await readArtFolder(this)
-
-    assert.ok(names.includes(first), `${first} missing from ${names}`)
-    assert.ok(names.includes(second), `${second} missing from ${names}`)
-  }
-)
-
-Then(
-  'the art folder contains {string}',
-  async function (this: PipelineWorld, fileName: string) {
-    assert.ok((await readArtFolder(this)).includes(fileName))
-  }
-)
-
-Then(
-  'the art folder does not contain {string}',
-  async function (this: PipelineWorld, fileName: string) {
-    assert.ok(!(await readArtFolder(this)).includes(fileName))
-  }
-)
-
-Then(
-  'the image {string} is the cover with image id {string}',
-  async function (this: PipelineWorld, fileName: string, imageId: string) {
-    const content = await readFile(this.absolutePath(`public/art/${fileName}`), 'utf8')
-
-    assert.equal(content, `JPEG:${imageId}`)
+  'the art manifest records the cover with image id {string} for {string}',
+  async function (this: PipelineWorld, imageId: string, slug: string) {
+    assert.equal((await readManifest(this))[slug]?.imageId, imageId)
   }
 )
 
@@ -206,6 +170,13 @@ Then(
     assert.equal((await readManifest(this))[slug], undefined)
   }
 )
+
+Then('no art manifest is written', async function (this: PipelineWorld) {
+  await assert.rejects(
+    access(this.absolutePath('config/art-manifest.json')),
+    { code: 'ENOENT' }
+  )
+})
 
 Then('IGDB received no requests', function (this: PipelineWorld) {
   assert.deepEqual(this.server.requests, [])

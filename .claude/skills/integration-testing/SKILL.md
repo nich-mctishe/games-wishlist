@@ -33,7 +33,7 @@ Run: `yarn test:integration:pipeline`.
 Rules:
 
 1. Features read as behaviour for the owner, not implementation:
-   `Scenario: Games that are already cached are never queried again`.
+   `Scenario: Games that are already matched are never queried again`.
 2. `Given` sets up files and the mock server, `When` runs exactly one command,
    `Then` asserts on exit code, output, files and what the mock received.
 3. Steps shared by several features go in `shared.steps.ts`.

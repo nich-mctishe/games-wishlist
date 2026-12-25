@@ -1,7 +1,7 @@
 Feature: Fetching cover art
   As the owner of the wishlist
-  I want cover art downloaded once and cached in the repository
-  So that the published site shows covers without depending on IGDB
+  I want each game matched to its IGDB cover once and the match recorded
+  So that the site can link straight to IGDB's image, with nothing to store
 
   Background:
     Given a project whose wishlist contains these games:
@@ -13,28 +13,20 @@ Feature: Fetching cover art
       | Stray           | 10 | costray |
       | Alien Isolation | 20 | coalien |
 
-  Scenario: New games get their cover art downloaded and recorded
+  Scenario: New games are matched and their cover image ids recorded
     When I fetch the cover art
     Then the command succeeds
-    And the art folder contains "stray.jpg" and "alien-isolation.jpg"
-    And the image "stray.jpg" is the cover with image id "costray"
+    And the art manifest records the cover with image id "costray" for "stray"
+    And the art manifest records the cover with image id "coalien" for "alien-isolation"
     And the art manifest records "stray" as an "exact" match
-    And the output mentions "Downloaded: 2"
+    And the output mentions "Matched: 2"
 
-  Scenario: Games that are already cached are never queried again
+  Scenario: Games that are already matched are never queried again
     Given the cover art has already been fetched
     When I fetch the cover art
     Then the command succeeds
     And IGDB received no requests
-    And the output mentions "Already cached: 2"
-
-  Scenario: A deleted image is restored without asking IGDB which game it is
-    Given the cover art has already been fetched
-    And the image "stray.jpg" has been deleted
-    When I fetch the cover art
-    Then the command succeeds
-    And the art folder contains "stray.jpg"
-    And IGDB was not searched for any game
+    And the output mentions "Already matched: 2"
 
   Scenario: Refreshing one game queries only that game
     Given the cover art has already been fetched
@@ -65,16 +57,14 @@ Feature: Fetching cover art
     Given the wishlist also contains "Totally Unknown Game"
     When I fetch the cover art
     Then the command succeeds
-    And the art folder contains "stray.jpg"
+    And the art manifest records "stray" as an "exact" match
     And the output mentions "No cover found on IGDB"
     And the output mentions "totally-unknown-game"
 
-  Scenario: One broken image does not stop the others
-    Given the image host fails for image "costray"
+  Scenario: A failed lookup for one game does not stop the others
+    Given IGDB fails when it is searched for "Stray"
     When I fetch the cover art
     Then the command fails
-    And the art folder contains "alien-isolation.jpg"
-    And the art folder does not contain "stray.jpg"
     And the art manifest records "alien-isolation" as an "exact" match
     And the art manifest has no entry for "stray"
     And the output mentions "Failed: 1"
@@ -91,14 +81,15 @@ Feature: Fetching cover art
     When I fetch the cover art
     Then the command fails
     And the output mentions "HTTP 403"
-    And the art folder is empty
+    And no art manifest is written
     And the output never contains the client secret
 
   Scenario: Credentials can come from a git-ignored .env.local file
     Given the credentials are in the project's .env.local file instead of the environment
     When I fetch the cover art
     Then the command succeeds
-    And the art folder contains "stray.jpg" and "alien-isolation.jpg"
+    And the art manifest records "stray" as an "exact" match
+    And the art manifest records "alien-isolation" as an "exact" match
 
   Scenario: A bundle that IGDB lists first is not chosen over the game
     Given the wishlist also contains "Halo Infinite"

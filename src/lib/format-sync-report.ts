@@ -1,12 +1,11 @@
 import type { SyncReport } from '../types/sync-report'
-import { buildArtFileName } from './build-art-file-name'
 
 function section(title: string, lines: string[]): string[] {
   return lines.length === 0 ? [] : ['', `### ${title}`, ...lines]
 }
 
 export function formatSyncReport(report: SyncReport): string {
-  const needsReview = report.downloaded
+  const needsReview = report.matched
     .filter(({ matchKind }) => matchKind === 'closest')
     .map(({ slug, igdbName, igdbId }) =>
       `- \`${slug}\` matched "${igdbName}" (IGDB id ${igdbId}). If wrong, ` +
@@ -19,8 +18,8 @@ export function formatSyncReport(report: SyncReport): string {
   return [
     '## Cover art sync',
     '',
-    `- Downloaded: ${report.downloaded.length}`,
-    `- Already cached: ${report.alreadyCached}`,
+    `- Matched: ${report.matched.length}`,
+    `- Already matched: ${report.alreadyMatched}`,
     `- Not found: ${report.notFound.length}`,
     `- Failed: ${report.failed.length}`,
     ...section('Needs review (closest match, not exact)', needsReview.length > 0
@@ -47,8 +46,7 @@ export function formatSyncReport(report: SyncReport): string {
     ...section(
       'Covers for games no longer on the wishlist',
       report.staleCoverSlugs.map((slug) =>
-        `- \`${slug}\`: delete public/art/${buildArtFileName(slug)} and its ` +
-        'entry in config/art-manifest.json'
+        `- \`${slug}\`: delete its entry in config/art-manifest.json`
       )
     ),
     ...section(

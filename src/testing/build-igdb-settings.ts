@@ -8,7 +8,6 @@ export function buildIgdbSettings(
     clientSecret: 'client-secret',
     tokenUrl: 'https://auth.test/token',
     apiUrl: 'https://api.test/v4',
-    imageBaseUrl: 'https://images.test/upload',
     requestDelayMilliseconds: 0,
     ...overrides,
   }
