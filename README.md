@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Games Wishlist
 
-## Getting Started
+A personal video-game wishlist, filterable by console, published as a static
+site on GitHub Pages. The list lives in [`config/wishlist.yaml`](config/wishlist.yaml);
+edit it, merge, and the site updates itself.
 
-First, run the development server:
+See [`ROADMAP.md`](ROADMAP.md) for where it is going.
+
+## Quick start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+nvm use                 # Node version from .nvmrc
+corepack enable         # provides the Yarn version pinned in package.json
+yarn install
+yarn dev                # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Adding a game
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Add an entry to `config/wishlist.yaml`:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```yaml
+- name: Stray
+  slug: stray                 # lower-case words joined by hyphens, unique
+  consoles: [ps4, ps5]        # slugs from the consoles list above
+  owned: false
+  played: false
+  # ownedOn: [ps5]            # required when owned: true
+```
 
-## Learn More
+Then run `yarn validate`. It catches duplicate slugs, unknown consoles,
+misspelled fields, and inconsistent ownership before the site is built.
+Pull requests run the same check.
 
-To learn more about Next.js, take a look at the following resources:
+## Cover art
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Covers come from [IGDB](https://www.igdb.com) and are committed to
+`public/art/`, so the published site never depends on IGDB being reachable.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+cp .env.example .env.local      # or export the variables from ~/.zshrc
+yarn art:fetch                  # fetch covers for games that have none
+yarn art:fetch --refresh stray  # fetch one game's cover again
+```
 
-## Deploy on Vercel
+- Games are matched by title. The report flags any match that was not exact;
+  if one is wrong, put the correct IGDB id in
+  [`config/igdb-overrides.yaml`](config/igdb-overrides.yaml) and refresh it.
+- `config/art-manifest.json` records which IGDB game each cover came from.
+  Games already in it are never queried again.
+- CI does this for you: the **Update cover art** workflow opens a pull request
+  whenever the wishlist changes, and weekly.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Commands
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Command | Purpose |
+|---------|---------|
+| `yarn dev` | Run locally |
+| `yarn build` | Validate data, then build the static site into `out/` |
+| `yarn validate` | Check the data files in `config/` |
+| `yarn lint` | ESLint |
+| `yarn typecheck` | TypeScript |
+| `yarn test:coverage` | Unit tests, failing below 80% coverage |
+| `yarn test:integration` | UI and pipeline integration tests |
+| `yarn art:fetch` | Fetch missing cover art |
+
+## How the code is organised
+
+```
+config/            wishlist.yaml (the data), art manifest, IGDB overrides
+public/art/        cover images, one per game
+src/
+  app/             Next.js page and layout (thin)
+  components/      one MUI component per folder, with its test
+  hooks/           React state glue
+  services/        orchestration: load data, sync cover art, CLI runners
+  lib/             pure functions: filtering, sorting, matching, parsing
+  io/              the only code with side effects: files, network, process
+  schemas/ types/  Zod schemas and the types inferred from them
+  testing/         test builders and helpers
+tools/             command-line entry points (thin)
+tests/integration/ UI tests and Cucumber pipeline tests
+```
+
+Each file holds one function or component, and each layer depends only on the
+ones below it. The rules are in [`CLAUDE.md`](CLAUDE.md) and `.claude/rules/`.
+
+## Testing
+
+Everything has unit tests (Vitest and Testing Library) and integration tests
+(the real page against the real YAML, and the real command-line tools against
+a local mock of Twitch and IGDB). No test needs network access or credentials.
+
+## Deployment
+
+Pushes to `main` build and publish to GitHub Pages through
+`.github/workflows/deploy.yml`. One-time repository setup, including rotating
+the IGDB credentials, is in
+[`docs/runbooks/repository-setup.md`](docs/runbooks/repository-setup.md).
