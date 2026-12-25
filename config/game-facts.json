@@ -1,0 +1,1197 @@
+{
+  "a-way-out": {
+    "igdbId": 36897,
+    "summary": "A Way Out is a cooperative action-adventure game designed exclusively for two-player split-screen play, either locally or online. Each player controls one of two protagonists, Leo and Vincent, who form a reluctant partnership to break out of prison. Gameplay involves stealth, combat, driving, and environmental puzzle-solving, with both characters taking different cooperative roles in each situation. The game features a branching narrative that unfolds simultaneously for both players through its split-screen presentation.",
+    "genres": [
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 5,
+      "normalPaceHours": 6,
+      "completionistHours": 7,
+      "reportCount": 13
+    }
+  },
+  "alien-isolation": {
+    "igdbId": 4754,
+    "summary": "Alien: Isolation is a survival horror game based on the Alien franchise. As Amanda Ripley, daughter of Ellen Ripley, you will navigate through an increasingly volatile world as you find yourself confronted on all sides by a panicked population and an unpredictable Alien. You must scavenge resources, improvise solutions and use your wits, not just to succeed in your mission but to simply stay alive. In addition to the main story mode there's Survivor mode in which the player needs to escape from a specially designed map fulfilling secondary objectives along the way, while being aggressively hunted by the alien. This mode includes online leaderboards.",
+    "genres": [
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 21,
+      "completionistHours": 32,
+      "reportCount": 8
+    }
+  },
+  "anno-1800": {
+    "igdbId": 55036,
+    "summary": "Anno 1800: Lead the Industrial Revolution! Welcome to the dawn of the Industrial Age. The path you choose will define your world. Are you an innovator or an exploiter? A conqueror or a liberator? How the world remembers your name is up to you.",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Simulator",
+      "Strategy"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 16,
+      "normalPaceHours": 29,
+      "completionistHours": 140,
+      "reportCount": 1
+    }
+  },
+  "assassins-creed-valhalla": {
+    "igdbId": 133004,
+    "summary": "Assassin's Creed Valhalla is an open-world action role-playing game set primarily in ninth-century England and Norway. The player controls Eivor, a Viking who leads a clan from Norway to establish a new settlement in England amid conflicts between rival kingdoms.\n\nGameplay combines exploration, melee and ranged combat, raids, character progression, dialogue choices, and settlement management. Players can form alliances with regional leaders, acquire equipment and abilities, and expand their settlement by constructing and upgrading buildings.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 50,
+      "normalPaceHours": 105,
+      "completionistHours": 174,
+      "reportCount": 11
+    }
+  },
+  "black-and-white-2": {
+    "igdbId": 1921,
+    "summary": "In the game, the player takes the role of a god called from the void (nothingness) to help those who invoked them. However, the player is not an omnipotent style god, but rather a god who rises and falls with his believers and the player must help develop their nature according to their good or evil desires. The player also has a creature, their physical representation in the world, which takes the form of an anthropomorphic ape, lion, wolf, turtle, cow, or tiger. Its physical manifestation can grow to an immense size, and adopt a good or evil persona separate of the player's. They develop their character as the player rewards or punishes their actions. In addition to the god simulation and city-building elements introduced in the original Black & White, Black & White 2 also features elements of real-time strategy gameplay, with the addition of controllable warfare and fighting units.",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Role-playing (RPG)",
+      "Simulator",
+      "Strategy",
+      "Adventure"
+    ]
+  },
+  "black-myth-wukong": {
+    "igdbId": 136879,
+    "summary": "Black Myth: Wukong is an action role-playing game developed by Game Science, inspired by the classical Chinese novel Journey to the West. Players control the Destined One, a staff-wielding monkey protagonist, through mostly linear levels interspersed with expansive areas. The game features Soulslike elements, a flexible skill system, and boss encounters of varying intensity. It was the first installment in the Black Myth series and is widely regarded as the first AAA game from the Chinese video game industry.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Hack and slash/Beat 'em up",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 26,
+      "normalPaceHours": 44,
+      "completionistHours": 68,
+      "reportCount": 9
+    }
+  },
+  "blackwake": {
+    "igdbId": 14206,
+    "summary": "Blackwake is a multiplayer team-based shooter centered around naval battles for PC and Mac. Set during the Age of Sail, Blackwake focuses largely on team-based tactics and overall team cooperation. Organizing a ship broadside, assisting your captain in navigating various weather conditions, or just being part of the gun crew - there are many roles to be filled in this shooter.",
+    "genres": [
+      "Shooter",
+      "Simulator",
+      "Strategy",
+      "Indie"
+    ]
+  },
+  "cities-skylines": {
+    "igdbId": 9066,
+    "summary": "Cities: Skylines is a single-player city-building simulation game. Players manage all aspects of a growing city including zoning residential, commercial, and industrial areas, constructing infrastructure such as roads, public transit, and utilities, and balancing budgets through taxation and services. The game features a transport system, modding support through the Steam Workshop, and a progression system that unlocks new buildings and services as the city's population grows.",
+    "genres": [
+      "Simulator",
+      "Strategy"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 16,
+      "normalPaceHours": 88,
+      "completionistHours": 56,
+      "reportCount": 4
+    }
+  },
+  "cities-skylines-2": {
+    "igdbId": 240902,
+    "summary": "Create and manage your own city without restrictions. Offering a deep simulation and a living economy, Cities: Skylines II will challenge your decision-making skills and allow you to build the cities of your dreams. Get ready for a new epic scale in the most realistic city builder - ever.",
+    "genres": [
+      "Simulator",
+      "Strategy"
+    ]
+  },
+  "civilisation-6": {
+    "igdbId": 19130,
+    "summary": "Civilization VI is a 4X turn-based strategy game in which players guide a civilization from its founding as a small settlement through multiple eras of development. Players explore a procedurally generated map, found cities, research technologies, develop culture, engage in diplomacy, and compete against AI or human opponents to achieve victory through military dominance, scientific advancement, cultural influence, religious conversion, or diplomatic consensus. A key design change from its predecessor is the \"unstacking\" of cities, requiring players to place districts on surrounding tiles rather than stacking all improvements in the city center, making terrain and geography central to strategic planning. The game received two major expansions, Rise and Fall and Gathering Storm, which introduced mechanics like city loyalty, golden/dark ages, climate change, and natural disasters. It was succeeded by Civilization VII in 2025.",
+    "genres": [
+      "Simulator",
+      "Strategy",
+      "Turn-based strategy (TBS)"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 28,
+      "normalPaceHours": 63,
+      "reportCount": 3
+    }
+  },
+  "civilisation-7": {
+    "igdbId": 305006,
+    "summary": "Rule as one of many legendary leaders from throughout history. Establish your civilization, construct cities and architectural wonders to expand your territory, conquer or cooperate with rival civilizations in pursuit of prosperity, and explore the far reaches of the unknown world. Will you build an empire that stands the test of time?",
+    "genres": [
+      "Simulator",
+      "Strategy",
+      "Turn-based strategy (TBS)",
+      "Tactical"
+    ]
+  },
+  "company-of-heroes-3": {
+    "igdbId": 156150,
+    "summary": "The legendary strategy franchise is back! Company of Heroes 3 is the ultimate package of action, tactics and strategy. Take charge in the heat of real-time battle, then command as a General guiding the overall campaign where every decision matters. ​\n\nOverwhelm your opponents with new and familiar factions, units, and international Battlegroups. Command ground, air and naval forces and build supply lines to crush enemy advances on the new Dynamic Campaign Map - no two playthroughs are ever alike! Play at your own pace across campaign and skirmish modes before diving into blistering multiplayer action. Discover the untold stories of a stunning Mediterranean theatre, featuring next generation destructible environments, all powered by Relic's proprietary Essence Engine.",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Strategy",
+      "Turn-based strategy (TBS)",
+      "Tactical"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 30,
+      "normalPaceHours": 40,
+      "completionistHours": 60,
+      "reportCount": 1
+    }
+  },
+  "crash-team-racing-nitro-fueled": {
+    "igdbId": 113113,
+    "summary": "Crash Team Racing Nitro-Fueled is a kart racing game developed by Beenox and published by Activision. It is a remaster of Crash Team Racing, which was originally developed by Naughty Dog for the PlayStation.",
+    "genres": [
+      "Racing",
+      "Arcade"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 10,
+      "normalPaceHours": 15,
+      "completionistHours": 48,
+      "reportCount": 3
+    }
+  },
+  "crusader-kings-3": {
+    "igdbId": 124954,
+    "summary": "Crusader Kings III is the newest generation in the medieval role-playing grand strategy game series Crusader Kings. Expand and improve your realm, whether a mighty kingdom or modest county. Use marriage, diplomacy and war to increase your power and prestige in a meticulously detailed map that stretches from Spain to India, Scandinavia to Central Africa.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Simulator",
+      "Strategy"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 43,
+      "reportCount": 1
+    }
+  },
+  "cyberpunk-2077": {
+    "igdbId": 1877,
+    "summary": "Cyberpunk 2077 is an open-world action-adventure game set in Night City, a sprawling metropolis driven by power, glamour, and body modification. Players assume the role of V, a mercenary outlaw in pursuit of a unique implant that holds the key to immortality. The game allows extensive customization of cyberware, skills, and playstyle. Choices made throughout the journey influence both the narrative and the world.",
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 33,
+      "normalPaceHours": 73,
+      "completionistHours": 129,
+      "reportCount": 22
+    }
+  },
+  "death-stranding": {
+    "igdbId": 19564,
+    "summary": "Death Stranding is an action game set in a post-apocalyptic United States.\n\nPlayers control Sam Porter Bridges, a courier tasked with reconnecting isolated cities via a communication network while delivering essential cargo. The gameplay blends traversal, resource management, and narrative elements, with a focus on social connectivity through asynchronous multiplayer. It is known for its unique mechanics, atmospheric world, and philosophical themes.",
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 36,
+      "normalPaceHours": 62,
+      "completionistHours": 125,
+      "reportCount": 22
+    }
+  },
+  "death-stranding-2": {
+    "igdbId": 228530,
+    "summary": "Death Stranding 2: On the Beach is a third-person action-adventure game set in a post-apocalyptic world ravaged by otherworldly creatures. Players control Sam Porter Bridges, a retired porter, as he traverses the open worlds of Mexico and Australia to connect isolated survivors to a wireless communication network called the Chiral Network. The core gameplay revolves around delivering packages across hazardous terrain, managing cargo weight, building infrastructure like roads and monorails, and navigating natural disasters. Combat has a greater focus than its predecessor, offering lethal and non-lethal options alongside stealth approaches. The game features asynchronous online elements where players can build structures visible to others.",
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 35,
+      "normalPaceHours": 68,
+      "completionistHours": 117,
+      "reportCount": 8
+    }
+  },
+  "elden-ring": {
+    "igdbId": 119133,
+    "summary": "Elden Ring is an action RPG developed by FromSoftware and published by Bandai Namco Entertainment, released in February 2022. Directed by Hidetaka Miyazaki, with world-building contributions from novelist George R. R. Martin, the game features an expansive open world called the Lands Between. Players assume the role of a customisable character known as the Tarnished, who must explore this world, battle formidable enemies, and seek to restore the Elden Ring to become the Elden Lord.\n\nThe game builds on the challenging gameplay mechanics familiar from the Dark Souls series but introduces a more open-ended structure with vast exploration, dynamic weather, and a day-night cycle. It offers deep lore, complex characters, and an interconnected world filled with secrets, dungeons, and powerful bosses.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 44,
+      "normalPaceHours": 115,
+      "completionistHours": 173,
+      "reportCount": 29
+    }
+  },
+  "empire-total-war": {
+    "igdbId": 441,
+    "summary": "Empire: Total War introduces a host of revolutionary new features, including true 3D naval combat. For the first time in the Total War series, you will be able to intuitively command single ships or vast fleets upon seascapes rich with extraordinary water and weather effects that play a huge role in your eventual glorious success or ignominious defeat. After pummelling your enemy with cannon fire, close in to grapple their ship and prepare to board, taking control of your men as they fight hand-to-hand on the decks of these wooden behemoths.\n\nIn addition, Empire: Total War will see further enhancements to the Total War series’ signature 3D battles and turn-based campaign map. Real-time battles will pose new challenges with the addition of cannon and musket, challenging players to master new formations and tactics as a result of the increasing role of gunpowder within warfare. And the Campaign Map for many, the heart of Total War introduces a variety of new and upgraded elements, including new systems for Trade, Diplomacy and Espionage with agents; a refined and streamlined UI; improved Advisors; and a vastly extended scope, taking in the riches of India, the turbulence of Europe and, for the first time, the untapped potential of the United States of America.",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Strategy",
+      "Turn-based strategy (TBS)",
+      "Tactical"
+    ]
+  },
+  "europa-universalis-4": {
+    "igdbId": 1904,
+    "summary": "Rule your land and dominate the world with unparalleled freedom, depth and historical accuracy. Write a new history of the world and build an empire for the ages.",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Simulator",
+      "Strategy"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 171,
+      "reportCount": 2
+    }
+  },
+  "fallout-4": {
+    "igdbId": 9630,
+    "summary": "Bethesda Game Studios welcome you to the world of Fallout 4, their most ambitious game ever, and the next generation of open-world gaming. As the sole survivor of Vault 111, you enter a world destroyed by nuclear war. Every second is a fight for survival, and every choice is yours. Only you can rebuild and determine the fate of the Wasteland. Welcome home.",
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 17,
+      "normalPaceHours": 75,
+      "completionistHours": 197,
+      "reportCount": 19
+    }
+  },
+  "far-cry-6": {
+    "igdbId": 126290,
+    "summary": "Dive into the gritty world of a modern-day guerrilla revolution to liberate a nation from its oppressive dictators. Welcome to Yara, a tropical paradise frozen in time. Far Cry 6 thrusts players into a modern-day guerrilla revolution. As dictator of Yara, Anton Castillo is intent on restoring his nation back to its former glory by any means, with his son, Diego, following in his bloody footsteps. Become a guerrilla fighter and liberate Yara.",
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 30,
+      "normalPaceHours": 36,
+      "completionistHours": 54,
+      "reportCount": 6
+    }
+  },
+  "final-fantasy-15": {
+    "igdbId": 359,
+    "summary": "Play as Noctis, the Crown Prince of the Kingdom of Lucis, as you seek to reclaim your homeland from the imperial army. With your closest friends along for the ride, you’ll travel through the breath-taking world of Eos, encountering larger-than-life beasts and unforgiving enemies. Face thrilling combat as you learn to master your weaponry and magic skills by channeling the power of your ancestors.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Hack and slash/Beat 'em up",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 19,
+      "normalPaceHours": 52,
+      "completionistHours": 80,
+      "reportCount": 7
+    }
+  },
+  "final-fantasy-16": {
+    "igdbId": 31551,
+    "summary": "A single-player action RPG set in a high-fantasy world where warring nations and powerful summoned Eikons shape political intrigue and personal vengeance. Players control Clive, a former shield bearer whose life is upended by tragedy. Engage in fast-paced, tactical real-time combat that blends heavy weapons, Eikon-driven abilities, and cinematic set pieces.\nDeeply narrative-driven, the game emphasizes character development, expansive locales to explore, and dramatic boss encounters while offering layered combat customization through combos, parries, and skill upgrades.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 30,
+      "normalPaceHours": 50,
+      "completionistHours": 86,
+      "reportCount": 9
+    }
+  },
+  "final-fantasy-7-rebirth": {
+    "igdbId": 133236,
+    "summary": "Final Fantasy VII Rebirth is the second entry in the Final Fantasy VII remake project, which retells the story of the genre-redefining RPG across three distinct games. Iconic heroes Cloud, Barret, Tifa, Aerith and Red XIII have escaped from the dystopian city Midgar and are now in pursuit of Sephiroth, the vengeful swordsman from Cloud’s past who was thought to be dead.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Strategy",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 54,
+      "normalPaceHours": 97,
+      "completionistHours": 101,
+      "reportCount": 15
+    }
+  },
+  "firewatch": {
+    "igdbId": 9730,
+    "summary": "Firewatch is a single-player first-person video game where you, as a man named Henry, explore the Wyoming wilderness after taking a summer job as a fire lookout. What is supposed to be a peaceful respite from your complicated life takes a turn when you start to question some of the things that are happening to you.\n\nYour only human connection is over a handheld radio, which you’ll use to speak with your supervisor Delilah about the things both of you are experiencing.",
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 4,
+      "normalPaceHours": 5,
+      "completionistHours": 6,
+      "reportCount": 28
+    }
+  },
+  "forza-horizon-5": {
+    "igdbId": 141503,
+    "summary": "Your Ultimate Horizon Adventure awaits! Explore the vibrant and ever-evolving open-world landscapes of Mexico with limitless, fun driving action in hundreds of the world’s greatest cars.",
+    "genres": [
+      "Racing"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 1,
+      "normalPaceHours": 1,
+      "completionistHours": 132,
+      "reportCount": 4
+    }
+  },
+  "gangs-of-sherwood": {
+    "igdbId": 208399,
+    "summary": "Fight the armies of the Sheriff of Nottingham and lead the rebellion, solo or in co-op with up to 4 players. Play as one of the Merry Men, combine your attacks, and free the people in this futuristic dystopia inspired by the legend of Robin Hood.",
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  "gas-station-simulator": {
+    "igdbId": 122522,
+    "summary": "Gas Station Simulator is all about renovating, expanding and running a gas station along a highway in the middle of a desert. Freedom of choice and multiple approaches to run your business and deal with pressure are key ingredients in this game.",
+    "genres": [
+      "Simulator",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "completionistHours": 40,
+      "reportCount": 1
+    }
+  },
+  "ghost-of-tsushima": {
+    "igdbId": 75235,
+    "summary": "Uncover the hidden wonders of Tsushima in this open-world action adventure. Forge a new path and wage an unconventional war for the freedom of Tsushima. Challenge opponents with your katana, master the bow to eliminate distant threats, develop stealth tactics to ambush enemies in order to win over the mongols.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Hack and slash/Beat 'em up",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 40,
+      "normalPaceHours": 49,
+      "completionistHours": 99,
+      "reportCount": 14
+    }
+  },
+  "ghost-of-yotei": {
+    "igdbId": 317627,
+    "summary": "The game takes place 300 years after Ghost of Tsushima. Set in the lands surrounding Mount Yōtei, a towering peak in the heart of Ezo, an area of Japan known as Hokkaido in present day.\n\nThe area is outside the rule of Japan, and filled with sprawling grasslands, snowy tundras, and unexpected dangers.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 30,
+      "normalPaceHours": 48,
+      "completionistHours": 56,
+      "reportCount": 5
+    }
+  },
+  "god-of-war": {
+    "igdbId": 19560,
+    "summary": "God of War is the sequel to God of War III as well as a continuation of the canon God of War chronology. Unlike previous installments, this game focuses on Norse mythology and follows an older and more seasoned Kratos and his son Atreus in the years since the third game. It is in this harsh, unforgiving world that he must fight to survive… and teach his son to do the same.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Hack and slash/Beat 'em up",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 31,
+      "normalPaceHours": 33,
+      "completionistHours": 48,
+      "reportCount": 34
+    }
+  },
+  "gran-turismo-7": {
+    "igdbId": 101006,
+    "summary": "Gran Turismo 7 brings together the very best features of the Real Driving Simulator. Whether you’re a competitive or casual racer, collector, tuner, livery designer or photographer – find your line with a staggering collection of game modes including fan-favorites like GT Campaign, Arcade and Driving School. With the reintroduction of the legendary GT Simulation Mode, buy, tune, race and sell your way through a rewarding solo campaign as you unlock new cars and challenges. And if you love going head-to-head with others, hone your skills and compete in the GT Sport Mode.",
+    "genres": [
+      "Racing",
+      "Simulator",
+      "Sport"
+    ]
+  },
+  "gta-6": {
+    "igdbId": 52189,
+    "summary": "Grand Theft Auto VI is an open-world action-adventure game developed by Rockstar Games. Set in the fictional U.S. state of Leonida, which includes Vice City and its surrounding regions, the game follows Jason Duval and Lucia Caminos, two criminals who become involved in a statewide conspiracy after a robbery goes wrong. Players can switch between the two protagonists while exploring the open world and completing story missions involving criminal activities, armed confrontations, and encounters with law enforcement. Gameplay combines driving, third-person combat, and exploration, plus optional activities like street racing, fishing, and other recreational pursuits.",
+    "genres": [
+      "Shooter",
+      "Racing",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 681,
+      "normalPaceHours": 3318,
+      "completionistHours": 175,
+      "reportCount": 13
+    }
+  },
+  "halo-infinite": {
+    "igdbId": 103281,
+    "summary": "Halo Infinite is a first-person shooter and the sixth mainline entry in the Halo series. The game features a semi-open world campaign set on the Forerunner ringworld Zeta Halo, where players control the supersoldier Master Chief in combat against the Banished, a mercenary faction of aliens and humans. Players traverse the environment on foot and in vehicles, capturing forward operating bases, rescuing Marines, and completing story missions that advance the narrative. Equipment such as the Grappleshot adds traversal and combat options. The multiplayer component is free-to-play and includes various competitive modes in 4v4 and 12v12 formats.",
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 9,
+      "normalPaceHours": 18,
+      "completionistHours": 23,
+      "reportCount": 6
+    }
+  },
+  "hogwarts-legacy": {
+    "igdbId": 136625,
+    "summary": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books. Now you can take control of the action and be at the center of your own adventure in the wizarding world. Embark on a journey through familiar and new locations as you explore and discover fantastic beasts, customize your character and craft potions, master spell casting, upgrade talents, and become the wizard you want to be. Discover the feeling of living at Hogwarts as you make allies, battle Dark wizards, and ultimately decide the fate of the wizarding world. Your legacy is what you make of it.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 24,
+      "normalPaceHours": 53,
+      "completionistHours": 81,
+      "reportCount": 28
+    }
+  },
+  "horizon-forbidden-west": {
+    "igdbId": 112874,
+    "summary": "Horizon Forbidden West continues Aloy’s story as she moves west to a far-future America to brave a majestic, but dangerous frontier where she’ll face awe-inspiring machines and mysterious new threats.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 40,
+      "normalPaceHours": 46,
+      "completionistHours": 86,
+      "reportCount": 10
+    }
+  },
+  "horizon-zero-dawn": {
+    "igdbId": 11156,
+    "summary": "Welcome to a vibrant world rich with the beauty of nature – but inhabited by awe-inspiring, highly advanced machines. As a young machine hunter named Aloy, you must unravel the mysteries of this world and find your own destiny.",
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 23,
+      "normalPaceHours": 59,
+      "completionistHours": 84,
+      "reportCount": 18
+    }
+  },
+  "intergalactic": {
+    "igdbId": 325611,
+    "summary": "Set thousands of years in the future, Intergalactic: The Heretic Prophet puts players into the role of Jordan A. Mun, a dangerous bounty hunter who ends up stranded on Sempiria – a distant planet whose communication with the outside universe went dark hundreds of years ago. Jordan will have to use all her skills and wits if she hopes to be the first person in over 600 years to leave its orbit.",
+    "genres": [
+      "Hack and slash/Beat 'em up",
+      "Adventure"
+    ]
+  },
+  "it-takes-two": {
+    "igdbId": 135243,
+    "summary": "It Takes Two is a cooperative action-adventure game designed exclusively for two players, playable in local split-screen or online. Players control Cody and May, a married couple transformed into dolls, as they travel through fantastical environments based on their home and relationship. Gameplay combines platforming, puzzle-solving, and action sequences, with each level introducing new mechanics and giving the two characters different abilities that must be used together to progress. The game frequently changes its core mechanics from chapter to chapter, incorporating sections involving shooting, racing, flight, and other genres.",
+    "genres": [
+      "Platform",
+      "Puzzle",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 11,
+      "normalPaceHours": 15,
+      "completionistHours": 20,
+      "reportCount": 23
+    }
+  },
+  "kerbal-space-program": {
+    "igdbId": 3102,
+    "summary": "In Kerbal Space Program, take charge of the space program for the alien race known as the Kerbals. You have access to an array of parts to assemble fully-functional spacecraft that flies (or doesn’t) based on realistic aerodynamic and orbital physics. Launch your Kerbal crew into orbit and beyond (while keeping them alive) to explore moons and planets in the Kerbol solar system, constructing bases and space stations to expand the reach of your expedition.",
+    "genres": [
+      "Simulator",
+      "Indie"
+    ]
+  },
+  "kingdom-come-deliverance": {
+    "igdbId": 4843,
+    "summary": "Story-driven open-world RPG that immerses you in an epic adventure in the Holy Roman Empire. Avenge your parents' death as you battle invading forces, go on game-changing quests, and make influential choices. Explore castles, forests, villages and other realistic settings in medieval Bohemia!",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 33,
+      "normalPaceHours": 103,
+      "completionistHours": 193,
+      "reportCount": 7
+    }
+  },
+  "kona": {
+    "igdbId": 14404,
+    "summary": "A story-driven survival game set in 1970's Quebec in which Carl Flaubert, a private detective sent to the fictional Atamipek Lake to investigate a deceptively simple case, must solve the mystery surrounding the region while surviving the harsh Northern Canadian winter.",
+    "genres": [
+      "Puzzle",
+      "Adventure",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 5,
+      "reportCount": 1
+    }
+  },
+  "manor-lords": {
+    "igdbId": 137206,
+    "summary": "Manor Lords is a strategy game that allows you to experience the life of a medieval lord. Grow your starting village into a bustling city, manage resources and production chains, and expand your lands through conquest.\n\nInspired by the art and architecture of late 14th century Franconia, Manor Lords prioritizes historical accuracy wherever possible, using it to inform gameplay mechanics and visuals alike. Common medieval tropes are avoided in favor of historical accuracy, in order to make the world feel more authentic, colorful, and believable.",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Simulator",
+      "Strategy",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 5,
+      "normalPaceHours": 10,
+      "completionistHours": 30,
+      "reportCount": 1
+    }
+  },
+  "mario-kart-8": {
+    "igdbId": 26764,
+    "summary": "Hit the road with the definitive version of Mario Kart 8 and play anytime, anywhere! Race your friends or battle them in a revised battle mode on new and returning battle courses. Play locally in up to 4-player multiplayer in 1080p while playing in TV Mode. Every track from the Wii U version, including DLC, makes a glorious return. Plus, the Inklings appear as all-new guest characters, along with returning favorites, such as King Boo, Dry Bones, and Bowser Jr.!",
+    "genres": [
+      "Racing",
+      "Arcade"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 15,
+      "normalPaceHours": 9,
+      "completionistHours": 75,
+      "reportCount": 4
+    }
+  },
+  "metal-gear-solid-5-the-phantom-pain": {
+    "igdbId": 1985,
+    "summary": "Metal Gear Solid V: The Phantom Pain is the sequel to Metal Gear Solid V: Ground Zeroes and a prequel to the original Metal Gear. The game has a complex story with long cut-scene sequences, but there are fewer and they are shorter compared to earlier Metal Gear Solid titles. Most of the gameplay mechanics introduced in Ground Zeroes are carried over: it is still an action game and stealth oriented but replaces the linear corridor design from most earlier titles with large open world environments that offer the player unrestricted freedom for the approach. The world has now a real-time day and night cycle and various weather effects that influence enemy behaviour, visibility and sound. Sabotaging or destroying certain structures can also influence other parts of the map.",
+    "genres": [
+      "Shooter",
+      "Tactical",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 49,
+      "normalPaceHours": 101,
+      "reportCount": 6
+    }
+  },
+  "monster-hunter-world-iceborne": {
+    "igdbId": 113344,
+    "summary": "Let your hunting instinct take you further than ever! \"Iceborne\" is a massive expansion that picks up after the ending of Monster Hunter: World and opens up the new \"master rank!\" New quests, monsters, weapons, armor, and story await to take your hunting to the next level.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 35,
+      "normalPaceHours": 60,
+      "completionistHours": 150,
+      "reportCount": 1
+    }
+  },
+  "no-mans-sky": {
+    "igdbId": 3225,
+    "summary": "No Man's Sky is an action-adventure survival game set in a procedurally generated universe containing over 18 quintillion planets. Players explore star systems, gather resources, trade with alien species, and upgrade their equipment while following an overarching narrative involving a mysterious entity called the Atlas. The game is built around four pillars: exploration, survival, combat, and trading. Since its 2016 launch, it has received numerous free updates adding multiplayer, base building, fleet management, and virtual reality support.",
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)",
+      "Simulator",
+      "Adventure",
+      "Indie",
+      "Arcade"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 31,
+      "normalPaceHours": 77,
+      "completionistHours": 132,
+      "reportCount": 3
+    }
+  },
+  "outer-wilds": {
+    "igdbId": 11737,
+    "summary": "Outer Wilds is a critically-acclaimed and award-winning open world mystery about a solar system trapped in an endless time loop. The newest member of the space program in a small village on the planet Timber Hearth, the player navigates a space shuttle and travels across their solar system to get to the bottom of its mysteries by exploring the cosmos and gathering the knowledge hidden within each of the system's planets, left behind by another civilization in the distant past.",
+    "genres": [
+      "Puzzle",
+      "Simulator",
+      "Adventure",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 12,
+      "normalPaceHours": 19,
+      "completionistHours": 46,
+      "reportCount": 9
+    }
+  },
+  "pacific-drive": {
+    "igdbId": 217592,
+    "summary": "Pacific Drive is a first-person driving survival game with your car as your only companion.\nNavigate a surreal reimagining of the Pacific Northwest, and face supernatural dangers as you venture into the Olympic Exclusion Zone. Each excursion into the wilderness brings unique and strange challenges as you restore and upgrade your car from an abandoned garage that acts as your home base. Gather precious resources and investigate what’s been left behind in the Zone; unravel a long-forgotten mystery while learning exactly what it takes to survive in this unpredictable, hostile environment.",
+    "genres": [
+      "Simulator",
+      "Adventure",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 25,
+      "normalPaceHours": 36,
+      "completionistHours": 74,
+      "reportCount": 4
+    }
+  },
+  "pokemon-lets-go-pikachu": {
+    "igdbId": 25877,
+    "summary": "Take your Pokémon journey to the Kanto region with your energetic partner, Pikachu, to become a top Pokémon Trainer as you battle other trainers. Use a throwing motion to catch Pokémon in the wild with either one Joy-Con controller or Poké Ball Plus accessory, which will light up, vibrate, and make sounds to bring your adventure to life. Share your adventure with family or friends in 2-player action on one system using a second Joy-Con or Poké Ball Plus (sold separately). You can even connect to the Pokémon GO app using a compatible smartphone to bring over Pokémon originally discovered in the Kanto region! Explore the diverse and vibrant region of Kanto! True-to-size wild Pokémon roam around in the game, so catch them like a real Pokémon Trainer by using motion, timing, and a well-placed Poké Ball. Go on a stroll with your favorite Pokémon in your Poké Ball Plus! Connect your game directly to Pokémon GO* to receive Kanto region Pokémon.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 40,
+      "reportCount": 2
+    }
+  },
+  "pokemon-scarlet-and-violet": {
+    "igdbId": 203516,
+    "summary": "A double pack containing the Pokémon Scarlet and Pokémon Violet games is available for pre-order as a digital downloadable version or as a packaged version.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  "radio-commander": {
+    "igdbId": 107875,
+    "summary": "Use the radio to give commands to the soldiers on the battlefield. Keep track of the situation based on their voice reports only. Lead US platoons to clash with Vietcong in a realistic, innovative approach to the RTS genre. Make hard choices in a narrative driven experience, and face the outcome.",
+    "genres": [
+      "Puzzle",
+      "Real Time Strategy (RTS)",
+      "Simulator",
+      "Strategy",
+      "Indie"
+    ]
+  },
+  "radio-commander-pacific": {
+    "igdbId": 212140,
+    "summary": "Command operations in the Pacific War by analyzing reports, issuing radio orders, and making strategic decisions. This new title in the Radio Commander series enhances realism, focusing on situational awareness built through radio communications.",
+    "genres": [
+      "Strategy"
+    ]
+  },
+  "resident-evil": {
+    "igdbId": 8254,
+    "summary": "Hailed by many as a masterpiece, this remake of the first entry in the long-running Resident Evil series is now playable in HD. Experience true terror in this genre-launching survival horror classic.\n\nThe year is 1998. The Bravo Team of S.T.A.R.S., an elite special forces squad, has gone radio silent, and its Alpha Team has been dispatched to the forest on the outskirts of Raccoon City to investigate this mysterious disappearance. Attacked by bizarre and vicious dogs, alpha team members Chris and Jill manage to escape to a mysterious mansion in the middle of the forest. The horrors they encounter there are far greater than anyone might have foreseen...",
+    "genres": [
+      "Shooter",
+      "Puzzle",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 11,
+      "normalPaceHours": 17,
+      "completionistHours": 27,
+      "reportCount": 8
+    }
+  },
+  "resident-evil-2": {
+    "igdbId": 19686,
+    "summary": "Resident Evil 2 is a remake of 1998's Resident Evil 2. The game was not developed with the intent of improving the original, but rather a reimagining of the original story with redesigned maps, characters and story elements. Gameplay mechanics are more similar to Resident Evil 7: Biohazard though with the use of an over-the-shoulder camera.",
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 6,
+      "normalPaceHours": 13,
+      "completionistHours": 30,
+      "reportCount": 19
+    }
+  },
+  "resident-evil-village": {
+    "igdbId": 55163,
+    "summary": "Resident Evil Village is a first-person survival horror game and the sequel to Resident Evil 7: Biohazard. The game maintains elements from previous Resident Evil games, with players having to scavenge environments for items and manage their resources. However, it adds more action-oriented gameplay, with higher enemy counts and a greater emphasis on combat.",
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 10,
+      "normalPaceHours": 13,
+      "completionistHours": 22,
+      "reportCount": 12
+    }
+  },
+  "riders-republic": {
+    "igdbId": 138766,
+    "summary": "Jump into the Riders Republic massive multiplayer playground! Bike, ski, snowboard, or wingsuit across an open world sports paradise. Join a massive multiplayer community and participate in an avalanche of diverse activities in real time with others!",
+    "genres": [
+      "Racing",
+      "Simulator",
+      "Sport"
+    ]
+  },
+  "satisfactory": {
+    "igdbId": 90558,
+    "summary": "Satisfactory is a first-person factory simulation game set on an alien planet. Players take the role of a Pioneer, an employee of the megacorporation FICSIT Inc., tasked with harvesting natural resources and constructing increasingly complex automated production lines. The goal is to manufacture components for \"Project Assembly,\" delivered via a space elevator to an orbital platform. The game features a hand-crafted open world spanning approximately 30 square kilometers across multiple biomes, a tiered technology progression system, cooperative multiplayer, and extensive logistics management through conveyor belts, pipelines, and vehicles.",
+    "genres": [
+      "Simulator",
+      "Strategy",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 93,
+      "normalPaceHours": 236,
+      "completionistHours": 440,
+      "reportCount": 4
+    }
+  },
+  "silent-hill": {
+    "igdbId": 222343,
+    "summary": "Silent Hill f is a survival horror game published by Konami as part of the Silent Hill series.\nIt is set in rural Japan during the 1960s, marking a departure from the franchise’s traditional Western settings. The story is written by Ryukishi07 and focuses on psychological horror, social pressure, and transformation.",
+    "genres": [
+      "Puzzle",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 9,
+      "normalPaceHours": 13,
+      "completionistHours": 27,
+      "reportCount": 10
+    }
+  },
+  "silent-hill-2": {
+    "igdbId": 222341,
+    "summary": "Silent Hill 2 Remake is a ground-up reimagining of the 2001 psychological horror game. It follows James Sunderland as he searches for his deceased wife in the fog-shrouded town of Silent Hill. The remake features entirely rebuilt visuals in Unreal Engine 5, over-the-shoulder gameplay, reworked combat, and new voice acting.",
+    "genres": [
+      "Puzzle",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 11,
+      "normalPaceHours": 18,
+      "completionistHours": 28,
+      "reportCount": 24
+    }
+  },
+  "skull-and-bones": {
+    "igdbId": 37062,
+    "summary": "Set sail into the vibrant open world of Skull and Bones, a naval online action RPG where you rise to become the most fearsome pirate kingpin.\n\nCustomize your fleet, craft unique ships, and forge formidable weapons to dominate in exhilarating sea battles against your foes, all while expanding your pirate empire. Join a dynamic and ever-evolving world that brings fresh challenges, features, and stories with each season, immersing you in a continuously unfolding pirate saga.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  "spore": {
+    "igdbId": 1876,
+    "summary": "From Single Cell to Galactic God, evolve your creature in a universe of your own creations. Play through Spore's five evolutionary stages: Cell, Creature, Tribe, Civilization, and Space. Each stage has its own unique style, challenges, and goals.",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Role-playing (RPG)",
+      "Simulator",
+      "Strategy",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 20,
+      "reportCount": 1
+    }
+  },
+  "star-trek-resurgence": {
+    "igdbId": 185255,
+    "summary": "Star Trek: Resurgence is an interactive narrative video game that tells an original story in a choice-driven adventure set within the iconic sci-fi universe",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  "star-trek-voyager-across-the-unknown": {
+    "igdbId": 362088,
+    "summary": "Star Trek Voyager: Across the Unknown is a story-driven survival strategy game in which the fate of the iconic starship is in your hands. Take the helm, manage the ship and resources, and make difficult decisions. Will you be able to bring home the ship and its crew?",
+    "genres": [
+      "Strategy",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 21,
+      "reportCount": 2
+    }
+  },
+  "star-wars-outlaws": {
+    "igdbId": 252827,
+    "summary": "Experience the first-ever open world Star Wars game, set between the events of The Empire Strikes Back and Return of the Jedi. Explore distinct planets across the galaxy, both iconic and new. Risk it all as Kay Vess, an emerging scoundrel seeking freedom and the means to start a new life, along with her companion Nix. Fight, steal, and outwit your way through the galaxy’s crime syndicates as you join the galaxy’s most wanted.",
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 19,
+      "normalPaceHours": 49,
+      "completionistHours": 89,
+      "reportCount": 9
+    }
+  },
+  "starfield": {
+    "igdbId": 96437,
+    "summary": "Starfield is a single-player action role-playing game developed by Bethesda Game Studios and set in an open-world space environment. Players create a customizable character and explore a region of the Milky Way galaxy spanning approximately 50 light-years, landing on over 1,000 planets with procedurally generated landscapes. Gameplay includes first-person and third-person combat using firearms, explosives, and melee weapons, as well as spaceship construction, outpost building, resource gathering, and crafting. Players recruit companion characters, join factions, and progress through skill trees spanning Physical, Social, Combat, Science, and Tech categories.",
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 16,
+      "normalPaceHours": 101,
+      "reportCount": 2
+    }
+  },
+  "stray": {
+    "igdbId": 110248,
+    "summary": "Stray is a third-person cat adventure game set amidst the detailed neon-lit alleys of a decaying cybercity and the murky environments of its seedy underbelly. Roam surroundings high and low, defend against unforeseen threats and solve the mysteries of this unwelcoming place inhabited by nothing but unassuming droids and dangerous creatures.\n\nSee the world through the eyes of a stray and interact with the environment in playful ways. Be stealthy, nimble, silly, and sometimes as annoying as possible with the strange inhabitants of this foreign world.",
+    "genres": [
+      "Platform",
+      "Adventure",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 7,
+      "normalPaceHours": 7,
+      "completionistHours": 13,
+      "reportCount": 23
+    }
+  },
+  "sudden-strike-4": {
+    "igdbId": 22399,
+    "summary": "Sudden Strike is back! The beloved Real Time Strategy series returns, this time with bigger battlefields, more units, better graphics, new scenarios and legendary commanders with individual abilities – all of which makes Sudden Strike 4 more tactical and realistic than ever before!\n\nDeveloped as a fully-fledged series entry and not a remake or reboot, Sudden Strike 4 sends you off on three extensive campaigns set amongst the battlefields of World War II. Commanding the British and American, German or Soviet troops, you will lead over 100 different units into battle, including the German bomber Heinkel He111, the Russian T-34 tank, the British Hawker Typhoon fighter plane and the notorious German Panzerkampfwagen VI Tiger. In a first for the Sudden Strike series, you can now choose from one of nine individual commanders, such as George Patton or Bernard Montgomery, who will each allow for different approaches to combat and boast unique abilities.\n\nProve your tactical expertise in over 20 demanding single player scenarios, the challenge-focused skirmish mode, and the competitive multiplayer mode. A new reward system rewards clever and tactical play, awarding the player with skill points and bonus content, such as historical film footage of the era.\n\nSudden Strike 4 offers countless ways to vanquish your opponents. Exploit the weak spots of tanks, set up an ambush, occupy buildings with infantry, outmanoeuvre the enemy with clever positioning or unleash devastating air strikes – how you approach each mission is up to you!",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Simulator",
+      "Strategy"
+    ]
+  },
+  "surviving-mars": {
+    "igdbId": 28574,
+    "summary": "Surviving Mars is a sci-fi city builder all about colonizing Mars and surviving the process. Choose a space agency for resources and financial support before determining a location for your colony. Build domes and infrastructure, research new possibilities and utilize drones to unlock more elaborate ways to shape and expand your settlement. Cultivate your own food, mine minerals or just relax by the bar after a hard day’s work. Most important of all, though, is keeping your colonists alive. Not an easy task on a strange new planet.",
+    "genres": [
+      "Simulator",
+      "Strategy"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 36,
+      "reportCount": 1
+    }
+  },
+  "the-invincible": {
+    "igdbId": 138906,
+    "summary": "Rethink human’s dominion in The Invincible: a story-driven adventure set in a hard sci-fi world by Stanisław Lem. Discover planet Regis III as scientist Yasna, use atompunk tools looking for a missing crew and face unforeseen threats. Make choices in a philosophical story that’s driven by science.",
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 7,
+      "completionistHours": 10,
+      "reportCount": 5
+    }
+  },
+  "the-last-of-us-part-2": {
+    "igdbId": 26192,
+    "summary": "The Last of Us Part II is an action-adventure game set five years after the events of The Last of Us. The player traverses post-apocalyptic environments such as buildings and forests to advance the story. They can use firearms, improvised weapons, and stealth to defend against hostile humans and cannibalistic creatures infected by a mutated strain of the Cordyceps fungus. The game intermittently switches control between Ellie and Abby, and also briefly Joel in the opening sequence. The nimble nature of the player character introduces platforming elements, allowing the player to jump and climb to traverse environments and gain advantages during combat.",
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 23,
+      "normalPaceHours": 31,
+      "completionistHours": 43,
+      "reportCount": 20
+    }
+  },
+  "the-legend-of-zelda-breath-of-the-wild": {
+    "igdbId": 7346,
+    "summary": "The Legend of Zelda: Breath of the Wild is the first 3D open-world game in the Zelda series. Link can travel anywhere and be equipped with weapons and armor found throughout the world to grant him various bonuses. Unlike many games in the series, Breath of the Wild does not impose a specific order in which quests or dungeons must be completed. While the game still has environmental obstacles such as weather effects, inhospitable lands, or powerful enemies, many of them can be overcome using the right method. A lot of critics ranked Breath of the Wild as one of the best video games of all time.",
+    "genres": [
+      "Puzzle",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 38,
+      "normalPaceHours": 94,
+      "completionistHours": 247,
+      "reportCount": 23
+    }
+  },
+  "the-legend-of-zelda-echoes-of-wisdom": {
+    "igdbId": 306149,
+    "summary": "The people of Hyrule are being stolen away by strange rifts that have appeared, and with a certain swordsman among those missing, it’s up to Princess Zelda to save her kingdom.\n\nTeam up with the mysterious fairy, Tri, and use the power of the Tri Rod to learn how to create echoes, imitations of things found in the environment. You can then recreate those echoes whenever you like to solve puzzles and defeat enemies.\n\nCreate echoes like water blocks to reach new heights, make bridges out of old beds, throw rocks at foes, or find your own creative combination of echoes to do things your way. You can even create echoes of monsters to fight at your side in combat!",
+    "genres": [
+      "Puzzle",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 24,
+      "completionistHours": 30,
+      "reportCount": 7
+    }
+  },
+  "the-legend-of-zelda-links-awakening": {
+    "igdbId": 115284,
+    "summary": "As Link, you awaken in a strange land away from Hyrule, where animals talk and monsters roam. To uncover the truth behind your whereabouts and rouse the legendary Wind Fish, explore Koholint Island and all its trap-ridden dungeons, reimagined in stunning detail for this new release of one of the most beloved The Legend of Zelda games. Along the way, you'll meet a hilarious assortment of charming characters to which you'll never want to say goodbye.\n\nIn this new version of the game, the classic soundtrack has been reborn with new arrangements, and now you can equip more items at once, review key conversations, and navigate the map in new ways. Try your hand at the renovated mini-games to earn dolls based on the Super Mario series...or Chamber Stones, which you can use to arrange your own Chamber Dungeons. Each one is a puzzle in and of itself!",
+    "genres": [
+      "Puzzle",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 17,
+      "completionistHours": 21,
+      "reportCount": 5
+    }
+  },
+  "the-legend-of-zelda-tears-of-the-kingdom": {
+    "igdbId": 119388,
+    "summary": "An epic adventure across the land and skies of Hyrule awaits in The Legend of Zelda: Tears of the Kingdom for Nintendo Switch. The adventure is yours to create in a world fueled by your imagination.\n\nIn this sequel to The Legend of Zelda: Breath of the Wild, you'll decide your own path through the sprawling landscapes of Hyrule and the mysterious islands floating in the vast skies above. Can you harness the power of Link's new abilities to fight back against the malevolent forces that threaten the kingdom?",
+    "genres": [
+      "Puzzle",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 53,
+      "normalPaceHours": 113,
+      "completionistHours": 176,
+      "reportCount": 17
+    }
+  },
+  "the-occupation": {
+    "igdbId": 27931,
+    "summary": "The game takes place in a single government building, in real time over four hours, the game advances without input from the player, but almost all in-game actions can affect the game's story.\n\nThe game is set in late 1987 within the same universe as White Paper Games' first title Ether One.\n\nThe game doesn't have a health bar or energy system, when the game needs to punish the player it does so by using up the player's time, for example if a player is caught doing something they shouldn't, they are taken to a security office and lose 15 minutes of game time, which shortens the time available to achieve the main aim of the game, obtaining knowledge.",
+    "genres": [
+      "Puzzle",
+      "Adventure",
+      "Indie"
+    ]
+  },
+  "the-oregon-trail": {
+    "igdbId": 193664,
+    "summary": "Experience The Oregon Trail like never before. A modern twist on the trials and tribulations of the road to Oregon, this official successor to the global phenomenon will immerse players in exhilarating journeys ranging from the historically accurate to the totally extreme.",
+    "genres": [
+      "Simulator",
+      "Strategy",
+      "Adventure"
+    ]
+  },
+  "the-precinct": {
+    "igdbId": 249013,
+    "summary": "Averno City, 1983. Gangs rule the streets and your father lies restless in his grave. Clean up the city, uncover the truth, and embark on thrilling vehicle chases through destructible environments in this neon-noir action sandbox police game.",
+    "genres": [
+      "Simulator",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 5,
+      "normalPaceHours": 13,
+      "completionistHours": 16,
+      "reportCount": 2
+    }
+  },
+  "the-settlers-new-allies": {
+    "igdbId": 107233,
+    "summary": "\"Nearly 30 years after the debut of The Settlers, the legendary build-up real-time strategy series returns to Windows PC.\"\n\n\"Forced to leave their homelands after a devastating earthquake of mysterious origins, the Settlers set sail towards the unknown in the hopes of finding a new home. Not only will they face countless new challenges, they will also become part of an ancient mystery that will change their lives forever.\"",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Simulator",
+      "Strategy"
+    ]
+  },
+  "the-witcher-3-wild-hunt": {
+    "igdbId": 1942,
+    "summary": "The Witcher 3: Wild Hunt is an open-world action role-playing game developed by CD Projekt Red.\n\nSet in a dark fantasy world, the game follows Geralt of Rivia, a monster hunter searching for his adopted daughter, Ciri, while navigating political conflicts and supernatural threats. Gameplay features exploration, combat, character progression, and branching narratives shaped by player choices. Widely acclaimed for its writing, world-building, and depth, it is considered one of the most influential RPGs of its generation.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 38,
+      "normalPaceHours": 72,
+      "completionistHours": 162,
+      "reportCount": 43
+    }
+  },
+  "total-war-medieval-2": {
+    "igdbId": 440,
+    "summary": "Take command of your armies and expand your reign. Conquer, destroy, rebuild and improve the cities of the greatest medieval nations of the Western and Middle Eastern world. Employ diplomacy to manipulate your allies and enemies and direct epic and visceral real time battles with up to 10,000 meticulously detailed troops shedding blood on lush 3D landscapes complete with dynamic weather effects in order to re-write history and rule the world.\n\nSpanning four and a half centuries of Western history’s most bloody and turbulent era, Medieval 2 encompasses the golden age of chivalry, the Crusades, the creation and propagation of gunpowder, the rise of the professional army and the discovery and conquest of the Americas. The indirect sequel to 2002’s Medieval: Total War, Medieval 2 is set between years 1080 and 1530 and focuses on medieval warfare, religion and politics in Europe, North Africa and the Middle East.",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Simulator",
+      "Strategy",
+      "Turn-based strategy (TBS)",
+      "Tactical"
+    ]
+  },
+  "total-war-rome-2": {
+    "igdbId": 2359,
+    "summary": "Encompassing one of the best-known periods in world history, Total War: Rome II will combines turn-based campaigns with large, cinematic real-time battles.",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Role-playing (RPG)",
+      "Strategy",
+      "Turn-based strategy (TBS)"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 47,
+      "normalPaceHours": 75,
+      "completionistHours": 267,
+      "reportCount": 1
+    }
+  },
+  "total-war-saga-thrones-of-britannia": {
+    "igdbId": 44102,
+    "summary": "From the multi-award-winning strategy series, A Total War Saga: Thrones of Britannia combines huge real-time battles with engrossing turn-based campaign, set at a critical flashpoint in history. Anglo-Saxons, Gaelic clans and Viking settlers clash for control. What Kingdom will you build?",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Strategy",
+      "Turn-based strategy (TBS)"
+    ]
+  },
+  "total-war-shogun-2": {
+    "igdbId": 432,
+    "summary": "In Total War: Shogun 2 you choose from one of 9 (10 with Ikko-Ikki dlc) clans, each with their own unique traits and skills and each with their own RPG-style warlord to lead them.\nUse a mixture of diplomacy, political manoeuvring, province building, research and special agents such as Ninja assassins or Geisha spies to get your enemies exactly where you want them.\nAn intuitive user interface and a lovingly-created, complex and detailed campaign map make it both easy and enjoyable to build and run cities, recruit and move troops and issue commands – both noble and dishonorable, all with the aim of mastering enemy forces and seizing their lands.",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Simulator",
+      "Strategy",
+      "Turn-based strategy (TBS)",
+      "Tactical"
+    ]
+  },
+  "tropico-3": {
+    "igdbId": 2594,
+    "summary": "The time is yesterday and the Cold War is in full swing. Through means devious and dubious you have seized power in the Caribbean island country of Tropico, where you now rule as the all-powerful \"El Presidente\".",
+    "genres": [
+      "Simulator",
+      "Strategy",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 31,
+      "reportCount": 1
+    }
+  },
+  "tropico-6": {
+    "igdbId": 36649,
+    "summary": "El Presidente is back! Prove yourself once again as a feared dictator or peace-loving statesman on the island state of Tropico and shape the fate of your very own banana republic through four distinctive eras.",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Simulator",
+      "Strategy"
+    ]
+  },
+  "two-point-hospital": {
+    "igdbId": 82117,
+    "summary": "Design stunning hospitals, cure peculiar illnesses and manage troublesome staff as you spread your budding healthcare organisation across Two Point County.\nBuild and customise your hospital - it is yours after all - with specialist diagnosis and treatment facilities, as well as the very latest in ornamental technology!",
+    "genres": [
+      "Simulator",
+      "Strategy",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 24,
+      "normalPaceHours": 39,
+      "completionistHours": 126,
+      "reportCount": 1
+    }
+  },
+  "untitled-goose-game": {
+    "igdbId": 72813,
+    "summary": "It's a lovely morning in the village and you are a horrible goose.\n\nUntitled Goose Game is a slapstick-stealth-sandbox, where you are a goose let loose on an unsuspecting village. Make your way around town, from peoples' back gardens to the high street shops to the village green, setting up pranks, stealing hats, honking a lot, and generally ruining everyone’s day.",
+    "genres": [
+      "Puzzle",
+      "Simulator",
+      "Adventure",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 3,
+      "normalPaceHours": 5,
+      "completionistHours": 5,
+      "reportCount": 6
+    }
+  },
+  "victoria-3": {
+    "igdbId": 148372,
+    "summary": "Paradox Development Studio invites you to build your ideal society in the tumult of the exciting and transformative 19th century. Balance the competing interests in your society and earn your place in the sun in Victoria 3, one of the most anticipated games in Paradox’s history.",
+    "genres": [
+      "Simulator",
+      "Strategy"
+    ]
+  },
+  "wargame-european-escalation": {
+    "igdbId": 8383,
+    "summary": "Wargame: European Escalation is an intense and spectacular Real Time Strategy game, where realism and strategy are brought to the front lines. With a phenomenal range of vehicles and units (over 350 different models), build your army and enter a huge military campaign across Europe of the 80's, as the Cold War is about to become World War 3. With the powerful IRISZOOM, Wargame offers breathtaking graphics and battles as spectacular as they are strategic. Prepare to bring hundreds of units of all kinds--tanks, helicopters, squad Infantry, etc.--under your command in intense battles on gigantic maps stretching up to 60 square miles!",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Simulator",
+      "Strategy",
+      "Tactical",
+      "Indie"
+    ]
+  },
+  "watch-dogs-legion": {
+    "igdbId": 100413,
+    "summary": "In Watch Dogs: Legion, near future London is facing its downfall... Unless you do something about it. Build a resistance, fight back, and give the city back to the people. It's time to rise up.",
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 18,
+      "normalPaceHours": 50,
+      "completionistHours": 50,
+      "reportCount": 4
+    }
+  },
+  "what-remains-of-edith-finch": {
+    "igdbId": 11233,
+    "summary": "What Remains of Edith Finch is a collection of short stories about a cursed family in Washington State.\n\nEach story offers a chance to experience the life of a different family member with stories ranging from the early 1900s to the present day. The gameplay and tone of the stories are as varied as the family members themselves. The only constants are that each is played from a first-person perspective and that each story ends with that family member's death. It's a game about what it feels like to be humbled and astonished by the vast and unknowable world around us.\n\nYou'll follow Edith Finch as she explores the history of her family and tries to figure out why she's the last Finch left alive.",
+    "genres": [
+      "Puzzle",
+      "Adventure",
+      "Indie"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 1,
+      "normalPaceHours": 3,
+      "completionistHours": 3,
+      "reportCount": 15
+    }
+  }
+}

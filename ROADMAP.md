@@ -70,14 +70,17 @@ generated files. (True once the secret is rotated.)
       flash on load.
 - [x] Console `Tabs` with logos and an "All consoles" tab; game `Card`s with
       `Chip`s; responsive CSS grid.
-- [x] Search, "hide owned" switch and sort (name / owned first / played first),
-      all pure functions in `src/lib/`.
+- [x] Search, an All / Wishlist / Library toggle and sort (name / owned first /
+      played first), all pure functions in `src/lib/`.
+- [x] Game details side panel (`?game=slug`): cover, synopsis, and pills for
+      the consoles a game is owned and available on.
+- [x] On a phone the filters collapse behind a Filters button.
 - [x] SCSS removed.
 - [x] Data is loaded in a server component at build time; only the view is a
       client component.
 
 **Done when:** no SCSS/Tailwind left, everything is keyboard navigable, and
-filters work with state in the URL (`?console=ps5&hideOwned=1`) so views are
+filters work with state in the URL (`?console=ps5&show=wishlist`) so views are
 linkable. (Met; covered by unit and integration tests.)
 
 ## Phase 2 — CI and GitHub hosting (done in code)
@@ -103,23 +106,28 @@ manual steps. (Needs the one-time settings above.)
       cover to `public/art/<slug>.jpg`.
 - [x] Cache: `config/art-manifest.json` records which IGDB game each cover came
       from; games in it are never queried again, and a deleted image is
-      restored without a lookup. Wrong matches are fixed by hand in
-      `config/igdb-overrides.yaml`; non-exact matches are flagged in the
-      report. `--refresh <slug>` fetches one game again.
+      restored without a lookup. Matching prefers real games over bundles and
+      DLC and the platforms each game is wanted on. Wrong matches are fixed by
+      hand in `config/igdb-overrides.yaml` (find ids with `yarn art:search`);
+      non-exact matches are flagged in the report. `--refresh <slug>` fetches one game again.
 - [x] Rate limiting: sequential queries with a configurable delay.
+- [x] `yarn availability` keeps each game's consoles in line with IGDB.
+      Console ownership (owned or wishlist) is shown in the UI.
 - [x] Images are committed, so builds and deploys never depend on IGDB.
       (No `sharp` step: IGDB serves a sized `t_cover_big` image, which is
       already small, so there was nothing to resize.)
 - [x] `update-cover-art.yml` opens a pull request when the wishlist changes,
       weekly, or on demand, with the report as its description.
 - [x] Placeholder tile in the UI for games with no art.
-- [ ] **First real run.** Everything is tested against a local mock of Twitch,
-      IGDB and the image host, never the real services, because the secret is
-      compromised and awaiting rotation. The query and image URL formats follow
-      IGDB's documented API, but treat the first real `yarn art:fetch` as the
-      final check.
+- [x] `yarn facts:fetch` saves each matched game's IGDB synopsis, genres and
+      time to beat to `config/game-facts.json` for the game details panel and
+      the card's duration chip. IGDB has no price data; prices belong to
+      Phase 4.
+- [x] **First real run.** Done against the live IGDB: 61 of 61 covers
+      fetched. Real data showed that matching by title alone chose bundles and
+      the wrong editions, which led to the ranking described above.
 - [ ] Check IGDB's terms for attribution and usage requirements before relying
-      on the images publicly.
+      on the images, summaries and times publicly. The page already credits IGDB.com.
 
 **Done when:** adding a game to the YAML and running the workflow yields a PR
 containing its art.

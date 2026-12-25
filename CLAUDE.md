@@ -40,6 +40,9 @@ Use Node from `.nvmrc` (`nvm use`) and `corepack enable` once for Yarn.
 | `yarn test:coverage` | Unit tests with the 80% gate |
 | `yarn test:integration` | UI and pipeline integration tests |
 | `yarn art:fetch` | Fetch missing cover art (needs IGDB credentials) |
+| `yarn art:search "<name>"` | List IGDB candidates and ids for a game |
+| `yarn facts:fetch` | Save IGDB synopsis, genres and time to beat for matched games (needs IGDB credentials) |
+| `yarn availability` | Compare each game's consoles with IGDB (`--apply`, `--prune`) |
 | `yarn build` | Validate, then build the static site into `out/` |
 
 ## Skills

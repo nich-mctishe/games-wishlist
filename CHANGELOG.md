@@ -8,6 +8,24 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 
+- Clicking a game opens a side panel with its cover, whether it is owned and
+  played, its genres, IGDB synopsis and time to beat (quick run, normal pace,
+  everything), and pills for the consoles it is owned on and available on (green: you own the console, blue: it is on your wishlist). The
+  open game is kept in the address as `?game=stray`, so it can be linked, and
+  the back button closes it.
+- The Xbox 360 is a console, and the library now lists the games bought on
+  PlayStation, the Nintendo Switch and Steam. Steam games are owned on PC even
+  though the PC itself is not.
+- Choosing Library with a console selected lists only the games you own on
+  that console, not games that are merely available on it.
+- Each card shows "About 13 h to beat" when IGDB has player-reported times.
+- `yarn facts:fetch` saves each matched game's IGDB synopsis, genres and time
+  to beat to `config/game-facts.json`. It only asks about games missing
+  something, and the weekly cover art workflow fetches them for new games too.
+  About a quarter of games, mostly unreleased ones and open-ended sims, have no
+  time to beat on IGDB. The page credits IGDB.
+- On a phone the filters collapse behind a Filters button beside the search
+  box, so the games start at the top of the page.
 - Material UI interface: console tabs with logos, game cards, and a search box,
   a "hide owned" switch and a sort order. Light and dark follow the operating
   system.
@@ -16,6 +34,31 @@ All notable changes to this project are documented here. The format follows
 - Cover art from IGDB, fetched once, committed to `public/art/` and recorded in
   `config/art-manifest.json`. `yarn art:fetch` only queries games it has not
   seen, and flags matches that were not exact for review.
+- Cover matching considers the kind of release (a game, not a bundle, DLC or
+  update), the platforms the game is wanted on, and roman against arabic
+  numerals. Titles with accents are searched without them, because IGDB's
+  search misses them. Consoles in `config/wishlist.yaml` carry
+  `igdbPlatformIds` for this.
+- `yarn availability` asks IGDB which consoles each game is on, counting its
+  ports and remasters, and reports where `config/wishlist.yaml` differs. With
+  `--apply` it adds the missing consoles, keeping comments and layout; with
+  `--prune` it also removes consoles IGDB does not list, except any the game
+  is owned on. PS4 counts for the PS5 and Xbox One for the Series X, because
+  of backwards compatibility.
+- An All / Wishlist / Library toggle replaces the "hide owned" switch, so the
+  same page is a wishlist (games not owned) and a library (games owned). It is
+  kept in the address as `?show=wishlist` or `?show=library`; older
+  `?hideOwned=1` links still show the wishlist.
+- The console tabs wrap onto extra rows instead of scrolling sideways, so every
+  console is visible at once.
+- Console ownership is visible: each console tab says Owned or Wishlist, a line
+  above the tabs lists what you own and what you want, and a game card marks
+  consoles you do not own as "(wishlist)". PC is a console you can own or want.
+- The sync report warns when two entries resolve to the same IGDB game, and
+  when cached covers belong to games no longer on the wishlist.
+- `yarn art:search "<name>"` lists what IGDB has under a name, best match first,
+  with each result's id, type, year and which of your consoles it is on, so the
+  right id can be copied into `config/igdb-overrides.yaml`.
 - The deploy workflow runs the unit and integration tests before publishing,
   then checks that the live site serves the wishlist.
 - Setup runbook covering where IGDB credentials live (GitHub Actions secrets in
@@ -37,6 +80,9 @@ All notable changes to this project are documented here. The format follows
 - `ROADMAP.md`, and a runbook for one-time repository setup.
 
 ### Changed
+
+- A game may be owned on a console you do not own yet, such as a PlayStation 5
+  library bought ahead of the console, so the check that forbade it is gone.
 
 - The site is now a static export that reads and validates `wishlist.yaml`
   directly at build time. The generated `wishlist.json` and its parser script

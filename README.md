@@ -41,6 +41,10 @@ Covers come from [IGDB](https://www.igdb.com) and are committed to
 cp .env.example .env.local      # or export the variables from ~/.zshrc
 yarn art:fetch                  # fetch covers for games that have none
 yarn art:fetch --refresh stray  # fetch one game's cover again
+yarn art:search "Silent Hill"    # list IGDB candidates and ids, best first
+yarn facts:fetch            # save IGDB synopsis, genres, time to beat
+yarn availability              # compare each game's consoles with IGDB
+yarn availability --apply      # add the consoles IGDB lists (--prune also removes)
 ```
 
 - Games are matched by title. The report flags any match that was not exact;
@@ -63,6 +67,9 @@ yarn art:fetch --refresh stray  # fetch one game's cover again
 | `yarn test:coverage` | Unit tests, failing below 80% coverage |
 | `yarn test:integration` | UI and pipeline integration tests |
 | `yarn art:fetch` | Fetch missing cover art |
+| `yarn art:search "<name>"` | List IGDB matches and ids for a game |
+| `yarn facts:fetch` | Save each matched game's IGDB synopsis, genres and time to beat |
+| `yarn availability` | Check each game's consoles against IGDB |
 
 ## How the code is organised
 
