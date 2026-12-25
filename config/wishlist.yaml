@@ -108,7 +108,7 @@ games:
       - nintendo-switch
     owned: false
     played: false
-  - name: "The Legend of Zelda: Links Awakening"
+  - name: "The Legend of Zelda: Link's Awakening"
     slug: the-legend-of-zelda-links-awakening
     consoles: 
       - nintendo-switch
@@ -180,7 +180,7 @@ games:
       - mac
     owned: false
     played: false
-  - name: Annno 1800\
+  - name: Anno 1800
     slug: anno-1800
     consoles: 
       - mac
@@ -198,8 +198,8 @@ games:
       - ps5
     owned: false
     played: false
-  - name: Ghost of Shushima
-    slug: ghost-of-shushima
+  - name: Ghost of Tsushima
+    slug: ghost-of-tsushima
     consoles: 
       - ps4
       - ps5
@@ -380,7 +380,7 @@ games:
       - ps5
     owned: false
     played: false
-  - name: It takes two
+  - name: It Takes Two
     slug: it-takes-two
     consoles:
       - ps4
