@@ -24,9 +24,21 @@ describe('Testing <HomePage />', () => {
         })).toBeInTheDocument()
       })
 
+      it('And the heading should not be visible on screen', () => {
+        expect(screen.getByRole('heading', { level: 1 })).toHaveStyle({
+          position: 'absolute',
+          width: '1px',
+        })
+      })
+
       it('And it should list the game from the loaded wishlist', () => {
         expect(screen.getByRole('heading', { name: 'Alien Isolation' }))
           .toBeInTheDocument()
+      })
+
+      it('And it should credit IGDB for the cover art and game details', () => {
+        expect(screen.getByRole('link', { name: 'IGDB.com' }))
+          .toHaveAttribute('href', 'https://www.igdb.com')
       })
 
       it('And it should be wrapped in a main landmark', () => {

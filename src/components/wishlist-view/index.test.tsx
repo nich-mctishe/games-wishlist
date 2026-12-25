@@ -42,7 +42,7 @@ describe('Testing <WishlistView consoles:Console[] games:GameWithArt[]>', () => 
 
     describe('When the "PlayStation 5" tab is chosen', () => {
       it('Then only its games should show and the address should record it', async () => {
-        await userEvent.click(screen.getByRole('tab', { name: 'PlayStation 5' }))
+        await userEvent.click(screen.getByRole('tab', { name: /^PlayStation 5/ }))
 
         expect(shownTitles()).toEqual(['Elden Ring', 'Stray'])
         expect(window.location.search).toBe('?console=ps5')
@@ -76,9 +76,61 @@ describe('Testing <WishlistView consoles:Console[] games:GameWithArt[]>', () => 
 
     describe('When it is rendered', () => {
       it('Then it should open on the Mac tab with only Mac games', () => {
-        expect(screen.getByRole('tab', { name: 'Mac' }))
+        expect(screen.getByRole('tab', { name: /^Mac/ }))
           .toHaveAttribute('aria-selected', 'true')
         expect(shownTitles()).toEqual(['Alien', 'Stray'])
+      })
+    })
+  })
+
+  describe('Given three games and the address has no query', () => {
+    beforeEach(() => {
+      window.history.replaceState(null, '', '/')
+      render(<WishlistView consoles={consoles} games={games} />)
+    })
+
+    describe('When a game title is clicked', () => {
+      it('Then its details should open and the address should record it', async () => {
+        await userEvent.click(screen.getByRole('button', { name: 'Alien' }))
+
+        expect(screen.getByRole('dialog', { name: 'Alien' }))
+          .toBeInTheDocument()
+        expect(window.location.search).toBe('?game=alien')
+      })
+    })
+
+    describe('When the details are open and then closed', () => {
+      it('Then the dialog should go and the address should clear', async () => {
+        await userEvent.click(screen.getByRole('button', { name: 'Alien' }))
+        await userEvent.click(
+          screen.getByRole('button', { name: 'Close game details' })
+        )
+
+        expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
+        expect(window.location.search).toBe('')
+      })
+    })
+  })
+
+  describe('Given the address is /?game=stray', () => {
+    describe('When it is rendered', () => {
+      it('Then the details of that game should already be open', () => {
+        window.history.replaceState(null, '', '/?game=stray')
+        render(<WishlistView consoles={consoles} games={games} />)
+
+        expect(screen.getByRole('dialog', { name: 'Stray' }))
+          .toBeInTheDocument()
+      })
+    })
+  })
+
+  describe('Given the address names a game that does not exist', () => {
+    describe('When it is rendered', () => {
+      it('Then no details should open', () => {
+        window.history.replaceState(null, '', '/?game=dreamcast-classic')
+        render(<WishlistView consoles={consoles} games={games} />)
+
+        expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
       })
     })
   })

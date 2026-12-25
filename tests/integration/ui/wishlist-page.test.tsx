@@ -52,7 +52,7 @@ describe('Integration: the wishlist page built from config/wishlist.yaml', () =>
           .sort((first, second) => first.localeCompare(second))
 
         await userEvent.click(
-          screen.getByRole('tab', { name: 'Nintendo Switch' })
+          screen.getByRole('tab', { name: /^Nintendo Switch/ })
         )
 
         expect(shownTitles()).toEqual(expected)
@@ -60,21 +60,54 @@ describe('Integration: the wishlist page built from config/wishlist.yaml', () =>
       })
     })
 
-    describe('When the visitor hides owned games', () => {
+    describe('When the visitor shows only the wishlist', () => {
       it('Then no owned game should be listed', async () => {
         const ownedNames = wishlist!.games
           .filter(({ owned }) => owned)
           .map(({ name }) => name)
 
-        await userEvent.click(
-          screen.getByRole('switch', { name: 'Hide owned games' })
-        )
+        await userEvent.click(screen.getByRole('button', { name: 'Wishlist' }))
 
         expect(ownedNames.length).toBeGreaterThan(0)
         expect(shownTitles()).not.toEqual(expect.arrayContaining(ownedNames))
         expect(screen.getAllByRole('listitem')).toHaveLength(
           wishlist!.games.length - ownedNames.length
         )
+      })
+    })
+
+    describe('When the visitor shows only the library', () => {
+      it('Then only owned games should be listed', async () => {
+        const ownedNames = wishlist!.games
+          .filter(({ owned }) => owned)
+          .map(({ name }) => name)
+
+        await userEvent.click(screen.getByRole('button', { name: 'Library' }))
+
+        expect(ownedNames.length).toBeGreaterThan(0)
+        expect([...shownTitles()].sort()).toEqual([...ownedNames].sort())
+      })
+    })
+
+    describe('When the visitor shows the library under the PlayStation 4', () => {
+      it('Then only games owned on the PlayStation 4 should be listed, not ones merely available there', async () => {
+        const ownedOnPlayStationFour = wishlist!.games
+          .filter(({ ownedOn }) => ownedOn?.includes('ps4'))
+          .map(({ name }) => name)
+        const ownedElsewhereButAvailable = wishlist!.games
+          .filter(({ consoles, ownedOn }) =>
+            consoles.includes('ps4') && !ownedOn?.includes('ps4'))
+          .map(({ name }) => name)
+
+        await userEvent.click(screen.getByRole('button', { name: 'Library' }))
+        await userEvent.click(
+          screen.getByRole('tab', { name: /^PlayStation 4/ })
+        )
+
+        expect(ownedOnPlayStationFour.length).toBeGreaterThan(0)
+        expect(ownedElsewhereButAvailable.length).toBeGreaterThan(0)
+        expect([...shownTitles()].sort())
+          .toEqual([...ownedOnPlayStationFour].sort())
       })
     })
 
@@ -99,11 +132,41 @@ describe('Integration: the wishlist page built from config/wishlist.yaml', () =>
       })
     })
 
+    describe('When the visitor opens an owned game and then presses Escape', () => {
+      it('Then its details should list where it is owned and available, then close', async () => {
+        const game = wishlist!.games.find(
+          ({ owned, ownedOn }) => owned && ownedOn?.length
+        )!
+        const consoleName = (slug: string) =>
+          wishlist!.consoles.find((candidate) => candidate.slug === slug)!.name
+
+        await userEvent.click(screen.getByRole('button', { name: game.name }))
+
+        const dialog = screen.getByRole('dialog', { name: game.name })
+        const owned = within(dialog).getByRole('list', {
+          name: `Owned on for ${game.name}`,
+        })
+
+        expect(window.location.search).toBe(`?game=${game.slug}`)
+        expect(within(owned).getAllByRole('listitem').map(
+          (item) => item.textContent
+        )).toEqual(game.ownedOn!.map(consoleName))
+        expect(within(dialog).getByRole('list', {
+          name: `Available on for ${game.name}`,
+        })).toBeInTheDocument()
+
+        await userEvent.keyboard('{Escape}')
+
+        expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
+        expect(window.location.search).toBe('')
+      })
+    })
+
     describe('When the visitor uses only the keyboard to change console', () => {
       it('Then the arrow keys should move between tabs and Enter selects', async () => {
         screen.getByRole('tab', { name: 'All consoles' }).focus()
 
-        await userEvent.keyboard('{ArrowRight}{Enter}')
+        await userEvent.keyboard('{ArrowDown}{Enter}')
 
         expect(window.location.search).toBe(
           `?console=${wishlist!.consoles[0].slug}`
@@ -112,22 +175,22 @@ describe('Integration: the wishlist page built from config/wishlist.yaml', () =>
     })
   })
 
-  describe('Given a visitor follows a shared link to /?console=mac&hideOwned=1&sort=played', () => {
+  describe('Given a visitor follows a shared link to /?console=mac&show=wishlist&sort=played', () => {
     beforeEach(async () => {
       window.history.replaceState(
         null,
         '',
-        '/?console=mac&hideOwned=1&sort=played'
+        '/?console=mac&show=wishlist&sort=played'
       )
       render(await HomePage())
     })
 
     describe('When the page renders', () => {
       it('Then the controls and the list should already reflect the link', () => {
-        expect(screen.getByRole('tab', { name: 'Mac' }))
+        expect(screen.getByRole('tab', { name: /^Mac/ }))
           .toHaveAttribute('aria-selected', 'true')
-        expect(screen.getByRole('switch', { name: 'Hide owned games' }))
-          .toBeChecked()
+        expect(screen.getByRole('button', { name: 'Wishlist' }))
+          .toHaveAttribute('aria-pressed', 'true')
         expect(screen.getByRole('combobox', { name: 'Sort by' }))
           .toHaveValue('played')
 

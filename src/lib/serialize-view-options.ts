@@ -14,8 +14,12 @@ export function serializeViewOptions(options: ViewOptions): string {
     searchParams.set('q', options.searchTerm)
   }
 
-  if (options.hideOwned) {
-    searchParams.set('hideOwned', '1')
+  if (options.ownership !== DEFAULT_VIEW_OPTIONS.ownership) {
+    searchParams.set('show', options.ownership)
+  }
+
+  if (options.game !== DEFAULT_VIEW_OPTIONS.game) {
+    searchParams.set('game', options.game)
   }
 
   if (options.sortBy !== DEFAULT_VIEW_OPTIONS.sortBy) {

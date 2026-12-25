@@ -13,9 +13,9 @@ describe('Testing useViewOptions consoles:Console[]', () => {
     window.history.replaceState(null, '', '/')
   })
 
-  describe('Given the address is /?console=mac&hideOwned=1', () => {
+  describe('Given the address is /?console=mac&show=wishlist', () => {
     beforeEach(() => {
-      window.history.replaceState(null, '', '/?console=mac&hideOwned=1')
+      window.history.replaceState(null, '', '/?console=mac&show=wishlist')
     })
 
     describe('When the hook is rendered', () => {
@@ -25,7 +25,7 @@ describe('Testing useViewOptions consoles:Console[]', () => {
         expect(result.current[0]).toEqual({
           ...DEFAULT_VIEW_OPTIONS,
           console: 'mac',
-          hideOwned: true,
+          ownership: 'wishlist',
         })
       })
     })
@@ -87,6 +87,41 @@ describe('Testing useViewOptions consoles:Console[]', () => {
           'popstate',
           expect.any(Function)
         )
+      })
+    })
+
+    describe('When a game is opened and then closed', () => {
+      it('Then each should add a history entry so back closes it', () => {
+        const pushState = vi.spyOn(window.history, 'pushState')
+        const replaceState = vi.spyOn(window.history, 'replaceState')
+        const { result } = renderHook(() => useViewOptions(consoles))
+
+        act(() => {
+          result.current[1]({ ...DEFAULT_VIEW_OPTIONS, game: 'stray' })
+        })
+
+        expect(pushState).toHaveBeenCalledTimes(1)
+        expect(window.location.search).toBe('?game=stray')
+        expect(result.current[0].game).toBe('stray')
+
+        replaceState.mockClear()
+        act(() => {
+          result.current[1]({
+            ...DEFAULT_VIEW_OPTIONS,
+            game: 'stray',
+            searchTerm: 'cat',
+          })
+        })
+
+        expect(pushState).toHaveBeenCalledTimes(1)
+        expect(replaceState).toHaveBeenCalledTimes(1)
+
+        act(() => {
+          result.current[1](DEFAULT_VIEW_OPTIONS)
+        })
+
+        expect(pushState).toHaveBeenCalledTimes(2)
+        expect(window.location.search).toBe('')
       })
     })
   })

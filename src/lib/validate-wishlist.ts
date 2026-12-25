@@ -4,7 +4,6 @@ import { findDuplicateSlugs } from './find-duplicate-slugs'
 import {
   findOwnedGamesWithoutOwnedOn,
 } from './find-owned-games-without-owned-on'
-import { findOwnedOnUnownedConsoles } from './find-owned-on-unowned-consoles'
 import {
   findOwnedOnUnsupportedConsoles,
 } from './find-owned-on-unsupported-consoles'
@@ -24,6 +23,5 @@ export function validateWishlist(wishlist: Wishlist): ValidationIssue[] {
     ...findOwnedGamesWithoutOwnedOn(wishlist),
     ...findOwnedOnWithoutOwned(wishlist),
     ...findOwnedOnUnsupportedConsoles(wishlist),
-    ...findOwnedOnUnownedConsoles(wishlist),
   ]
 }

@@ -54,7 +54,6 @@ describe('Testing validateWishlist wishlist:Wishlist', () => {
           'unknown-console',
           'owned-without-owned-on',
           'owned-on-without-owned',
-          'owned-on-unowned-console',
         ]))
       })
     })

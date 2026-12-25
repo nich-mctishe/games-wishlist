@@ -1,5 +1,7 @@
 import Container from '@mui/material/Container'
+import Link from '@mui/material/Link'
 import Typography from '@mui/material/Typography'
+import { visuallyHidden } from '../lib/visually-hidden'
 import { WishlistView } from '../components/wishlist-view'
 import { getBasePath } from '../lib/get-base-path'
 import { loadWishlistWithArt } from '../services/load-wishlist-with-art'
@@ -14,11 +16,25 @@ export default async function HomePage() {
   )
 
   return (
-    <Container maxWidth="lg" component="main" sx={{ py: 4 }}>
-      <Typography variant="h3" component="h1" align="center" gutterBottom>
+    <Container maxWidth="lg" component="main" sx={{ py: 3 }}>
+      {/* The sidebar and games speak for themselves, so the heading is only
+          for screen readers and for the deploy smoke test. */}
+      <Typography component="h1" sx={visuallyHidden}>
         Video Games Wishlist
       </Typography>
       <WishlistView consoles={consoles} games={games} />
+      <Typography
+        component="footer"
+        variant="caption"
+        color="text.secondary"
+        align="center"
+        sx={{ display: 'block', mt: 4 }}
+      >
+        Cover art and game details from{' '}
+        <Link href="https://www.igdb.com" rel="noopener noreferrer">
+          IGDB.com
+        </Link>
+      </Typography>
     </Container>
   )
 }

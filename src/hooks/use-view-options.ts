@@ -39,7 +39,15 @@ export function useViewOptions(
     [queryString, consoles]
   )
   const updateOptions = useCallback((next: ViewOptions) => {
-    window.history.replaceState(
+    const openGame = new URLSearchParams(window.location.search).get('game')
+    // Opening or closing a game's details is a step the back button should
+    // undo; typing in the search box is not.
+    const changeHistory = next.game === (openGame ?? '')
+      ? window.history.replaceState
+      : window.history.pushState
+
+    changeHistory.call(
+      window.history,
       null,
       '',
       `${window.location.pathname}${serializeViewOptions(next)}`

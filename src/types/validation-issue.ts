@@ -7,7 +7,6 @@ export type ValidationIssueCode =
   | 'owned-without-owned-on'
   | 'owned-on-without-owned'
   | 'owned-on-unsupported-console'
-  | 'owned-on-unowned-console'
 
 export type ValidationIssue = {
   code: ValidationIssueCode

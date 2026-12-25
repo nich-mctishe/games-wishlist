@@ -15,7 +15,7 @@ Feature: Validating the wishlist data
       | Halo  |
     When I validate the wishlist
     Then the command succeeds
-    And the output mentions "2 games across 1 consoles"
+    And the output mentions "2 games across 2 consoles"
 
   Scenario: A repeated slug is reported with its location
     Given a project whose wishlist repeats the slug "stray"

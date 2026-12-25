@@ -5,6 +5,7 @@ export const ALL_CONSOLES = 'all'
 export const DEFAULT_VIEW_OPTIONS: ViewOptions = {
   console: ALL_CONSOLES,
   searchTerm: '',
-  hideOwned: false,
+  ownership: 'all',
+  game: '',
   sortBy: 'name',
 }

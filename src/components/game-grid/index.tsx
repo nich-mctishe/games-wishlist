@@ -6,11 +6,15 @@ import { GameCard } from '../game-card'
 
 type GameGridProps = {
   games: GameWithArt[]
-  chosenConsole: string
   consoles: Console[]
+  onSelectGame: (gameSlug: string) => void
 }
 
-export function GameGrid({ games, chosenConsole, consoles }: GameGridProps) {
+export function GameGrid({
+  games,
+  consoles,
+  onSelectGame,
+}: GameGridProps) {
   if (games.length === 0) {
     return (
       <Typography role="status" color="text.secondary" sx={{ py: 6 }} align="center">
@@ -35,8 +39,8 @@ export function GameGrid({ games, chosenConsole, consoles }: GameGridProps) {
         <li key={game.slug}>
           <GameCard
             game={game}
-            chosenConsole={chosenConsole}
             consoles={consoles}
+            onSelect={onSelectGame}
           />
         </li>
       ))}

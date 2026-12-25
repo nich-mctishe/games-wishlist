@@ -24,50 +24,53 @@ describe('Testing parseViewOptions searchParams:URLSearchParams consoles:Console
         expect(options).toEqual({
           console: 'all',
           searchTerm: '',
-          hideOwned: false,
+          ownership: 'all',
+          game: '',
           sortBy: 'name',
         })
       })
     })
   })
 
-  describe('Given a query selecting ps5, searching "zelda", hiding owned and sorting by played', () => {
+  describe('Given a query selecting ps5, searching "zelda", showing the library and sorting by played', () => {
     describe('When the options are parsed', () => {
       it('Then every value should be picked up', () => {
         expect(parseViewOptions(
-          new URLSearchParams('console=ps5&q=zelda&hideOwned=1&sort=played'),
+          new URLSearchParams('console=ps5&q=zelda&show=library&game=stray&sort=played'),
           consoles
         )).toEqual({
           console: 'ps5',
           searchTerm: 'zelda',
-          hideOwned: true,
+          ownership: 'library',
+          game: 'stray',
           sortBy: 'played',
         })
       })
     })
   })
 
-  describe('Given hideOwned=true', () => {
+  describe('Given an older link with hideOwned=1', () => {
     describe('When the options are parsed', () => {
-      it('Then "true" should also switch it on', () => {
+      it('Then it should still show only the wishlist', () => {
         expect(parseViewOptions(
-          new URLSearchParams('hideOwned=true'),
+          new URLSearchParams('hideOwned=1'),
           consoles
-        ).hideOwned).toBe(true)
+        ).ownership).toBe('wishlist')
       })
     })
   })
 
-  describe('Given hand-edited nonsense: an unknown console, a bad sort, hideOwned=maybe', () => {
+  describe('Given hand-edited nonsense: an unknown console, a bad sort, show=everything', () => {
     describe('When the options are parsed', () => {
       it('Then it should fall back to the defaults instead of failing', () => {
         expect(parseViewOptions(
-          new URLSearchParams('console=dreamcast&sort=price&hideOwned=maybe'),
+          new URLSearchParams('console=dreamcast&sort=price&show=everything'),
           consoles
         )).toEqual({
           console: 'all',
           searchTerm: '',
-          hideOwned: false,
+          ownership: 'all',
+          game: '',
           sortBy: 'name',
         })
       })

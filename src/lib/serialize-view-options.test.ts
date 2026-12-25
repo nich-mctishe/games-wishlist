@@ -16,7 +16,8 @@ describe('Testing serializeViewOptions options:ViewOptions', () => {
     const options = {
       console: 'ps5',
       searchTerm: 'zelda & link',
-      hideOwned: true,
+      ownership: 'library' as const,
+      game: 'stray',
       sortBy: 'owned' as const,
     }
     let query: string | null = null
@@ -32,7 +33,7 @@ describe('Testing serializeViewOptions options:ViewOptions', () => {
 
       it('Then it should start with ? and include every changed option', () => {
         expect(query).toBe(
-          '?console=ps5&q=zelda+%26+link&hideOwned=1&sort=owned'
+          '?console=ps5&q=zelda+%26+link&show=library&game=stray&sort=owned'
         )
       })
 

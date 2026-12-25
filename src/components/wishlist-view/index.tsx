@@ -6,9 +6,9 @@ import { useViewOptions } from '../../hooks/use-view-options'
 import { selectGames } from '../../lib/select-games'
 import type { Console } from '../../types/console'
 import type { GameWithArt } from '../../types/game-with-art'
-import { ConsoleTabs } from '../console-tabs'
+import { FilterSidebar } from '../filter-sidebar'
+import { GameDetails } from '../game-details'
 import { GameGrid } from '../game-grid'
-import { WishlistControls } from '../wishlist-controls'
 
 type WishlistViewProps = {
   consoles: Console[]
@@ -22,24 +22,36 @@ export function WishlistView({ consoles, games }: WishlistViewProps) {
     [games, options]
   )
 
+  const openGame = games.find(({ slug }) => slug === options.game)
+
   return (
-    <Box>
-      <ConsoleTabs
+    <Box
+      sx={{
+        display: 'grid',
+        gap: 3,
+        gridTemplateColumns: { xs: '1fr', md: '300px minmax(0, 1fr)' },
+        alignItems: 'start',
+      }}
+    >
+      <FilterSidebar
         consoles={consoles}
-        selectedConsole={options.console}
-        onSelect={(consoleSlug) =>
-          updateOptions({ ...options, console: consoleSlug })}
-      />
-      <WishlistControls
         options={options}
         resultCount={visibleGames.length}
         onChange={updateOptions}
       />
       <GameGrid
         games={visibleGames}
-        chosenConsole={options.console}
         consoles={consoles}
+        onSelectGame={(gameSlug) =>
+          updateOptions({ ...options, game: gameSlug })}
       />
+      {openGame && (
+        <GameDetails
+          game={openGame}
+          consoles={consoles}
+          onClose={() => updateOptions({ ...options, game: '' })}
+        />
+      )}
     </Box>
   )
 }

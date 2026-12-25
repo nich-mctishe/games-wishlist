@@ -5,7 +5,7 @@ import { GameGrid } from './index'
 
 const consoles = [buildConsole({ slug: 'ps5' })]
 
-describe('Testing <GameGrid games:GameWithArt[] chosenConsole:string consoles:Console[]>', () => {
+describe('Testing <GameGrid games:GameWithArt[] consoles:Console[]>', () => {
   describe('Given three games', () => {
     beforeEach(() => {
       render(
@@ -15,8 +15,8 @@ describe('Testing <GameGrid games:GameWithArt[] chosenConsole:string consoles:Co
             buildGame({ name: 'Two', slug: 'two' }),
             buildGame({ name: 'Three', slug: 'three' }),
           ]}
-          chosenConsole="ps5"
           consoles={consoles}
+          onSelectGame={vi.fn()}
         />
       )
     })
@@ -37,7 +37,13 @@ describe('Testing <GameGrid games:GameWithArt[] chosenConsole:string consoles:Co
   describe('Given no games', () => {
     describe('When it is rendered', () => {
       it('Then it should say so politely instead of showing a blank space', () => {
-        render(<GameGrid games={[]} chosenConsole="ps5" consoles={consoles} />)
+        render(
+          <GameGrid
+            games={[]}
+            consoles={consoles}
+            onSelectGame={vi.fn()}
+          />
+        )
 
         expect(screen.getByRole('status'))
           .toHaveTextContent('No games match your filters.')
