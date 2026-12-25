@@ -1,21 +1,24 @@
+import AccessTimeIcon from '@mui/icons-material/AccessTime'
 import CancelIcon from '@mui/icons-material/Cancel'
 import CheckCircleIcon from '@mui/icons-material/CheckCircle'
 import SportsEsportsIcon from '@mui/icons-material/SportsEsportsOutlined'
 import Box from '@mui/material/Box'
 import Card from '@mui/material/Card'
 import CardContent from '@mui/material/CardContent'
+import ButtonBase from '@mui/material/ButtonBase'
 import Chip from '@mui/material/Chip'
 import Stack from '@mui/material/Stack'
 import Typography from '@mui/material/Typography'
 import Image from 'next/image'
-import { describeConsoleAvailability } from '../../lib/describe-console-availability'
+import { pickHeadlineHours } from '../../lib/pick-headline-hours'
 import type { Console } from '../../types/console'
 import type { GameWithArt } from '../../types/game-with-art'
+import { ConsoleLogoPills } from '../console-logo-pills'
 
 type GameCardProps = {
   game: GameWithArt
-  chosenConsole: string
   consoles: Console[]
+  onSelect: (gameSlug: string) => void
 }
 
 const COVER_WIDTH = 264
@@ -39,19 +42,24 @@ function CoverPlaceholder({ name }: { name: string }) {
   )
 }
 
-export function GameCard({ game, chosenConsole, consoles }: GameCardProps) {
-  const { name, owned, played, artUrl } = game
-  const availability = describeConsoleAvailability(
-    game,
-    chosenConsole,
-    consoles
-  )
+export function GameCard({
+  game,
+  consoles,
+  onSelect,
+}: GameCardProps) {
+  const { name, slug, owned, played, artUrl } = game
+  const headlineHours = pickHeadlineHours(game.timeToBeat)
 
   return (
     <Card
       component="article"
       variant="outlined"
-      sx={{ height: '100%', display: 'flex', flexDirection: 'column' }}
+      sx={{
+        position: 'relative',
+        height: '100%',
+        display: 'flex',
+        flexDirection: 'column',
+      }}
     >
       {artUrl
         ? (
@@ -67,7 +75,29 @@ export function GameCard({ game, chosenConsole, consoles }: GameCardProps) {
         : <CoverPlaceholder name={name} />}
       <CardContent sx={{ flexGrow: 1 }}>
         <Typography variant="subtitle1" component="h2" gutterBottom>
-          {name}
+          {/* The button is the card's only control. Its ::after stretches
+              over the whole card, so a click anywhere opens the details. */}
+          <ButtonBase
+            aria-haspopup="dialog"
+            onClick={() => onSelect(slug)}
+            sx={{
+              font: 'inherit',
+              textAlign: 'left',
+              // ButtonBase is position: relative, which would trap the
+              // stretched ::after inside the title. Static lets it reach the
+              // card, which is the positioned ancestor.
+              position: 'static',
+              '&::after': { content: '""', position: 'absolute', inset: 0 },
+              '&.Mui-focusVisible::after': {
+                outline: '2px solid',
+                outlineColor: 'primary.main',
+                outlineOffset: -2,
+                borderRadius: 1,
+              },
+            }}
+          >
+            {name}
+          </ButtonBase>
         </Typography>
         <Stack direction="row" sx={{ flexWrap: 'wrap', gap: 1 }}>
           <Chip
@@ -84,16 +114,16 @@ export function GameCard({ game, chosenConsole, consoles }: GameCardProps) {
             color={played ? 'info' : 'default'}
             variant={played ? 'filled' : 'outlined'}
           />
+          {headlineHours && (
+            <Chip
+              size="small"
+              icon={<AccessTimeIcon />}
+              label={`About ${headlineHours} h to beat`}
+              variant="outlined"
+            />
+          )}
         </Stack>
-        {availability && (
-          <Typography
-            variant="body2"
-            color="text.secondary"
-            sx={{ mt: 1.5 }}
-          >
-            {availability}
-          </Typography>
-        )}
+        <ConsoleLogoPills game={game} consoles={consoles} />
       </CardContent>
     </Card>
   )

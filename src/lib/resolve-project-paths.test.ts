@@ -21,6 +21,7 @@ describe('Testing resolveProjectPaths environment:Environment workingDirectory:s
           igdbOverridesFile: '/project/config/igdb-overrides.yaml',
           artManifestFile: '/project/config/art-manifest.json',
           artDirectory: '/project/public/art',
+          gameFactsFile: '/project/config/game-facts.json',
         })
       })
     })

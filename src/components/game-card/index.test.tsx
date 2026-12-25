@@ -1,16 +1,17 @@
-import { render, screen, within } from '@testing-library/react'
+import { render, screen } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import { buildConsole } from '../../testing/build-console'
 import { buildGame } from '../../testing/build-game'
 import { GameCard } from './index'
 
 const consoles = [
-  buildConsole({ name: 'PlayStation 5', slug: 'ps5' }),
-  buildConsole({ name: 'PlayStation 4', slug: 'ps4' }),
-  buildConsole({ name: 'Mac', slug: 'mac' }),
+  buildConsole({ name: 'PlayStation 5', slug: 'ps5', owned: false }),
+  buildConsole({ name: 'PlayStation 4', slug: 'ps4', owned: true }),
+  buildConsole({ name: 'Mac', slug: 'mac', owned: true }),
 ]
 
-describe('Testing <GameCard game:GameWithArt chosenConsole:string consoles:Console[]>', () => {
-  describe('Given an unowned, unplayed game with art, on ps5 and ps4, viewed under ps5', () => {
+describe('Testing <GameCard game:GameWithArt consoles:Console[]>', () => {
+  describe('Given an unowned, unplayed game with art, on ps5 and ps4', () => {
     beforeEach(() => {
       render(
         <GameCard
@@ -18,8 +19,8 @@ describe('Testing <GameCard game:GameWithArt chosenConsole:string consoles:Conso
             ...buildGame({ name: 'Stray', consoles: ['ps5', 'ps4'] }),
             artUrl: '/art/stray.jpg',
           }}
-          chosenConsole="ps5"
           consoles={consoles}
+          onSelect={vi.fn()}
         />
       )
     })
@@ -40,8 +41,16 @@ describe('Testing <GameCard game:GameWithArt chosenConsole:string consoles:Conso
         expect(screen.getByText('Not played')).toBeInTheDocument()
       })
 
-      it('And it should list the other consoles', () => {
-        expect(screen.getByText('Also on: PlayStation 4')).toBeInTheDocument()
+      it('And it should show a logo pill for each console it is on', () => {
+        expect(screen.getByRole('img', { name: 'PlayStation 5 (wishlist)' }))
+          .toBeInTheDocument()
+        expect(screen.getByRole('img', { name: 'PlayStation 4' }))
+          .toBeInTheDocument()
+      })
+
+      it('And it should not spell the consoles out as a sentence', () => {
+        expect(screen.queryByText(/Also on|Available on|Owned on/))
+          .not.toBeInTheDocument()
       })
     })
   })
@@ -57,8 +66,8 @@ describe('Testing <GameCard game:GameWithArt chosenConsole:string consoles:Conso
             ownedOn: ['mac'],
             played: true,
           })}
-          chosenConsole="all"
           consoles={consoles}
+          onSelect={vi.fn()}
         />
       )
     })
@@ -76,27 +85,82 @@ describe('Testing <GameCard game:GameWithArt chosenConsole:string consoles:Conso
         expect(screen.getByText('Played')).toBeInTheDocument()
       })
 
-      it('And it should say where it is owned', () => {
-        expect(screen.getByText('Owned on: Mac')).toBeInTheDocument()
+      it('And its pill should say where the game is owned', () => {
+        expect(screen.getByRole('img', { name: 'Mac, game owned here' }))
+          .toBeInTheDocument()
       })
     })
   })
 
-  describe('Given an unowned game available only on the viewed console', () => {
+  describe('Given a game card for "Stray"', () => {
+    const onSelect = vi.fn()
+
+    beforeEach(() => {
+      render(
+        <GameCard
+          game={buildGame({ name: 'Stray', slug: 'stray' })}
+          consoles={consoles}
+          onSelect={onSelect}
+        />
+      )
+    })
+
+    describe('When the title button is clicked', () => {
+      it('Then it should report the slug so the details can open', async () => {
+        await userEvent.click(screen.getByRole('button', { name: 'Stray' }))
+
+        expect(onSelect).toHaveBeenCalledWith('stray')
+      })
+    })
+
     describe('When it is rendered', () => {
-      it('Then it should add no availability line', () => {
+      it('Then the button must not be positioned, so its click area spans the card', () => {
+        // ButtonBase defaults to position: relative, which confines the
+        // stretched ::after to the title and makes only the title clickable.
+        expect(screen.getByRole('button', { name: 'Stray' }))
+          .toHaveStyle({ position: 'static' })
+      })
+    })
+
+    describe('When it is rendered', () => {
+      it('Then the button should announce that it opens a dialog', () => {
+        expect(screen.getByRole('button', { name: 'Stray' }))
+          .toHaveAttribute('aria-haspopup', 'dialog')
+      })
+    })
+  })
+
+  describe('Given a game with a normal pace of 13 hours', () => {
+    describe('When it is rendered', () => {
+      it('Then it should show how long it takes to beat', () => {
         render(
           <GameCard
-            game={buildGame({ name: 'Solo', consoles: ['ps5'] })}
-            chosenConsole="ps5"
+            game={{
+              ...buildGame({ name: 'Stray' }),
+              timeToBeat: { quickRunHours: 10, normalPaceHours: 13 },
+            }}
             consoles={consoles}
+            onSelect={vi.fn()}
           />
         )
 
-        const card = screen.getByRole('article')
+        expect(screen.getByText('About 13 h to beat')).toBeInTheDocument()
+      })
+    })
+  })
 
-        expect(within(card).queryByText(/Also on|Available on|Owned on/))
-          .not.toBeInTheDocument()
+  describe('Given a game with no time to beat', () => {
+    describe('When it is rendered', () => {
+      it('Then it should show no duration at all', () => {
+        render(
+          <GameCard
+            game={buildGame({ name: 'Cities' })}
+            consoles={consoles}
+            onSelect={vi.fn()}
+          />
+        )
+
+        expect(screen.queryByText(/to beat/)).not.toBeInTheDocument()
       })
     })
   })

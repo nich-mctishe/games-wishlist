@@ -21,5 +21,9 @@ export function resolveProjectPaths(
       'config/art-manifest.json'
     ),
     artDirectory: resolveFrom('ART_DIRECTORY', 'public/art'),
+    gameFactsFile: resolveFrom(
+      'GAME_FACTS_FILE',
+      'config/game-facts.json'
+    ),
   }
 }

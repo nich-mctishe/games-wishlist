@@ -3,4 +3,5 @@ export type ProjectPaths = {
   igdbOverridesFile: string
   artManifestFile: string
   artDirectory: string
+  gameFactsFile: string
 }

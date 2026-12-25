@@ -64,6 +64,24 @@ jobs:
 
           cat art-report.md >> "$GITHUB_STEP_SUMMARY"
 
+      # Games just matched above get their IGDB synopsis, genres and time to beat in the same run. The
+      # report is appended so one pull request describes both.
+      - name: Fetch missing game facts
+        id: facts
+        shell: bash
+        env:
+          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
+        run: |
+          set +e
+          yarn facts:fetch > facts-report.md 2>&1
+          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+          set -e
+
+          cat facts-report.md >> "$GITHUB_STEP_SUMMARY"
+          printf '\n' >> art-report.md
+          cat facts-report.md >> art-report.md
+
       # Pull requests opened with the default GITHUB_TOKEN do not trigger other
       # workflows, so CI would never run on them. Provide ART_PR_TOKEN (a
       # fine-grained token with contents and pull-requests write) to fix that;
@@ -77,13 +95,14 @@ jobs:
           add-paths: |
             public/art
             config/art-manifest.json
+            config/game-facts.json
           commit-message: Update cover art
           title: Update cover art
           body-path: art-report.md
           labels: cover-art
 
       - name: Fail the job if any game could not be fetched
-        if: steps.fetch.outputs.exit_code != '0'
+        if: steps.fetch.outputs.exit_code != '0' || steps.facts.outputs.exit_code != '0'
         run: |
           echo "At least one game failed; see the report above."
           exit 1
