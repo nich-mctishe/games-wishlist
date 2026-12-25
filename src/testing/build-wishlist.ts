@@ -1,4 +1,4 @@
-import type { Wishlist } from '../types/wishlist'
+import type { Wishlist } from '../types/wishlist/wishlist'
 import { buildConsole } from './build-console'
 import { buildGame } from './build-game'
 

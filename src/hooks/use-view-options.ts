@@ -1,10 +1,10 @@
 'use client'
 
 import { useCallback, useMemo, useSyncExternalStore } from 'react'
-import { parseViewOptions } from '../lib/parse-view-options'
-import { serializeViewOptions } from '../lib/serialize-view-options'
-import type { Console } from '../types/console'
-import type { ViewOptions } from '../types/view-options'
+import { parseViewOptions } from '../lib/view/parse-view-options'
+import { serializeViewOptions } from '../lib/view/serialize-view-options'
+import type { Console } from '../types/wishlist/console'
+import type { ViewOptions } from '../types/view/view-options'
 
 const VIEW_OPTIONS_CHANGED = 'wishlist:view-options-changed'
 

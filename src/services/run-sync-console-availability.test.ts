@@ -7,7 +7,7 @@ import {
   removeTemporaryDirectory,
 } from '../testing/create-temporary-directory'
 import { writeProjectFiles } from '../testing/write-project-files'
-import type { IgdbClient } from '../types/igdb-client'
+import type { IgdbClient } from '../types/igdb/igdb-client'
 import { runSyncConsoleAvailability } from './run-sync-console-availability'
 
 const environment: Record<string, string | undefined> = {

@@ -1,4 +1,4 @@
-import type { IgdbGame } from '../types/igdb-game'
+import type { IgdbGame } from '../types/igdb/igdb-game'
 
 export function buildIgdbGame(overrides: Partial<IgdbGame> = {}): IgdbGame {
   return {

@@ -1,7 +1,7 @@
 import { fetchJson } from '../io/fetch-json'
 import { igdbGamesResponseSchema } from '../schemas/igdb-games-response-schema'
-import type { IgdbGame } from '../types/igdb-game'
-import type { IgdbSettings } from '../types/igdb-settings'
+import type { IgdbGame } from '../types/igdb/igdb-game'
+import type { IgdbSettings } from '../types/igdb/igdb-settings'
 
 export async function queryIgdbGames(
   settings: IgdbSettings,

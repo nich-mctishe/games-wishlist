@@ -1,13 +1,13 @@
 import { isDeepStrictEqual } from 'node:util'
-import { convertTimeToBeat } from '../lib/convert-time-to-beat'
-import { findGamesNeedingFacts } from '../lib/find-games-needing-facts'
-import { splitIntoChunks } from '../lib/split-into-chunks'
-import type { ArtManifest } from '../types/art-manifest'
-import type { Game } from '../types/game'
-import type { GameFacts } from '../types/game-facts'
-import type { GameFactsSyncResult } from '../types/game-facts-sync-result'
-import type { IgdbClient } from '../types/igdb-client'
-import type { TimeToBeat } from '../types/time-to-beat'
+import { convertTimeToBeat } from '../lib/facts/convert-time-to-beat'
+import { findGamesNeedingFacts } from '../lib/facts/find-games-needing-facts'
+import { splitIntoChunks } from '../lib/text/split-into-chunks'
+import type { ArtManifest } from '../types/covers/art-manifest'
+import type { Game } from '../types/wishlist/game'
+import type { GameFacts } from '../types/facts/game-facts'
+import type { GameFactsSyncResult } from '../types/facts/game-facts-sync-result'
+import type { IgdbClient } from '../types/igdb/igdb-client'
+import type { TimeToBeat } from '../types/facts/time-to-beat'
 
 export type SyncGameFactsInput = {
   games: Game[]

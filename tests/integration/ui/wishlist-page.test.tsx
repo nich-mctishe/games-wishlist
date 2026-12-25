@@ -2,7 +2,7 @@ import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import HomePage from '../../../src/app/page'
 import { loadWishlist } from '../../../src/services/load-wishlist'
-import type { Wishlist } from '../../../src/types/wishlist'
+import type { Wishlist } from '../../../src/types/wishlist/wishlist'
 
 // Integration: the real page, real wishlist.yaml read from disk, real loader
 // and validation, real URL state and real MUI components working together.

@@ -1,7 +1,7 @@
 import Container from '@mui/material/Container'
 import Link from '@mui/material/Link'
 import Typography from '@mui/material/Typography'
-import { visuallyHidden } from '../lib/visually-hidden'
+import { visuallyHidden } from '../lib/view/visually-hidden'
 import { WishlistView } from '../components/wishlist-view'
 import { loadWishlistWithArt } from '../services/load-wishlist-with-art'
 

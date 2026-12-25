@@ -1,8 +1,8 @@
 import Box from '@mui/material/Box'
 import Stack from '@mui/material/Stack'
-import { listGameConsoleGroups } from '../../lib/list-game-console-groups'
-import type { Console } from '../../types/console'
-import type { Game } from '../../types/game'
+import { listGameConsoleGroups } from '../../lib/view/list-game-console-groups'
+import type { Console } from '../../types/wishlist/console'
+import type { Game } from '../../types/wishlist/game'
 import { ConsoleIcon } from '../console-icon'
 
 type ConsoleLogoPillsProps = {

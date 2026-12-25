@@ -3,7 +3,7 @@
 import Stack from '@mui/material/Stack'
 import TextField from '@mui/material/TextField'
 import Typography from '@mui/material/Typography'
-import type { SortKey, ViewOptions } from '../../types/view-options'
+import type { SortKey, ViewOptions } from '../../types/view/view-options'
 import { OwnershipFilterToggle } from '../ownership-filter-toggle'
 
 type WishlistControlsProps = {

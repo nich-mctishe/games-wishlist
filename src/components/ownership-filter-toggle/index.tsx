@@ -2,8 +2,8 @@
 
 import ToggleButton from '@mui/material/ToggleButton'
 import ToggleButtonGroup from '@mui/material/ToggleButtonGroup'
-import { OWNERSHIP_FILTERS } from '../../types/view-options'
-import type { OwnershipFilter } from '../../types/view-options'
+import { OWNERSHIP_FILTERS } from '../../types/view/view-options'
+import type { OwnershipFilter } from '../../types/view/view-options'
 
 type OwnershipFilterToggleProps = {
   value: OwnershipFilter

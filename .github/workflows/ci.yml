@@ -36,6 +36,9 @@ jobs:
       - name: Lint (ESLint)
         run: yarn lint
 
+      - name: Check folder sizes
+        run: yarn check:folders
+
       - name: Type check (tsc)
         run: yarn typecheck
 

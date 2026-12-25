@@ -2,8 +2,8 @@
 
 import Image from 'next/image'
 import { useState } from 'react'
-import { getBasePath } from '../../lib/get-base-path'
-import { withBasePath } from '../../lib/with-base-path'
+import { getBasePath } from '../../lib/project/get-base-path'
+import { withBasePath } from '../../lib/project/with-base-path'
 
 type ConsoleIconProps = {
   slug: string

@@ -1,7 +1,7 @@
 import { fetchJson } from '../io/fetch-json'
 import { twitchTokenResponseSchema } from
   '../schemas/twitch-token-response-schema'
-import type { IgdbSettings } from '../types/igdb-settings'
+import type { IgdbSettings } from '../types/igdb/igdb-settings'
 
 export async function requestTwitchToken(
   settings: IgdbSettings,

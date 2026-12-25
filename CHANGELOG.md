@@ -83,6 +83,10 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- `src/lib` and `src/types` are split into subfolders by theme (`igdb`, `covers`,
+  `availability`, `facts`, `validation`, `view`, `project`, `text`), and no
+  folder may hold more than 20 source files. `yarn check:folders` enforces it
+  and CI runs it.
 - A game may be owned on a console you do not own yet, such as a PlayStation 5
   library bought ahead of the console, so the check that forbade it is gone.
 
