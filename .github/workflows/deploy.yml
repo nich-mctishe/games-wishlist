@@ -22,10 +22,10 @@ jobs:
     name: Unit and integration tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: corepack enable
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: yarn
@@ -39,17 +39,17 @@ jobs:
     needs: verify
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: corepack enable
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: yarn
 
       - run: yarn install --immutable
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
 
       # A project site lives under /<repository-name>, so assets need that
       # prefix. Change this if a custom domain serves the site from the root.
@@ -58,7 +58,7 @@ jobs:
         env:
           BASE_PATH: /${{ github.event.repository.name }}
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: out
 
@@ -73,7 +73,7 @@ jobs:
       page_url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   # Checks the published site, not just the build: Pages can take a moment to
   # serve a new deployment, so retry for up to two minutes.
