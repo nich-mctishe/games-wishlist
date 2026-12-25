@@ -1,0 +1,110 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
+[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+
+- Clicking a game opens a side panel with its cover, whether it is owned and
+  played, its genres, IGDB synopsis and time to beat (quick run, normal pace,
+  everything), and pills for the consoles it is owned on and available on (green: you own the console, blue: it is on your wishlist). The
+  open game is kept in the address as `?game=stray`, so it can be linked, and
+  the back button closes it.
+- The Xbox 360 is a console, and the library now lists the games bought on
+  PlayStation, the Nintendo Switch and Steam. Steam games are owned on PC even
+  though the PC itself is not.
+- Choosing Library with a console selected lists only the games you own on
+  that console, not games that are merely available on it.
+- Each card shows "About 13 h to beat" when IGDB has player-reported times.
+- `yarn facts:fetch` saves each matched game's IGDB synopsis, genres and time
+  to beat to `config/game-facts.json`. It only asks about games missing
+  something, and the weekly cover art workflow fetches them for new games too.
+  About a quarter of games, mostly unreleased ones and open-ended sims, have no
+  time to beat on IGDB. The page credits IGDB.
+- On a phone the filters collapse behind a Filters button beside the search
+  box, so the games start at the top of the page.
+- Material UI interface: console tabs with logos, game cards, and a search box,
+  a "hide owned" switch and a sort order. Light and dark follow the operating
+  system.
+- The current view (console, search, filters, sort) is kept in the address bar,
+  so any filtered view can be bookmarked or shared.
+- Cover art from IGDB. `yarn art:fetch` matches each game once and records the
+  IGDB game and image id in `config/art-manifest.json`; the page links straight
+  to IGDB's image host, so no images are stored in the repository. It only
+  queries games it has not seen, and flags matches that were not exact for
+  review.
+- Cover matching considers the kind of release (a game, not a bundle, DLC or
+  update), the platforms the game is wanted on, and roman against arabic
+  numerals. Titles with accents are searched without them, because IGDB's
+  search misses them. Consoles in `config/wishlist.yaml` carry
+  `igdbPlatformIds` for this.
+- `yarn availability` asks IGDB which consoles each game is on, counting its
+  ports and remasters, and reports where `config/wishlist.yaml` differs. With
+  `--apply` it adds the missing consoles, keeping comments and layout; with
+  `--prune` it also removes consoles IGDB does not list, except any the game
+  is owned on. PS4 counts for the PS5 and Xbox One for the Series X, because
+  of backwards compatibility.
+- An All / Wishlist / Library toggle replaces the "hide owned" switch, so the
+  same page is a wishlist (games not owned) and a library (games owned). It is
+  kept in the address as `?show=wishlist` or `?show=library`; older
+  `?hideOwned=1` links still show the wishlist.
+- The console tabs wrap onto extra rows instead of scrolling sideways, so every
+  console is visible at once.
+- Console ownership is visible: each console tab says Owned or Wishlist, a line
+  above the tabs lists what you own and what you want, and a game card marks
+  consoles you do not own as "(wishlist)". PC is a console you can own or want.
+- The sync report warns when two entries resolve to the same IGDB game, and
+  when recorded covers belong to games no longer on the wishlist.
+- `yarn art:search "<name>"` lists what IGDB has under a name, best match first,
+  with each result's id, type, year and which of your consoles it is on, so the
+  right id can be copied into `config/igdb-overrides.yaml`.
+- The deploy workflow runs the unit and integration tests before publishing,
+  then checks that the live site serves the wishlist.
+- Setup runbook covering where IGDB credentials live (GitHub Actions secrets in
+  CI, `.env.local` or a shell variable locally), running the production build
+  locally, and the route to production hosting.
+- `config/igdb-overrides.yaml` to pin the right IGDB game when title matching
+  is wrong.
+- `yarn validate`, which checks the wishlist for duplicate slugs, unknown
+  consoles, misspelled fields and inconsistent ownership. It runs before every
+  build.
+- GitHub Actions: a CI pipeline (lint, types, data, unit tests with an 80%
+  coverage gate, integration tests, build) with a single `CI gate` check, a
+  GitHub Pages deploy, and a workflow that opens a pull request with new cover
+  art. Dependabot keeps dependencies and actions current.
+- Unit tests for every module and integration tests for the page and for both
+  command-line tools, written as Given / When / Then.
+- Project rules, and testing, linting, review and changelog skills, in
+  `CLAUDE.md` and `.claude/`.
+- `ROADMAP.md`, and a runbook for one-time repository setup.
+
+### Changed
+
+- A game may be owned on a console you do not own yet, such as a PlayStation 5
+  library bought ahead of the console, so the check that forbade it is gone.
+
+- The site is now a static export that reads and validates `wishlist.yaml`
+  directly at build time. The generated `wishlist.json` and its parser script
+  are gone, so the data can no longer be out of date.
+- Code reorganised into small single-purpose modules in layers (`lib`, `io`,
+  `services`, `components`) with spelled-out names.
+- Upgraded to Next.js 16 and React 19.2, moved to Yarn 4 through Corepack, and
+  pinned Node 24 in `.nvmrc`.
+- Corrected the names "Anno 1800", "Ghost of Tsushima", "Link's Awakening" and
+  "It Takes Two" (the Tsushima slug changed to match).
+
+### Removed
+
+- Tailwind, Sass and PostCSS, replaced by Material UI.
+- Create-next-app boilerplate images and the unused tick and cross icons.
+
+### Security
+
+- Removed `src/config/credentials.json`, which held an IGDB client id and
+  secret, from the repository. **The secret was in a public repository's
+  history and must be rotated**; see `docs/runbooks/repository-setup.md`.
+- Credentials are now read from the environment only, sent in request bodies,
+  and never printed. Error messages omit URLs' query strings.

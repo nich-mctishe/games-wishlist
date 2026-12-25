@@ -1,363 +1,513 @@
+# igdbPlatformIds are IGDB's platform ids (yarn art:search shows them). The
+# PS5 and Xbox Series X also list the PS4 and Xbox One, because their games
+# run there by backwards compatibility.
 consoles:
   - name: Nintendo Switch
     slug: nintendo-switch
-    owned: false
+    owned: true
+    igdbPlatformIds: [130]
   - name: PlayStation 4
     slug: ps4
     owned: true
+    igdbPlatformIds: [48]
   - name: Xbox Series X
     slug: xbox-series-x
     owned: false
+    igdbPlatformIds: [169, 49]
+  - name: Xbox 360
+    slug: xbox360
+    owned: true
+    igdbPlatformIds: [12]
   - name: PlayStation 5
     slug: ps5
     owned: false
+    igdbPlatformIds: [167, 48]
   - name: Mac
     slug: mac
     owned: true
+    igdbPlatformIds: [14]
   - name: Android
     slug: android
     owned: true
+    igdbPlatformIds: [34]
+  - name: PC
+    slug: pc
+    owned: false
+    igdbPlatformIds: [6]
 
 games:
   - name: "The Legend of Zelda: Breath of the Wild"
     slug: the-legend-of-zelda-breath-of-the-wild
-    consoles: 
+    consoles:
       - nintendo-switch
-    owned: false
-    played: false
+    owned: true
+    ownedOn:
+      - nintendo-switch
+    played: true
   - name: The Last of Us Part II
     slug: the-last-of-us-part-2
-    consoles: 
+    consoles:
       - ps4
       - ps5
+      - pc
     owned: false
     played: true
   - name: Halo Infinite
     slug: halo-infinite
-    consoles: 
+    consoles:
       - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: Cyberpunk 2077
     slug: cyberpunk-2077
-    consoles: 
+    consoles:
       - ps4
       - xbox-series-x
+      - ps5
+      - mac
+      - pc
     owned: true
-    ownedOn: 
+    ownedOn:
       - ps4
-    played: false
+    played: true
   - name: "Horizon: Forbidden West"
     slug: horizon-forbidden-west
-    consoles: 
+    consoles:
       - ps5
+      - ps4
+      - pc
     owned: false
     played: false
   - name: Final Fantasy 7 Rebirth
     slug: final-fantasy-7-rebirth
-    consoles: 
+    consoles:
       - ps5
-    owned: false
+      - xbox-series-x
+      - pc
+    owned: true
+    ownedOn:
+      - ps5
     played: false
   - name: Satisfactory
     slug: satisfactory
-    consoles: 
+    consoles:
       - mac
+      - xbox-series-x
+      - ps5
+      - pc
     owned: false
     played: false
   - name: Manor Lords
     slug: manor-lords
-    consoles: 
+    consoles:
+      - pc
       - xbox-series-x
-      - mac
     owned: false
     played: false
   - name: Silent Hill
     slug: silent-hill
-    consoles: 
+    consoles:
       - ps5
+      - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: Silent Hill 2
     slug: silent-hill-2
-    consoles: 
+    consoles:
       - ps5
+      - xbox-series-x
+      - pc
     owned: false
-    played: false 
+    played: false
   - name: Resident Evil
     slug: resident-evil
-    consoles: 
+    consoles:
       - ps4
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+      - pc
+      - xbox360
     owned: false
     played: false
   - name: Resident Evil 2
     slug: resident-evil-2
-    consoles: 
+    consoles:
       - ps4
-    owned: false
+      - xbox-series-x
+      - ps5
+      - mac
+      - pc
+      - nintendo-switch
+    owned: true
+    ownedOn:
+      - nintendo-switch
     played: false
   - name: "The Legend of Zelda: Echoes of Wisdom"
     slug: the-legend-of-zelda-echoes-of-wisdom
-    consoles: 
+    consoles:
       - nintendo-switch
     owned: false
     played: false
-  - name: "The Legend of Zelda: Breath of the Wild 2"
-    slug: the-legend-of-zelda-breath-of-the-wild-2
-    consoles: 
+  - name: "The Legend of Zelda: Tears of the Kingdom"
+    slug: the-legend-of-zelda-tears-of-the-kingdom
+    consoles:
       - nintendo-switch
     owned: false
     played: false
-  - name: "The Legend of Zelda: Links Awakening"
+  - name: "The Legend of Zelda: Link's Awakening"
     slug: the-legend-of-zelda-links-awakening
-    consoles: 
+    consoles:
       - nintendo-switch
     owned: false
     played: false
   - name: Star Wars Outlaws
     slug: star-wars-outlaws
-    consoles: 
+    consoles:
       - ps5
-    owned: false
+      - xbox-series-x
+      - pc
+    owned: true
+    ownedOn:
+      - ps5
     played: false
   - name: Gran Turismo 7
     slug: gran-turismo-7
-    consoles: 
+    consoles:
       - ps4
       - ps5
     owned: false
     played: false
   - name: Starfield
     slug: starfield
-    consoles: 
+    consoles:
       - xbox-series-x
+      - ps5
+      - pc
     owned: false
     played: false
   - name: Company of Heroes 3
     slug: company-of-heroes-3
-    consoles: 
+    consoles:
       - mac
       - xbox-series-x
-    owned: false
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps5
     played: false
   - name: Watch Dogs Legion
     slug: watch-dogs-legion
-    consoles: 
+    consoles:
       - ps4
+      - xbox-series-x
+      - ps5
+      - pc
     owned: true
-    ownedOn: 
+    ownedOn:
       - ps4
     played: false
   - name: Crusader Kings 3
     slug: crusader-kings-3
-    consoles: 
+    consoles:
       - mac
       - xbox-series-x
       - ps5
+      - pc
     owned: true
-    ownedOn: 
+    ownedOn:
       - mac
+      - pc
     played: false
   - name: Civilisation 6
     slug: civilisation-6
-    consoles: 
+    consoles:
       - mac
       - android
       - xbox-series-x
+      - nintendo-switch
+      - ps4
+      - ps5
+      - pc
     owned: true
-    ownedOn: 
+    ownedOn:
       - mac
-    played: false
+      - android
+      - pc
+    played: true
   - name: Civilisation 7
     slug: civilisation-7
-    consoles: 
+    consoles:
       - mac
+      - nintendo-switch
+      - ps4
+      - xbox-series-x
+      - ps5
+      - pc
     owned: false
     played: false
   - name: Victoria 3
     slug: victoria-3
-    consoles: 
+    consoles:
       - mac
+      - pc
     owned: false
     played: false
-  - name: Annno 1800\
+  - name: Anno 1800
     slug: anno-1800
-    consoles: 
-      - mac
-    owned: false
+    consoles:
+      - pc
+      - xbox-series-x
+      - ps5
+    owned: true
     played: false
+    ownedOn:
+      - pc
   - name: GTA 6
     slug: gta-6
-    consoles: 
+    consoles:
       - ps5
-    owned: false
+      - xbox-series-x
+    owned: true
+    ownedOn:
+      - ps5
     played: false
   - name: Intergalactic
     slug: intergalactic
-    consoles: 
+    consoles:
       - ps5
     owned: false
     played: false
-  - name: Ghost of Shushima
-    slug: ghost-of-shushima
-    consoles: 
+  - name: Ghost of Tsushima
+    slug: ghost-of-tsushima
+    consoles:
       - ps4
       - ps5
     owned: false
     played: false
   - name: Final Fantasy 16
     slug: final-fantasy-16
-    consoles: 
+    consoles:
       - ps5
+      - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: Final Fantasy 15
     slug: final-fantasy-15
-    consoles: 
+    consoles:
       - ps4
       - ps5
+      - nintendo-switch
+      - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: Stray
     slug: stray
-    consoles: 
+    consoles:
       - ps4
       - ps5
       - xbox-series-x
+      - nintendo-switch
+      - mac
+      - pc
     owned: false
     played: false
   - name: Far Cry 6
     slug: far-cry-6
-    consoles: 
+    consoles:
       - ps4
       - ps5
+      - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: Hogwarts Legacy
     slug: hogwarts-legacy
-    consoles: 
+    consoles:
       - nintendo-switch
       - xbox-series-x
       - ps4
       - ps5
-    owned: false
-    played: false
+      - pc
+    owned: true
+    ownedOn:
+      - nintendo-switch
+    played: true
   - name: Elden Ring
     slug: elden-ring
-    consoles: 
+    consoles:
       - ps4
       - ps5
+      - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: "Kingdom Come: Deliverance"
     slug: kingdom-come-deliverance
-    consoles: 
+    consoles:
       - ps4
-    owned: false
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+      - ps5
     played: false
   - name: Sudden Strike 4
     slug: sudden-strike-4
-    consoles: 
+    consoles:
       - mac
       - ps4
+      - ps5
+      - pc
     owned: false
     played: false
   - name: "The Settlers: New Allies"
     slug: the-settlers-new-allies
-    consoles: 
+    consoles:
       - mac
       - ps4
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+      - pc
     owned: false
     played: false
   - name: Cities Skylines 2
     slug: cities-skylines-2
-    consoles: 
+    consoles:
       - mac
+      - xbox-series-x
+      - ps5
+      - pc
     owned: false
     played: false
   - name: God of War
     slug: god-of-war
-    consoles: 
+    consoles:
       - ps4
+      - ps5
+      - pc
     owned: true
-    ownedOn: 
+    ownedOn:
       - ps4
     played: false
   - name: "Black Myth: Wukong"
     slug: black-myth-wukong
-    consoles: 
+    consoles:
       - ps5
+      - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: "Star Trek: Resurgence"
     slug: star-trek-resurgence
-    consoles: 
+    consoles:
       - ps4
       - ps5
+      - nintendo-switch
+      - xbox-series-x
+      - pc
+    owned: false
+    played: false
+  - name: "Star Trek: Voyager - Across the Unknown"
+    slug: star-trek-voyager-across-the-unknown
+    consoles:
+      - ps5
+      - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: Alien Isolation
     slug: alien-isolation
-    consoles: 
+    consoles:
       - ps4
       - ps5
       - android
       - mac
+      - nintendo-switch
+      - xbox-series-x
+      - xbox360
+      - pc
     owned: true
-    ownedOn: 
+    ownedOn:
       - mac
-    played: false
+      - xbox360
+      - pc
+    played: true
   - name: Gas Station Simulator
     slug: gas-station-simulator
-    consoles: 
+    consoles:
       - mac
       - ps4
-    owned: false
-    played: false
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - nintendo-switch
+    played: true
   - name: Gangs of Sherwood
     slug: gangs-of-sherwood
-    consoles: 
+    consoles:
       - ps5
+      - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: Skull & Bones
     slug: skull-and-bones
-    consoles: 
+    consoles:
       - ps5
+      - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: Outer Wilds
     slug: outer-wilds
-    consoles: 
+    consoles:
       - ps4
       - ps5
       - nintendo-switch
+      - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: Riders Republic
     slug: riders-republic
-    consoles: 
+    consoles:
       - ps4
       - ps5
       - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: Death Stranding
     slug: death-stranding
-    consoles: 
+    consoles:
       - ps4
       - ps5
       - xbox-series-x
+      - pc
     owned: false
     played: false
   - name: Death Stranding 2
     slug: death-stranding-2
-    consoles: 
+    consoles:
       - ps5
+      - pc
     owned: false
     played: false
-  - name: Ghost of Yotai
-    slug: ghost-of-yotai
+  - name: Ghost of Yōtei
+    slug: ghost-of-yotei
     consoles:
       - ps5
     owned: false
@@ -366,32 +516,52 @@ games:
     slug: resident-evil-village
     consoles:
       - ps5
+      - ps4
+      - xbox-series-x
+      - mac
+      - pc
     owned: false
     played: false
   - name: The Precinct
     slug: the-precinct
     consoles:
       - ps5
-    owned: false
+      - xbox-series-x
+      - pc
+    owned: true
+    ownedOn:
+      - ps5
     played: false
   - name: Pacific Drive
     slug: pacific-drive
     consoles:
       - ps5
-    owned: false
+      - xbox-series-x
+      - pc
+    owned: true
+    ownedOn:
+      - ps5
     played: false
-  - name: It takes two
+  - name: It Takes Two
     slug: it-takes-two
     consoles:
       - ps4
       - nintendo-switch
       - xbox-series-x
-    owned: false
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
     played: false
   - name: The Oregon Trail
     slug: the-oregon-trail
     consoles:
       - nintendo-switch
+      - ps4
+      - xbox-series-x
+      - ps5
+      - pc
     owned: false
     played: false
   - name: What Remains of Edith Finch
@@ -399,10 +569,22 @@ games:
     consoles:
       - ps4
       - nintendo-switch
-    owned: false
+      - xbox-series-x
+      - ps5
+      - mac
+      - pc
+    owned: true
+    ownedOn:
+      - nintendo-switch
     played: false
   - name: "Pokemon: Scarlet and Violet"
     slug: pokemon-scarlet-and-violet
+    consoles:
+      - nintendo-switch
+    owned: false
+    played: false
+  - name: "Pokemon: Let's Go Pikachi"
+    slug: pokemon-lets-go-pikachu
     consoles:
       - nintendo-switch
     owned: false
@@ -411,6 +593,8 @@ games:
     slug: forza-horizon-5
     consoles:
       - xbox-series-x
+      - ps5
+      - pc
     owned: false
     played: false
   - name: Radio Commander
@@ -419,12 +603,16 @@ games:
       - mac
       - ps4
       - nintendo-switch
+      - xbox-series-x
+      - ps5
+      - pc
     owned: false
     played: false
-  - name: "Radio Commander: Pacific"  
+  - name: "Radio Commander: Pacific"
     slug: radio-commander-pacific
     consoles:
       - ps5
+      - pc
     owned: false
     played: false
   - name: Mario Kart 8
@@ -433,3 +621,355 @@ games:
       - nintendo-switch
     owned: false
     played: false
+  - name: A Way Out
+    slug: a-way-out
+    consoles:
+      - ps4
+      - xbox-series-x
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: false
+  - name: The Invincible
+    slug: the-invincible
+    consoles:
+      - ps5
+      - nintendo-switch
+      - xbox-series-x
+      - pc
+    owned: true
+    ownedOn:
+      - ps5
+    played: false
+  - name: Assassin's Creed Valhalla
+    slug: assassins-creed-valhalla
+    consoles:
+      - ps4
+      - ps5
+      - xbox-series-x
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+      - ps5
+    played: true
+  - name: The Occupation
+    slug: the-occupation
+    consoles:
+      - ps4
+      - xbox-series-x
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: Firewatch
+    slug: firewatch
+    consoles:
+      - ps4
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+      - mac
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: Untitled Goose Game
+    slug: untitled-goose-game
+    consoles:
+      - ps4
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+      - mac
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: Crash Team Racing Nitro-Fueled
+    slug: crash-team-racing-nitro-fueled
+    consoles:
+      - ps4
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: Kona
+    slug: kona
+    consoles:
+      - ps4
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+      - mac
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: "Metal Gear Solid V: The Phantom Pain"
+    slug: metal-gear-solid-5-the-phantom-pain
+    consoles:
+      - ps4
+      - xbox-series-x
+      - xbox360
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: "Monster Hunter World: Iceborne"
+    slug: monster-hunter-world-iceborne
+    consoles:
+      - ps4
+      - xbox-series-x
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: false
+  - name: "The Witcher 3: Wild Hunt"
+    slug: the-witcher-3-wild-hunt
+    consoles:
+      - ps4
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: Horizon Zero Dawn
+    slug: horizon-zero-dawn
+    consoles:
+      - ps4
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: Fallout 4
+    slug: fallout-4
+    consoles:
+      - ps4
+      - xbox-series-x
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: No Man's Sky
+    slug: no-mans-sky
+    consoles:
+      - ps4
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+      - mac
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+      - nintendo-switch
+    played: true
+  - name: That's You!
+    slug: thats-you
+    consoles:
+      - ps4
+    owned: true
+    ownedOn:
+      - ps4
+    played: false
+  - name: Kerbal Space Program
+    slug: kerbal-space-program
+    consoles:
+      - pc
+      - nintendo-switch
+      - ps4
+      - xbox-series-x
+      - ps5
+      - mac
+    owned: true
+    ownedOn:
+      - mac
+      - pc
+    played: true
+  - name: "Total War: Rome II"
+    slug: total-war-rome-2
+    consoles:
+      - pc
+      - mac
+    owned: true
+    ownedOn:
+      - mac
+      - pc
+    played: true
+  - name: "Cities: Skylines"
+    slug: cities-skylines
+    consoles:
+      - pc
+      - nintendo-switch
+      - ps4
+      - xbox-series-x
+      - ps5
+      - mac
+    owned: true
+    ownedOn:
+      - mac
+      - pc
+    played: true
+  - name: Two Point Hospital
+    slug: two-point-hospital
+    consoles:
+      - pc
+      - nintendo-switch
+      - ps4
+      - xbox-series-x
+      - ps5
+      - mac
+    owned: true
+    ownedOn:
+      - mac
+      - pc
+    played: true
+  - name: "Total War: Shogun 2"
+    slug: total-war-shogun-2
+    consoles:
+      - pc
+      - mac
+    owned: true
+    ownedOn:
+      - mac
+      - pc
+    played: true
+  - name: Tropico 6
+    slug: tropico-6
+    consoles:
+      - pc
+      - nintendo-switch
+      - ps4
+      - xbox-series-x
+      - ps5
+      - mac
+    owned: true
+    ownedOn:
+      - mac
+      - pc
+    played: true
+  - name: "A Total War Saga: Thrones of Britannia"
+    slug: total-war-saga-thrones-of-britannia
+    consoles:
+      - pc
+      - mac
+    owned: true
+    ownedOn:
+      - mac
+      - pc
+    played: true
+  - name: "Total War: Medieval II"
+    slug: total-war-medieval-2
+    consoles:
+      - pc
+      - mac
+      - android
+    owned: true
+    ownedOn:
+      - mac
+      - pc
+    played: true
+  - name: Surviving Mars
+    slug: surviving-mars
+    consoles:
+      - pc
+      - ps4
+      - xbox-series-x
+      - ps5
+      - mac
+    owned: true
+    ownedOn:
+      - mac
+      - pc
+    played: true
+  - name: "Wargame: European Escalation"
+    slug: wargame-european-escalation
+    consoles:
+      - pc
+      - mac
+    owned: true
+    ownedOn:
+      - mac
+      - pc
+    played: true
+  - name: Blackwake
+    slug: blackwake
+    consoles:
+      - pc
+      - mac
+    owned: true
+    ownedOn:
+      - mac
+      - pc
+    played: false
+  - name: Europa Universalis IV
+    slug: europa-universalis-4
+    consoles:
+      - pc
+      - mac
+    owned: true
+    ownedOn:
+      - mac
+      - pc
+    played: false
+  - name: "Empire: Total War"
+    slug: empire-total-war
+    consoles:
+      - mac
+      - android
+      - pc
+    owned: true
+    ownedOn:
+      - mac
+      - android
+    played: true
+  - name: Tropico 3
+    slug: tropico-3
+    consoles:
+      - mac
+      - xbox360
+      - pc
+    owned: true
+    ownedOn:
+      - mac
+    played: true
+  - name: Black & White 2
+    slug: black-and-white-2
+    consoles:
+      - mac
+      - pc
+    owned: true
+    ownedOn:
+      - mac
+    played: true
+  - name: Spore
+    slug: spore
+    consoles:
+      - mac
+      - pc
+    owned: true
+    ownedOn:
+      - mac
+    played: true

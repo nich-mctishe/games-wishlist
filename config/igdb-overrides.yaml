@@ -1,0 +1,22 @@
+# Maps a game slug to the IGDB game id whose cover should be used.
+#
+# Cover art is matched automatically by title. When the sync report lists a
+# game as "closest" (not exact) or "not found", look the game up on igdb.com,
+# find its id with:  yarn art:search "<game name>"
+# add `slug: <id>` below, then run:  yarn art:fetch --refresh <slug>
+#
+# Example:
+#   civilisation-6: 1234
+
+# IGDB's search does not match the British spelling "Civilisation".
+civilisation-6: 19130 # Sid Meier's Civilization VI
+civilisation-7: 305006 # Sid Meier's Civilization VII
+intergalactic: 325611 # Intergalactic: The Heretic Prophet (Naughty Dog)
+mario-kart-8: 26764 # Mario Kart 8 Deluxe, the Switch release
+# PROVISIONAL: "Silent Hill" could also be Silent Hill: Townfall (222342).
+silent-hill: 222343 # Silent Hill f
+# The default match was a Digital Deluxe bundle; this is the Iceborne entry.
+monster-hunter-world-iceborne: 113344 # Monster Hunter: World - Iceborne
+# The default match was a 2022 port that is on none of the owned consoles.
+total-war-medieval-2: 440 # Medieval II: Total War (2006)
+pokemon-lets-go-pikachu: 25877 # Pokémon: Let's Go, Pikachu!

@@ -1,0 +1,560 @@
+{
+  "a-way-out": {
+    "igdbId": 36897,
+    "igdbName": "A Way Out",
+    "imageId": "co1vca",
+    "matchKind": "exact"
+  },
+  "alien-isolation": {
+    "igdbId": 4754,
+    "igdbName": "Alien: Isolation",
+    "imageId": "co1vzu",
+    "matchKind": "exact"
+  },
+  "anno-1800": {
+    "igdbId": 55036,
+    "igdbName": "Anno 1800",
+    "imageId": "co1r67",
+    "matchKind": "exact"
+  },
+  "assassins-creed-valhalla": {
+    "igdbId": 133004,
+    "igdbName": "Assassin's Creed Valhalla",
+    "imageId": "co2ed3",
+    "matchKind": "exact"
+  },
+  "black-and-white-2": {
+    "igdbId": 1921,
+    "igdbName": "Black & White 2",
+    "imageId": "co1vgu",
+    "matchKind": "exact"
+  },
+  "black-myth-wukong": {
+    "igdbId": 136879,
+    "igdbName": "Black Myth: Wukong",
+    "imageId": "co8h3y",
+    "matchKind": "exact"
+  },
+  "blackwake": {
+    "igdbId": 14206,
+    "igdbName": "Blackwake",
+    "imageId": "co22yv",
+    "matchKind": "exact"
+  },
+  "cities-skylines": {
+    "igdbId": 9066,
+    "igdbName": "Cities: Skylines",
+    "imageId": "coaas0",
+    "matchKind": "exact"
+  },
+  "cities-skylines-2": {
+    "igdbId": 240902,
+    "igdbName": "Cities: Skylines II",
+    "imageId": "coaasz",
+    "matchKind": "closest"
+  },
+  "civilisation-6": {
+    "igdbId": 19130,
+    "igdbName": "Sid Meier's Civilization VI",
+    "imageId": "coaaqr",
+    "matchKind": "override"
+  },
+  "civilisation-7": {
+    "igdbId": 305006,
+    "igdbName": "Sid Meier's Civilization VII",
+    "imageId": "co8po2",
+    "matchKind": "override"
+  },
+  "company-of-heroes-3": {
+    "igdbId": 156150,
+    "igdbName": "Company of Heroes 3",
+    "imageId": "co9gf4",
+    "matchKind": "exact"
+  },
+  "crash-team-racing-nitro-fueled": {
+    "igdbId": 113113,
+    "igdbName": "Crash Team Racing Nitro-Fueled",
+    "imageId": "co2wvy",
+    "matchKind": "exact"
+  },
+  "crusader-kings-3": {
+    "igdbId": 124954,
+    "igdbName": "Crusader Kings III",
+    "imageId": "cocleh",
+    "matchKind": "exact"
+  },
+  "cyberpunk-2077": {
+    "igdbId": 1877,
+    "igdbName": "Cyberpunk 2077",
+    "imageId": "coaih8",
+    "matchKind": "exact"
+  },
+  "death-stranding": {
+    "igdbId": 19564,
+    "igdbName": "Death Stranding",
+    "imageId": "cocsvh",
+    "matchKind": "exact"
+  },
+  "death-stranding-2": {
+    "igdbId": 228530,
+    "igdbName": "Death Stranding 2: On the Beach",
+    "imageId": "co9ipx",
+    "matchKind": "closest"
+  },
+  "elden-ring": {
+    "igdbId": 119133,
+    "igdbName": "Elden Ring",
+    "imageId": "co4jni",
+    "matchKind": "exact"
+  },
+  "empire-total-war": {
+    "igdbId": 441,
+    "igdbName": "Empire: Total War",
+    "imageId": "co214k",
+    "matchKind": "exact"
+  },
+  "europa-universalis-4": {
+    "igdbId": 1904,
+    "igdbName": "Europa Universalis IV",
+    "imageId": "coaarv",
+    "matchKind": "exact"
+  },
+  "fallout-4": {
+    "igdbId": 9630,
+    "igdbName": "Fallout 4",
+    "imageId": "co1yc6",
+    "matchKind": "exact"
+  },
+  "far-cry-6": {
+    "igdbId": 126290,
+    "igdbName": "Far Cry 6",
+    "imageId": "co2npg",
+    "matchKind": "exact"
+  },
+  "final-fantasy-15": {
+    "igdbId": 359,
+    "igdbName": "Final Fantasy XV",
+    "imageId": "co6nz1",
+    "matchKind": "exact"
+  },
+  "final-fantasy-16": {
+    "igdbId": 31551,
+    "igdbName": "Final Fantasy XVI",
+    "imageId": "cobd9i",
+    "matchKind": "exact"
+  },
+  "final-fantasy-7-rebirth": {
+    "igdbId": 133236,
+    "igdbName": "Final Fantasy VII Rebirth",
+    "imageId": "cob9k6",
+    "matchKind": "exact"
+  },
+  "firewatch": {
+    "igdbId": 9730,
+    "igdbName": "Firewatch",
+    "imageId": "cob1ts",
+    "matchKind": "exact"
+  },
+  "forza-horizon-5": {
+    "igdbId": 141503,
+    "igdbName": "Forza Horizon 5",
+    "imageId": "co3ofx",
+    "matchKind": "exact"
+  },
+  "gangs-of-sherwood": {
+    "igdbId": 208399,
+    "igdbName": "Gangs of Sherwood",
+    "imageId": "co6z4e",
+    "matchKind": "exact"
+  },
+  "gas-station-simulator": {
+    "igdbId": 122522,
+    "igdbName": "Gas Station Simulator",
+    "imageId": "co3qix",
+    "matchKind": "exact"
+  },
+  "ghost-of-tsushima": {
+    "igdbId": 75235,
+    "igdbName": "Ghost of Tsushima",
+    "imageId": "co2crj",
+    "matchKind": "exact"
+  },
+  "ghost-of-yotei": {
+    "igdbId": 317627,
+    "igdbName": "Ghost of Yotei",
+    "imageId": "co9coo",
+    "matchKind": "exact"
+  },
+  "god-of-war": {
+    "igdbId": 19560,
+    "igdbName": "God of War",
+    "imageId": "cobkt6",
+    "matchKind": "exact"
+  },
+  "gran-turismo-7": {
+    "igdbId": 101006,
+    "igdbName": "Gran Turismo 7",
+    "imageId": "co2g84",
+    "matchKind": "exact"
+  },
+  "gta-6": {
+    "igdbId": 52189,
+    "igdbName": "Grand Theft Auto VI",
+    "imageId": "cocv1v",
+    "matchKind": "closest"
+  },
+  "halo-infinite": {
+    "igdbId": 103281,
+    "igdbName": "Halo Infinite",
+    "imageId": "co2dto",
+    "matchKind": "exact"
+  },
+  "hogwarts-legacy": {
+    "igdbId": 136625,
+    "igdbName": "Hogwarts Legacy",
+    "imageId": "coaav6",
+    "matchKind": "exact"
+  },
+  "horizon-forbidden-west": {
+    "igdbId": 112874,
+    "igdbName": "Horizon Forbidden West",
+    "imageId": "co2gvu",
+    "matchKind": "exact"
+  },
+  "horizon-zero-dawn": {
+    "igdbId": 11156,
+    "igdbName": "Horizon Zero Dawn",
+    "imageId": "co2una",
+    "matchKind": "exact"
+  },
+  "intergalactic": {
+    "igdbId": 325611,
+    "igdbName": "Intergalactic: The Heretic Prophet",
+    "imageId": "co95gc",
+    "matchKind": "override"
+  },
+  "it-takes-two": {
+    "igdbId": 135243,
+    "igdbName": "It Takes Two",
+    "imageId": "cob22v",
+    "matchKind": "exact"
+  },
+  "kerbal-space-program": {
+    "igdbId": 3102,
+    "igdbName": "Kerbal Space Program",
+    "imageId": "co26n5",
+    "matchKind": "exact"
+  },
+  "kingdom-come-deliverance": {
+    "igdbId": 4843,
+    "igdbName": "Kingdom Come: Deliverance",
+    "imageId": "co4aqi",
+    "matchKind": "exact"
+  },
+  "kona": {
+    "igdbId": 14404,
+    "igdbName": "Kona",
+    "imageId": "co5vwz",
+    "matchKind": "exact"
+  },
+  "manor-lords": {
+    "igdbId": 137206,
+    "igdbName": "Manor Lords",
+    "imageId": "co8550",
+    "matchKind": "exact"
+  },
+  "mario-kart-8": {
+    "igdbId": 26764,
+    "igdbName": "Mario Kart 8 Deluxe",
+    "imageId": "co213p",
+    "matchKind": "override"
+  },
+  "metal-gear-solid-5-the-phantom-pain": {
+    "igdbId": 1985,
+    "igdbName": "Metal Gear Solid V: The Phantom Pain",
+    "imageId": "co1v85",
+    "matchKind": "exact"
+  },
+  "monster-hunter-world-iceborne": {
+    "igdbId": 113344,
+    "igdbName": "Monster Hunter: World - Iceborne",
+    "imageId": "co1pds",
+    "matchKind": "override"
+  },
+  "no-mans-sky": {
+    "igdbId": 3225,
+    "igdbName": "No Man's Sky",
+    "imageId": "cocnm2",
+    "matchKind": "exact"
+  },
+  "outer-wilds": {
+    "igdbId": 11737,
+    "igdbName": "Outer Wilds",
+    "imageId": "co65ac",
+    "matchKind": "exact"
+  },
+  "pacific-drive": {
+    "igdbId": 217592,
+    "igdbName": "Pacific Drive",
+    "imageId": "co7t2e",
+    "matchKind": "exact"
+  },
+  "pokemon-lets-go-pikachu": {
+    "igdbId": 25877,
+    "igdbName": "Pokémon: Let's Go, Pikachu!",
+    "imageId": "co1zjy",
+    "matchKind": "override"
+  },
+  "pokemon-scarlet-and-violet": {
+    "igdbId": 203516,
+    "igdbName": "Pokémon Scarlet and Pokémon Violet Double Pack",
+    "imageId": "co5shr",
+    "matchKind": "closest"
+  },
+  "radio-commander": {
+    "igdbId": 107875,
+    "igdbName": "Radio Commander",
+    "imageId": "co2i4u",
+    "matchKind": "exact"
+  },
+  "radio-commander-pacific": {
+    "igdbId": 212140,
+    "igdbName": "Radio Commander: Pacific '41",
+    "imageId": "coazqu",
+    "matchKind": "closest"
+  },
+  "resident-evil": {
+    "igdbId": 8254,
+    "igdbName": "Resident Evil",
+    "imageId": "co1taw",
+    "matchKind": "exact"
+  },
+  "resident-evil-2": {
+    "igdbId": 19686,
+    "igdbName": "Resident Evil 2",
+    "imageId": "co1ir3",
+    "matchKind": "exact"
+  },
+  "resident-evil-village": {
+    "igdbId": 55163,
+    "igdbName": "Resident Evil Village",
+    "imageId": "coab9q",
+    "matchKind": "exact"
+  },
+  "riders-republic": {
+    "igdbId": 138766,
+    "igdbName": "Riders Republic",
+    "imageId": "cod5xy",
+    "matchKind": "exact"
+  },
+  "satisfactory": {
+    "igdbId": 90558,
+    "igdbName": "Satisfactory",
+    "imageId": "co8tfy",
+    "matchKind": "closest"
+  },
+  "silent-hill": {
+    "igdbId": 222343,
+    "igdbName": "Silent Hill f",
+    "imageId": "co9wy4",
+    "matchKind": "override"
+  },
+  "silent-hill-2": {
+    "igdbId": 222341,
+    "igdbName": "Silent Hill 2",
+    "imageId": "coavaf",
+    "matchKind": "exact"
+  },
+  "skull-and-bones": {
+    "igdbId": 37062,
+    "igdbName": "Skull and Bones",
+    "imageId": "co4yl7",
+    "matchKind": "exact"
+  },
+  "spore": {
+    "igdbId": 1876,
+    "igdbName": "Spore",
+    "imageId": "co2ac9",
+    "matchKind": "exact"
+  },
+  "star-trek-resurgence": {
+    "igdbId": 185255,
+    "igdbName": "Star Trek: Resurgence",
+    "imageId": "co6g0l",
+    "matchKind": "exact"
+  },
+  "star-trek-voyager-across-the-unknown": {
+    "igdbId": 362088,
+    "igdbName": "Star Trek: Voyager - Across the Unknown",
+    "imageId": "coabgd",
+    "matchKind": "exact"
+  },
+  "star-wars-outlaws": {
+    "igdbId": 252827,
+    "igdbName": "Star Wars Outlaws",
+    "imageId": "co9nh7",
+    "matchKind": "exact"
+  },
+  "starfield": {
+    "igdbId": 96437,
+    "igdbName": "Starfield",
+    "imageId": "co39vv",
+    "matchKind": "exact"
+  },
+  "stray": {
+    "igdbId": 110248,
+    "igdbName": "Stray",
+    "imageId": "co4tt2",
+    "matchKind": "exact"
+  },
+  "sudden-strike-4": {
+    "igdbId": 22399,
+    "igdbName": "Sudden Strike 4",
+    "imageId": "co1ods",
+    "matchKind": "exact"
+  },
+  "surviving-mars": {
+    "igdbId": 28574,
+    "igdbName": "Surviving Mars",
+    "imageId": "co1kvs",
+    "matchKind": "exact"
+  },
+  "the-invincible": {
+    "igdbId": 138906,
+    "igdbName": "The Invincible",
+    "imageId": "co61ol",
+    "matchKind": "exact"
+  },
+  "the-last-of-us-part-2": {
+    "igdbId": 26192,
+    "igdbName": "The Last of Us Part II",
+    "imageId": "co5ziw",
+    "matchKind": "exact"
+  },
+  "the-legend-of-zelda-breath-of-the-wild": {
+    "igdbId": 7346,
+    "igdbName": "The Legend of Zelda: Breath of the Wild",
+    "imageId": "co3p2d",
+    "matchKind": "exact"
+  },
+  "the-legend-of-zelda-echoes-of-wisdom": {
+    "igdbId": 306149,
+    "igdbName": "The Legend of Zelda: Echoes of Wisdom",
+    "imageId": "co8d9b",
+    "matchKind": "exact"
+  },
+  "the-legend-of-zelda-links-awakening": {
+    "igdbId": 115284,
+    "igdbName": "The Legend of Zelda: Link's Awakening",
+    "imageId": "co1qve",
+    "matchKind": "exact"
+  },
+  "the-legend-of-zelda-tears-of-the-kingdom": {
+    "igdbId": 119388,
+    "igdbName": "The Legend of Zelda: Tears of the Kingdom",
+    "imageId": "co5vmg",
+    "matchKind": "exact"
+  },
+  "the-occupation": {
+    "igdbId": 27931,
+    "igdbName": "The Occupation",
+    "imageId": "co1k59",
+    "matchKind": "exact"
+  },
+  "the-oregon-trail": {
+    "igdbId": 193664,
+    "igdbName": "The Oregon Trail",
+    "imageId": "co5nt9",
+    "matchKind": "exact"
+  },
+  "the-precinct": {
+    "igdbId": 249013,
+    "igdbName": "The Precinct",
+    "imageId": "co9la1",
+    "matchKind": "exact"
+  },
+  "the-settlers-new-allies": {
+    "igdbId": 107233,
+    "igdbName": "The Settlers: New Allies",
+    "imageId": "co5ux0",
+    "matchKind": "exact"
+  },
+  "the-witcher-3-wild-hunt": {
+    "igdbId": 1942,
+    "igdbName": "The Witcher 3: Wild Hunt",
+    "imageId": "coaarl",
+    "matchKind": "exact"
+  },
+  "total-war-medieval-2": {
+    "igdbId": 440,
+    "igdbName": "Medieval II: Total War",
+    "imageId": "co8xje",
+    "matchKind": "override"
+  },
+  "total-war-rome-2": {
+    "igdbId": 2359,
+    "igdbName": "Total War: Rome II",
+    "imageId": "co1qs5",
+    "matchKind": "exact"
+  },
+  "total-war-saga-thrones-of-britannia": {
+    "igdbId": 44102,
+    "igdbName": "Total War Saga: Thrones of Britannia",
+    "imageId": "co3wfb",
+    "matchKind": "closest"
+  },
+  "total-war-shogun-2": {
+    "igdbId": 432,
+    "igdbName": "Total War: Shogun 2",
+    "imageId": "co2rpy",
+    "matchKind": "exact"
+  },
+  "tropico-3": {
+    "igdbId": 2594,
+    "igdbName": "Tropico 3",
+    "imageId": "co2hl0",
+    "matchKind": "exact"
+  },
+  "tropico-6": {
+    "igdbId": 36649,
+    "igdbName": "Tropico 6",
+    "imageId": "co1idx",
+    "matchKind": "exact"
+  },
+  "two-point-hospital": {
+    "igdbId": 82117,
+    "igdbName": "Two Point Hospital",
+    "imageId": "co235d",
+    "matchKind": "exact"
+  },
+  "untitled-goose-game": {
+    "igdbId": 72813,
+    "igdbName": "Untitled Goose Game",
+    "imageId": "co1vqc",
+    "matchKind": "exact"
+  },
+  "victoria-3": {
+    "igdbId": 148372,
+    "igdbName": "Victoria 3",
+    "imageId": "co4v4h",
+    "matchKind": "exact"
+  },
+  "wargame-european-escalation": {
+    "igdbId": 8383,
+    "igdbName": "Wargame: European Escalation",
+    "imageId": "co3leg",
+    "matchKind": "exact"
+  },
+  "watch-dogs-legion": {
+    "igdbId": 100413,
+    "igdbName": "Watch Dogs: Legion",
+    "imageId": "cocsvn",
+    "matchKind": "exact"
+  },
+  "what-remains-of-edith-finch": {
+    "igdbId": 11233,
+    "igdbName": "What Remains of Edith Finch",
+    "imageId": "co1rbj",
+    "matchKind": "exact"
+  }
+}
