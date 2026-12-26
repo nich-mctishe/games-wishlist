@@ -1,4 +1,18 @@
 {
+  "007-first-light": {
+    "igdbId": 141114,
+    "summary": "007 First Light is a thrilling espionage action-adventure game from IO Interactive. Players follow James Bond as a young, resourceful, and sometimes reckless recruit in MI6's training program and discover an origin story of the world's most famous spy.",
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 14,
+      "normalPaceHours": 17,
+      "completionistHours": 25,
+      "reportCount": 13
+    }
+  },
   "a-way-out": {
     "igdbId": 36897,
     "summary": "A Way Out is a cooperative action-adventure game designed exclusively for two-player split-screen play, either locally or online. Each player controls one of two protagonists, Leo and Vincent, who form a reluctant partnership to break out of prison. Gameplay involves stealth, combat, driving, and environmental puzzle-solving, with both characters taking different cooperative roles in each situation. The game features a branching narrative that unfolds simultaneously for both players through its split-screen presentation.",
@@ -11,6 +25,15 @@
       "completionistHours": 7,
       "reportCount": 13
     }
+  },
+  "advance-wars-1-and-2-re-boot-camp": {
+    "igdbId": 152360,
+    "summary": "Command an army in strategic, turn-based combat as a tactical adviser for the Orange Star Army. Your expertise is needed as you move land, air, and naval units across the battlefield. Take down enemy squads and capture towns and bases to secure victory and keep the peace. Keep an eye on the game-changing terrain and weather as you lead a variety of units across multiple maps. This remake features two campaigns that cover the events of Advance Wars and Advance Wars 2: Black Hole Rising!",
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Strategy",
+      "Turn-based strategy (TBS)"
+    ]
   },
   "alien-isolation": {
     "igdbId": 4754,
@@ -39,6 +62,21 @@
       "reportCount": 1
     }
   },
+  "assassins-creed-black-flag-resynced": {
+    "igdbId": 337738,
+    "summary": "The iconic solo pirate adventure returns with Assassin's Creed Black Flag Resynced, launching on July 9, 2026. Sail the Caribbean as Edward Kenway during the Golden Age of Piracy in this faithfully enhanced remake featuring stunning visuals, upgraded gameplay, and new content.",
+    "genres": [
+      "Platform",
+      "Hack and slash/Beat 'em up",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 20,
+      "normalPaceHours": 29,
+      "completionistHours": 100,
+      "reportCount": 5
+    }
+  },
   "assassins-creed-valhalla": {
     "igdbId": 133004,
     "summary": "Assassin's Creed Valhalla is an open-world action role-playing game set primarily in ninth-century England and Norway. The player controls Eivor, a Viking who leads a clan from Norway to establish a new settlement in England amid conflicts between rival kingdoms.\n\nGameplay combines exploration, melee and ranged combat, raids, character progression, dialogue choices, and settlement management. Players can form alliances with regional leaders, acquire equipment and abilities, and expand their settlement by constructing and upgrading buildings.",
@@ -51,6 +89,19 @@
       "normalPaceHours": 105,
       "completionistHours": 174,
       "reportCount": 11
+    }
+  },
+  "atomfall": {
+    "igdbId": 305159,
+    "summary": "A nuclear disaster has left an area of Britain in tatters. Atomfall, a new survival-action game, will see you explore, scavenge, craft, barter and fight your way through beautifully recreated scenery in search of answers.",
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 22,
+      "reportCount": 2
     }
   },
   "black-and-white-2": {
@@ -259,6 +310,13 @@
       "reportCount": 2
     }
   },
+  "europa-universalis-5": {
+    "igdbId": 342919,
+    "summary": "Use war, trade or diplomacy to satisfy your grandest ambitions and dominate five centuries of history in the newest version of Europa Universalis, Paradox Interactive's flagship historical grand strategy game.",
+    "genres": [
+      "Strategy"
+    ]
+  },
   "fallout-4": {
     "igdbId": 9630,
     "summary": "Bethesda Game Studios welcome you to the world of Fallout 4, their most ambitious game ever, and the next generation of open-world gaming. As the sole survivor of Vault 111, you enter a world destroyed by nuclear war. Every second is a fight for survival, and every choice is yours. Only you can rebuild and determine the fate of the Wasteland. Welcome home.",
@@ -330,6 +388,14 @@
       "completionistHours": 101,
       "reportCount": 15
     }
+  },
+  "final-fantasy-7-revelation": {
+    "igdbId": 404721,
+    "summary": "As the world teeters on the brink of annihilation, the final battle against Sephiroth begins.\nA meteor mars the sky, monstrous planetary guardians wreak havoc across the globe, and the fires of war rage. Now, Cloud and his companions must stand against this chaos to not only decide the planet's fate, but bring a legendary conflict to its conclusion.\n\nIn the final chapter of the FINAL FANTASY VII remake project, the scale has never been larger and the stakes have never been higher. Take to the skies and explore a boundless world, fight alongside a fully assembled party, master strategic and dynamic combat, and prepare yourself for the climactic finale.\n\nA vast planet awaits. Everything leads here.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ]
   },
   "firewatch": {
     "igdbId": 9730,
@@ -432,6 +498,21 @@
       "Sport"
     ]
   },
+  "grand-theft-auto-5": {
+    "igdbId": 1020,
+    "summary": "Grand Theft Auto V is a vast open world game set in Los Santos, a sprawling sun-soaked metropolis struggling to stay afloat in an era of economic uncertainty and cheap reality TV. The game blends storytelling and gameplay in new ways as players repeatedly jump in and out of the lives of the game’s three lead characters, playing all sides of the game’s interwoven story.",
+    "genres": [
+      "Shooter",
+      "Racing",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 115,
+      "normalPaceHours": 124,
+      "completionistHours": 533,
+      "reportCount": 78
+    }
+  },
   "gta-6": {
     "igdbId": 52189,
     "summary": "Grand Theft Auto VI is an open-world action-adventure game developed by Rockstar Games. Set in the fictional U.S. state of Leonida, which includes Vice City and its surrounding regions, the game follows Jason Duval and Lucia Caminos, two criminals who become involved in a statewide conspiracy after a robbery goes wrong. Players can switch between the two protagonists while exploring the open world and completing story missions involving criminal activities, armed confrontations, and encounters with law enforcement. Gameplay combines driving, third-person combat, and exploration, plus optional activities like street racing, fishing, and other recreational pursuits.",
@@ -475,6 +556,19 @@
       "reportCount": 28
     }
   },
+  "horizon-call-of-the-mountain": {
+    "igdbId": 186309,
+    "summary": "Horizon Call of the Mountain, created for PlayStation’s Next-Gen VR hardware, is an upcoming brand-new adventure in the world of Horizon. Embrace a new level of immersion in a unique experience, designed to push hardware technology, innovation, and gameplay.",
+    "genres": [
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 6,
+      "normalPaceHours": 10,
+      "completionistHours": 18,
+      "reportCount": 3
+    }
+  },
   "horizon-forbidden-west": {
     "igdbId": 112874,
     "summary": "Horizon Forbidden West continues Aloy’s story as she moves west to a far-future America to brave a majestic, but dangerous frontier where she’ll face awe-inspiring machines and mysterious new threats.",
@@ -502,6 +596,21 @@
       "normalPaceHours": 59,
       "completionistHours": 84,
       "reportCount": 18
+    }
+  },
+  "indiana-jones-and-the-great-circle": {
+    "igdbId": 142415,
+    "summary": "Uncover one of history’s greatest mysteries in Indiana Jones and the Great Circle, a first-person, single-player adventure set between the events of Raiders of the Lost Ark and The Last Crusade. You’ll become the legendary archaeologist in this cinematic action-adventure game from MachineGames, the award-winning studio behind the recent Wolfenstein series, and executive produced by Hall of Fame game designer Todd Howard.",
+    "genres": [
+      "Puzzle",
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 17,
+      "normalPaceHours": 29,
+      "completionistHours": 36,
+      "reportCount": 11
     }
   },
   "intergalactic": {
@@ -549,6 +658,21 @@
       "reportCount": 7
     }
   },
+  "kingdom-come-deliverance-2": {
+    "igdbId": 298526,
+    "summary": "A thrilling story-driven action RPG, with a rich open world, set in 15th century Medieval Europe. Experience the ultimate medieval adventure - through the eyes of young Henry - as you embark on a journey of epic proportions.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Simulator",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 42,
+      "normalPaceHours": 91,
+      "completionistHours": 159,
+      "reportCount": 16
+    }
+  },
   "kona": {
     "igdbId": 14404,
     "summary": "A story-driven survival game set in 1970's Quebec in which Carl Flaubert, a private detective sent to the fictional Atamipek Lake to investigate a deceptively simple case, must solve the mystery surrounding the region while surviving the harsh Northern Canadian winter.",
@@ -560,6 +684,29 @@
     "timeToBeat": {
       "normalPaceHours": 5,
       "reportCount": 1
+    }
+  },
+  "la-noire": {
+    "igdbId": 59849,
+    "summary": "L.A. Noire for PlayStation 4 and Xbox One delivers the complete original game and all additional downloadable content with a range of technical enhancements for greater visual fidelity and authenticity, including enhanced lighting and clouds, new cinematic camera angles, high resolution textures and more. L.A. Noire plays natively in 1080p for the PlayStation 4 and Xbox One consoles, and stunning 4K for PlayStation 4 Pro and Xbox One X, capturing the grit and grime of the City of Angels like never before.",
+    "genres": [
+      "Shooter",
+      "Strategy",
+      "Adventure"
+    ]
+  },
+  "mafia-the-old-country": {
+    "igdbId": 314276,
+    "summary": "Mafia: The Old Country is a third-person action-adventure game set in early 1900s Sicily. It follows Enzo Favara, a former forced laborer who joins the Torrisi crime family in search of a better life and becomes involved in the violent world of organized crime.\n\nThe game follows a linear narrative structure and combines gunfights, knife combat, stealth, and exploration. Enzo travels across Sicilian towns and countryside on foot, horseback, and in period automobiles while carrying out assignments for the Torrisi family.",
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 12,
+      "normalPaceHours": 13,
+      "completionistHours": 22,
+      "reportCount": 16
     }
   },
   "manor-lords": {
@@ -620,6 +767,25 @@
       "reportCount": 1
     }
   },
+  "mount-and-blade-2-bannerlord": {
+    "igdbId": 9608,
+    "summary": "Mount & Blade II: Bannerlord is the eagerly awaited sequel to the acclaimed medieval combat simulator and role-playing game Mount & Blade: Warband. Set 200 years before, it expands both the detailed fighting system and the world of Calradia. Bombard mountain fastnesses with siege engines, establish secret criminal empires in the back alleys of cities, or charge into the thick of chaotic battles in your quest for power.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Simulator",
+      "Strategy",
+      "Tactical",
+      "Adventure"
+    ]
+  },
+  "nhl-26": {
+    "igdbId": 359477,
+    "summary": "Play like a superstar in EA Sports NHL 26. That starts with ICE-Q 2.0, now powered by NHL EDGE data, so your favorite superstars think, move, and play like their on-ice selves. That includes data-informed Attributes and Tendencies which make star players perform in true-to-life fashion, with their playstyles and decision-making game-aware and impactful. A fine-tuned and enhanced arsenal of 28 X-Factors spans five different categories and is driven by unique animations, tactical gameplay outcomes, and tiers of impact, turning each into a formidable on-ice weapon. Superstars now truly feel like superstars.",
+    "genres": [
+      "Simulator",
+      "Sport"
+    ]
+  },
   "no-mans-sky": {
     "igdbId": 3225,
     "summary": "No Man's Sky is an action-adventure survival game set in a procedurally generated universe containing over 18 quintillion planets. Players explore star systems, gather resources, trade with alien species, and upgrade their equipment while following an overarching narrative involving a mysterious entity called the Atlas. The game is built around four pillars: exploration, survival, combat, and trading. Since its 2016 launch, it has received numerous free updates adding multiplayer, base building, fleet management, and virtual reality support.",
@@ -669,6 +835,32 @@
       "reportCount": 4
     }
   },
+  "pokemon-legends-arceus": {
+    "igdbId": 144054,
+    "summary": "The Pokémon Legends: Arceus game honors past Pokémon games’ core gameplay while infusing new action and RPG elements.\n\nYou’ll need to catch, survey, and research wild Pokémon in a long-gone era of the Sinnoh region to create and complete the region’s first Pokédex.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Turn-based strategy (TBS)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 29,
+      "reportCount": 3
+    }
+  },
+  "pokemon-legends-z-a": {
+    "igdbId": 288327,
+    "summary": "A new adventure awaits within Lumiose City, where an urban redevelopment plan is underway to shape the city into a place that belongs to both people and Pokémon. Please look forward to seeing it for yourself.​​",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "normalPaceHours": 39,
+      "completionistHours": 40,
+      "reportCount": 4
+    }
+  },
   "pokemon-lets-go-pikachu": {
     "igdbId": 25877,
     "summary": "Take your Pokémon journey to the Kanto region with your energetic partner, Pikachu, to become a top Pokémon Trainer as you battle other trainers. Use a throwing motion to catch Pokémon in the wild with either one Joy-Con controller or Poké Ball Plus accessory, which will light up, vibrate, and make sounds to bring your adventure to life. Share your adventure with family or friends in 2-player action on one system using a second Joy-Con or Poké Ball Plus (sold separately). You can even connect to the Pokémon GO app using a compatible smartphone to bring over Pokémon originally discovered in the Kanto region! Explore the diverse and vibrant region of Kanto! True-to-size wild Pokémon roam around in the game, so catch them like a real Pokémon Trainer by using motion, timing, and a well-placed Poké Ball. Go on a stroll with your favorite Pokémon in your Poké Ball Plus! Connect your game directly to Pokémon GO* to receive Kanto region Pokémon.",
@@ -707,6 +899,21 @@
       "Strategy"
     ]
   },
+  "red-dead-redemption-2": {
+    "igdbId": 25076,
+    "summary": "Red Dead Redemption 2 is the epic tale of outlaw Arthur Morgan and the infamous Van der Linde gang, on the run across America at the dawn of the modern age.",
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 49,
+      "normalPaceHours": 90,
+      "completionistHours": 208,
+      "reportCount": 30
+    }
+  },
   "resident-evil": {
     "igdbId": 8254,
     "summary": "Hailed by many as a masterpiece, this remake of the first entry in the long-running Resident Evil series is now playable in HD. Experience true terror in this genre-launching survival horror classic.\n\nThe year is 1998. The Bravo Team of S.T.A.R.S., an elite special forces squad, has gone radio silent, and its Alpha Team has been dispatched to the forest on the outskirts of Raccoon City to investigate this mysterious disappearance. Attacked by bizarre and vicious dogs, alpha team members Chris and Jill manage to escape to a mysterious mansion in the middle of the forest. The horrors they encounter there are far greater than anyone might have foreseen...",
@@ -734,6 +941,21 @@
       "normalPaceHours": 13,
       "completionistHours": 30,
       "reportCount": 19
+    }
+  },
+  "resident-evil-requiem": {
+    "igdbId": 347668,
+    "summary": "Resident Evil Requiem is the ninth entry in the Resident Evil series. Experience terrifying survival horror with FBI analyst Grace Ashcroft, and dive into pulse-pounding action with legendary agent Leon S. Kennedy. Both of their journeys and unique gameplay styles intertwine into a heart-stopping, emotional experience that will chill you to your core.",
+    "genres": [
+      "Shooter",
+      "Puzzle",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 8,
+      "normalPaceHours": 13,
+      "completionistHours": 30,
+      "reportCount": 39
     }
   },
   "resident-evil-village": {
@@ -772,6 +994,21 @@
       "normalPaceHours": 236,
       "completionistHours": 440,
       "reportCount": 4
+    }
+  },
+  "shadow-of-the-tomb-raider": {
+    "igdbId": 37777,
+    "summary": "As Lara Croft races to save the world from a Maya apocalypse, she must become the Tomb Raider she is destined to be.",
+    "genres": [
+      "Shooter",
+      "Puzzle",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 16,
+      "normalPaceHours": 23,
+      "completionistHours": 39,
+      "reportCount": 11
     }
   },
   "silent-hill": {
@@ -936,6 +1173,20 @@
       "reportCount": 20
     }
   },
+  "the-last-of-us-remastered": {
+    "igdbId": 6036,
+    "summary": "The Last of Us Remastered is an updated release of the PS3 game The Last of Us. It is identical to the PS3 version but runs at a 1080p resolution and incorporates character models with a higher resolution. There are also improved shadows and lighting, upgraded textures, 60 frames per second and other types of improvements. In addition to the base game, two map packs and the expansion The Last of Us: Left Behind are included.",
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 7,
+      "normalPaceHours": 23,
+      "completionistHours": 39,
+      "reportCount": 19
+    }
+  },
   "the-legend-of-zelda-breath-of-the-wild": {
     "igdbId": 7346,
     "summary": "The Legend of Zelda: Breath of the Wild is the first 3D open-world game in the Zelda series. Link can travel anywhere and be equipped with weapons and armor found throughout the world to grant him various bonuses. Unlike many games in the series, Breath of the Wild does not impose a specific order in which quests or dungeons must be completed. While the game still has environmental obstacles such as weather effects, inhospitable lands, or powerful enemies, many of them can be overcome using the right method. A lot of critics ranked Breath of the Wild as one of the best video games of all time.",
@@ -976,6 +1227,20 @@
       "reportCount": 5
     }
   },
+  "the-legend-of-zelda-ocarina-of-time-remake": {
+    "igdbId": 405460,
+    "summary": "The evil Ganondorf is scheming to steal the mythical Triforce from the Sacred Realm and take over the world. Now Link must become the hero of time and save the kingdom in this classic tale, built from the ground up for the Nintendo Switch 2 system.",
+    "genres": [
+      "Puzzle",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 30,
+      "normalPaceHours": 28,
+      "completionistHours": 36,
+      "reportCount": 6
+    }
+  },
   "the-legend-of-zelda-tears-of-the-kingdom": {
     "igdbId": 119388,
     "summary": "An epic adventure across the land and skies of Hyrule awaits in The Legend of Zelda: Tears of the Kingdom for Nintendo Switch. The adventure is yours to create in a world fueled by your imagination.\n\nIn this sequel to The Legend of Zelda: Breath of the Wild, you'll decide your own path through the sprawling landscapes of Hyrule and the mysterious islands floating in the vast skies above. Can you harness the power of Link's new abilities to fight back against the malevolent forces that threaten the kingdom?",
@@ -1007,6 +1272,35 @@
       "Strategy",
       "Adventure"
     ]
+  },
+  "the-outer-worlds": {
+    "igdbId": 113114,
+    "summary": "The Outer Worlds is a new single-player sci-fi RPG from Obsidian Entertainment and Private Division. As you explore the furthest reaches of space and encounter a host of factions all vying for power, who you decide to become will determine the fate of everyone in Halcyon. In the corporate equation for the colony, you are the unplanned variable.",
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 22,
+      "normalPaceHours": 36,
+      "completionistHours": 37,
+      "reportCount": 13
+    }
+  },
+  "the-outer-worlds-2": {
+    "igdbId": 152246,
+    "summary": "The Outer Worlds 2 is the sequel to the award-winning first-person sci-fi RPG from Obsidian Entertainment.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 8,
+      "normalPaceHours": 45,
+      "completionistHours": 46,
+      "reportCount": 4
+    }
   },
   "the-precinct": {
     "igdbId": 249013,
@@ -1129,6 +1423,35 @@
       "reportCount": 1
     }
   },
+  "uncharted-4": {
+    "igdbId": 7331,
+    "summary": "Several years after his last adventure, retired fortune hunter, Nathan Drake, is forced back into the world of thieves. With the stakes much more personal, Drake embarks on a globe-trotting journey in pursuit of a historical conspiracy behind a fabled pirate treasure. His greatest adventure will test his physical limits, his resolve, and ultimately what he's willing to sacrifice to save the ones he loves.",
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 15,
+      "normalPaceHours": 17,
+      "completionistHours": 17,
+      "reportCount": 15
+    }
+  },
+  "uncharted-the-lost-legacy": {
+    "igdbId": 26193,
+    "summary": "Uncharted: The Lost Legacy is a single-player action-adventure game played from a third-person perspective, and a standalone expansion in the Uncharted series. Players guide treasure hunter Chloe Frazer through towns, ruins, and temples across the Western Ghats of India, using firearms, melee combat, and stealth against hostile forces. Gameplay combines gunfights, climbing and platforming, environmental puzzles, and vehicle sections across larger, more open environments than earlier entries. It also grants access to the multiplayer component of Uncharted 4.",
+    "genres": [
+      "Shooter",
+      "Puzzle",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 8,
+      "normalPaceHours": 9,
+      "completionistHours": 8,
+      "reportCount": 12
+    }
+  },
   "untitled-goose-game": {
     "igdbId": 72813,
     "summary": "It's a lovely morning in the village and you are a horrible goose.\n\nUntitled Goose Game is a slapstick-stealth-sandbox, where you are a goose let loose on an unsuspecting village. Make your way around town, from peoples' back gardens to the high street shops to the village green, setting up pranks, stealing hats, honking a lot, and generally ruining everyone’s day.",
@@ -1143,6 +1466,20 @@
       "normalPaceHours": 5,
       "completionistHours": 5,
       "reportCount": 6
+    }
+  },
+  "vampyr": {
+    "igdbId": 8729,
+    "summary": "London, 1918. You are newly-turned Vampyr Dr. Jonathan Reid. As a doctor, you must find a cure to save the city’s flu-ravaged citizens. As a Vampyr, you are cursed to feed on those you vowed to heal.\n\nWill you embrace the monster within? Survive and fight against Vampyr hunters, undead skals, and other supernatural creatures. Use your unholy powers to manipulate and delve into the lives of those around you, to decide who will be your next victim. Struggle to live with your decisions… your actions will save or doom London.",
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "timeToBeat": {
+      "quickRunHours": 33,
+      "normalPaceHours": 30,
+      "completionistHours": 42,
+      "reportCount": 5
     }
   },
   "victoria-3": {

@@ -13,6 +13,19 @@ All notable changes to this project are documented here. The format follows
   everything), and pills for the consoles it is owned on and available on (green: you own the console, blue: it is on your wishlist). The
   open game is kept in the address as `?game=stray`, so it can be linked, and
   the back button closes it.
+- The Nintendo Switch 2 is a console (not owned yet, with a placeholder logo),
+  added to the 25 games IGDB lists on it, and The Legend of Zelda: Ocarina of
+  Time (Remake) joined the wishlist.
+- The wishlist gained Kingdom Come: Deliverance II, Pokémon Legends: Z-A and
+  Arceus, Advance Wars 1+2: Re-Boot Camp, Final Fantasy VII Revelation, Mount &
+  Blade II: Bannerlord, Assassin's Creed Black Flag Resynced, The Outer Worlds
+  2, Mafia: The Old Country, 007 First Light, Resident Evil Requiem, Horizon Call
+  of the Mountain, Atomfall and Indiana Jones and the Great Circle.
+- The wishlist gained Europa Universalis V, and the library gained the PlayStation 4
+  discs you own (Red Dead Redemption 2, Grand Theft Auto V, Vampyr, both
+  Uncharted games, The Outer Worlds, Shadow of the Tomb Raider, L.A. Noire and
+  The Last of Us Remastered) plus NHL 26 on the PlayStation 5. It Takes Two is
+  now marked played.
 - The Xbox 360 is a console, and the library now lists the games bought on
   PlayStation, the Nintendo Switch and Steam. Steam games are owned on PC even
   though the PC itself is not.

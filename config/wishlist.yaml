@@ -6,6 +6,10 @@ consoles:
     slug: nintendo-switch
     owned: true
     igdbPlatformIds: [130]
+  - name: Nintendo Switch 2
+    slug: nintendo-switch-2
+    owned: false
+    igdbPlatformIds: [508]
   - name: PlayStation 4
     slug: ps4
     owned: true
@@ -67,6 +71,7 @@ games:
       - ps5
       - mac
       - pc
+      - nintendo-switch-2
     owned: true
     ownedOn:
       - ps4
@@ -85,6 +90,7 @@ games:
       - ps5
       - xbox-series-x
       - pc
+      - nintendo-switch-2
     owned: true
     ownedOn:
       - ps5
@@ -141,6 +147,7 @@ games:
       - mac
       - pc
       - nintendo-switch
+      - nintendo-switch-2
     owned: true
     ownedOn:
       - nintendo-switch
@@ -149,6 +156,7 @@ games:
     slug: the-legend-of-zelda-echoes-of-wisdom
     consoles:
       - nintendo-switch
+      - nintendo-switch-2
     owned: false
     played: false
   - name: "The Legend of Zelda: Tears of the Kingdom"
@@ -161,6 +169,7 @@ games:
     slug: the-legend-of-zelda-links-awakening
     consoles:
       - nintendo-switch
+      - nintendo-switch-2
     owned: false
     played: false
   - name: Star Wars Outlaws
@@ -169,6 +178,7 @@ games:
       - ps5
       - xbox-series-x
       - pc
+      - nintendo-switch-2
     owned: true
     ownedOn:
       - ps5
@@ -247,6 +257,7 @@ games:
       - xbox-series-x
       - ps5
       - pc
+      - nintendo-switch-2
     owned: false
     played: false
   - name: Victoria 3
@@ -315,6 +326,7 @@ games:
       - nintendo-switch
       - mac
       - pc
+      - nintendo-switch-2
     owned: false
     played: false
   - name: Far Cry 6
@@ -334,6 +346,7 @@ games:
       - ps4
       - ps5
       - pc
+      - nintendo-switch-2
     owned: true
     ownedOn:
       - nintendo-switch
@@ -345,6 +358,7 @@ games:
       - ps5
       - xbox-series-x
       - pc
+      - nintendo-switch-2
     owned: false
     played: false
   - name: "Kingdom Come: Deliverance"
@@ -423,6 +437,7 @@ games:
       - ps5
       - xbox-series-x
       - pc
+      - nintendo-switch-2
     owned: false
     played: false
   - name: Alien Isolation
@@ -488,6 +503,7 @@ games:
       - ps5
       - xbox-series-x
       - pc
+      - nintendo-switch-2
     owned: false
     played: false
   - name: Death Stranding
@@ -520,6 +536,7 @@ games:
       - xbox-series-x
       - mac
       - pc
+      - nintendo-switch-2
     owned: false
     played: false
   - name: The Precinct
@@ -528,6 +545,7 @@ games:
       - ps5
       - xbox-series-x
       - pc
+      - nintendo-switch-2
     owned: true
     ownedOn:
       - ps5
@@ -550,10 +568,11 @@ games:
       - xbox-series-x
       - ps5
       - pc
+      - nintendo-switch-2
     owned: true
     ownedOn:
       - ps4
-    played: false
+    played: true
   - name: The Oregon Trail
     slug: the-oregon-trail
     consoles:
@@ -619,6 +638,7 @@ games:
     slug: mario-kart-8
     consoles:
       - nintendo-switch
+      - nintendo-switch-2
     owned: false
     played: false
   - name: A Way Out
@@ -747,6 +767,7 @@ games:
       - xbox-series-x
       - ps5
       - pc
+      - nintendo-switch-2
     owned: true
     ownedOn:
       - ps4
@@ -781,6 +802,7 @@ games:
       - ps5
       - mac
       - pc
+      - nintendo-switch-2
     owned: true
     ownedOn:
       - ps4
@@ -841,6 +863,7 @@ games:
       - xbox-series-x
       - ps5
       - mac
+      - nintendo-switch-2
     owned: true
     ownedOn:
       - mac
@@ -973,3 +996,236 @@ games:
     ownedOn:
       - mac
     played: true
+  - name: Red Dead Redemption 2
+    slug: red-dead-redemption-2
+    consoles:
+      - ps4
+      - xbox-series-x
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: Grand Theft Auto V
+    slug: grand-theft-auto-5
+    consoles:
+      - ps4
+      - xbox-series-x
+      - xbox360
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: Vampyr
+    slug: vampyr
+    consoles:
+      - ps4
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: "Uncharted 4: A Thief's End"
+    slug: uncharted-4
+    consoles:
+      - ps4
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: "Uncharted: The Lost Legacy"
+    slug: uncharted-the-lost-legacy
+    consoles:
+      - ps4
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: The Outer Worlds
+    slug: the-outer-worlds
+    consoles:
+      - ps4
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: Shadow of the Tomb Raider
+    slug: shadow-of-the-tomb-raider
+    consoles:
+      - ps4
+      - xbox-series-x
+      - ps5
+      - mac
+      - pc
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: L.A. Noire
+    slug: la-noire
+    consoles:
+      - ps4
+      - nintendo-switch
+      - xbox-series-x
+      - ps5
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: The Last of Us Remastered
+    slug: the-last-of-us-remastered
+    consoles:
+      - ps4
+      - ps5
+    owned: true
+    ownedOn:
+      - ps4
+    played: true
+  - name: NHL 26
+    slug: nhl-26
+    consoles:
+      - ps5
+      - xbox-series-x
+    owned: true
+    ownedOn:
+      - ps5
+    played: false
+  - name: Europa Universalis V
+    slug: europa-universalis-5
+    consoles:
+      - pc
+    owned: false
+    played: false
+  - name: "Kingdom Come: Deliverance II"
+    slug: kingdom-come-deliverance-2
+    consoles:
+      - pc
+      - xbox-series-x
+      - ps5
+      - nintendo-switch-2
+    owned: false
+    played: false
+  - name: "Pokémon Legends: Z-A"
+    slug: pokemon-legends-z-a
+    consoles:
+      - nintendo-switch
+      - nintendo-switch-2
+    owned: false
+    played: false
+  - name: "Pokémon Legends: Arceus"
+    slug: pokemon-legends-arceus
+    consoles:
+      - nintendo-switch
+    owned: false
+    played: false
+  - name: "Advance Wars 1+2: Re-Boot Camp"
+    slug: advance-wars-1-and-2-re-boot-camp
+    consoles:
+      - nintendo-switch
+    owned: false
+    played: false
+  - name: Final Fantasy VII Revelation
+    slug: final-fantasy-7-revelation
+    consoles:
+      - ps5
+      - xbox-series-x
+      - pc
+      - nintendo-switch-2
+    owned: false
+    played: false
+  - name: "Mount & Blade II: Bannerlord"
+    slug: mount-and-blade-2-bannerlord
+    consoles:
+      - pc
+      - ps4
+      - xbox-series-x
+      - ps5
+    owned: false
+    played: false
+  - name: Assassin's Creed Black Flag Resynced
+    slug: assassins-creed-black-flag-resynced
+    consoles:
+      - ps5
+      - xbox-series-x
+      - pc
+    owned: false
+    played: false
+  - name: The Outer Worlds 2
+    slug: the-outer-worlds-2
+    consoles:
+      - ps5
+      - xbox-series-x
+      - pc
+    owned: false
+    played: false
+  - name: "Mafia: The Old Country"
+    slug: mafia-the-old-country
+    consoles:
+      - ps5
+      - xbox-series-x
+      - pc
+    owned: false
+    played: false
+  - name: "007 First Light"
+    slug: 007-first-light
+    consoles:
+      - ps5
+      - xbox-series-x
+      - pc
+      - nintendo-switch-2
+    owned: false
+    played: false
+  - name: Resident Evil Requiem
+    slug: resident-evil-requiem
+    consoles:
+      - ps5
+      - xbox-series-x
+      - pc
+      - nintendo-switch-2
+    owned: false
+    played: false
+  # A PS VR2 game: it needs a PS5 and the headset, so IGDB lists no PS5.
+  - name: Horizon Call of the Mountain
+    slug: horizon-call-of-the-mountain
+    consoles:
+      - ps5
+    owned: false
+    played: false
+  - name: Atomfall
+    slug: atomfall
+    consoles:
+      - ps5
+      - ps4
+      - xbox-series-x
+      - pc
+    owned: false
+    played: false
+  - name: Indiana Jones and the Great Circle
+    slug: indiana-jones-and-the-great-circle
+    consoles:
+      - ps5
+      - xbox-series-x
+      - pc
+      - nintendo-switch-2
+    owned: false
+    played: false
+  - name: "The Legend of Zelda: Ocarina of Time (Remake)"
+    slug: the-legend-of-zelda-ocarina-of-time-remake
+    consoles:
+      - nintendo-switch-2
+    owned: false
+    played: false
