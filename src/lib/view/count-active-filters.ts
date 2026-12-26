@@ -7,6 +7,7 @@ export function countActiveFilters(options: ViewOptions): number {
   return [
     options.console !== DEFAULT_VIEW_OPTIONS.console,
     options.ownership !== DEFAULT_VIEW_OPTIONS.ownership,
+    options.hoursToBeat !== DEFAULT_VIEW_OPTIONS.hoursToBeat,
     options.sortBy !== DEFAULT_VIEW_OPTIONS.sortBy,
   ].filter(Boolean).length
 }

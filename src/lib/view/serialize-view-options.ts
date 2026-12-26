@@ -18,6 +18,10 @@ export function serializeViewOptions(options: ViewOptions): string {
     searchParams.set('show', options.ownership)
   }
 
+  if (options.hoursToBeat !== DEFAULT_VIEW_OPTIONS.hoursToBeat) {
+    searchParams.set('hours', options.hoursToBeat)
+  }
+
   if (options.game !== DEFAULT_VIEW_OPTIONS.game) {
     searchParams.set('game', options.game)
   }

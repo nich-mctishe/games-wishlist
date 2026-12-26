@@ -21,9 +21,29 @@ describe('Testing selectGames games:Game[] options:ViewOptions', () => {
           console: 'switch',
           searchTerm: 'zelda',
           ownership: 'wishlist',
+          hoursToBeat: 'any',
           game: '',
           sortBy: 'name',
         }).map(({ slug }) => slug)).toEqual(['zelda-one'])
+      })
+    })
+  })
+
+  describe('Given all consoles with the "under-10" hours band', () => {
+    describe('When the games are selected', () => {
+      it('Then it should keep only games with a time in that band', () => {
+        expect(selectGames([
+          { ...buildGame({ slug: 'short' }), timeToBeat: { normalPaceHours: 4 } },
+          { ...buildGame({ slug: 'long' }), timeToBeat: { normalPaceHours: 80 } },
+          buildGame({ slug: 'unknown' }),
+        ], {
+          console: 'all',
+          searchTerm: '',
+          ownership: 'all',
+          hoursToBeat: 'under-10',
+          game: '',
+          sortBy: 'name',
+        }).map(({ slug }) => slug)).toEqual(['short'])
       })
     })
   })
@@ -35,6 +55,7 @@ describe('Testing selectGames games:Game[] options:ViewOptions', () => {
           console: 'all',
           searchTerm: '',
           ownership: 'library',
+          hoursToBeat: 'any',
           game: '',
           sortBy: 'name',
         }).map(({ slug }) => slug)).toEqual(['zelda-two'])
@@ -49,6 +70,7 @@ describe('Testing selectGames games:Game[] options:ViewOptions', () => {
           console: 'all',
           searchTerm: '',
           ownership: 'all',
+          hoursToBeat: 'any',
           game: '',
           sortBy: 'name',
         }).map(({ slug }) => slug)).toEqual(['alien', 'zelda-one', 'zelda-two'])
@@ -72,6 +94,7 @@ describe('Testing selectGames games:Game[] options:ViewOptions', () => {
           console: 'mac',
           searchTerm: '',
           ownership: 'library',
+          hoursToBeat: 'any',
           game: '',
           sortBy: 'name',
         }).map(({ slug }) => slug)).toEqual(['zelda-two'])
