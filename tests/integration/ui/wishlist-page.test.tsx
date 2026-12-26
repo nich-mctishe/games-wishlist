@@ -171,7 +171,13 @@ describe('Integration: the wishlist page built from config/wishlist.yaml', () =>
         expect(within(card).getByRole('img', {
           name: 'Nintendo Switch: you have the console, not this game',
         })).toBeInTheDocument()
-        expect(within(card).getAllByTestId('CheckCircleIcon')).toHaveLength(1)
+        // The card's own Owned and Played chips use the same icon, so count
+        // only the ticks inside the console pills.
+        const pills = within(card).getByRole('group', {
+          name: 'Available on, for Firewatch',
+        })
+
+        expect(within(pills).getAllByTestId('CheckCircleIcon')).toHaveLength(1)
       })
     })
 
