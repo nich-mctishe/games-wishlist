@@ -44,8 +44,9 @@ describe('Testing <GameCard game:GameWithArt consoles:Console[]>', () => {
       it('And it should show a logo pill for each console it is on', () => {
         expect(screen.getByRole('img', { name: 'PlayStation 5 (wishlist)' }))
           .toBeInTheDocument()
-        expect(screen.getByRole('img', { name: 'PlayStation 4' }))
-          .toBeInTheDocument()
+        expect(screen.getByRole('img', {
+          name: 'PlayStation 4: you have the console, not this game',
+        })).toBeInTheDocument()
       })
 
       it('And it should not spell the consoles out as a sentence', () => {
@@ -86,7 +87,7 @@ describe('Testing <GameCard game:GameWithArt consoles:Console[]>', () => {
       })
 
       it('And its pill should say where the game is owned', () => {
-        expect(screen.getByRole('img', { name: 'Mac, game owned here' }))
+        expect(screen.getByRole('img', { name: 'Mac: you own this game here' }))
           .toBeInTheDocument()
       })
     })
