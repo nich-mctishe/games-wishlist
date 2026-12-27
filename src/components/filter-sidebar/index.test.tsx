@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { DEFAULT_VIEW_OPTIONS } from '../../lib/default-view-options'
+import { DEFAULT_VIEW_OPTIONS } from '../../lib/view/default-view-options'
 import { buildConsole } from '../../testing/build-console'
 import { FilterSidebar } from './index'
 

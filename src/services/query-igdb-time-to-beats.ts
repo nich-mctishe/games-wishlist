@@ -2,8 +2,8 @@ import { fetchJson } from '../io/fetch-json'
 import {
   igdbTimeToBeatsResponseSchema,
 } from '../schemas/igdb-time-to-beats-response-schema'
-import type { IgdbSettings } from '../types/igdb-settings'
-import type { IgdbTimeToBeat } from '../types/igdb-time-to-beat'
+import type { IgdbSettings } from '../types/igdb/igdb-settings'
+import type { IgdbTimeToBeat } from '../types/igdb/igdb-time-to-beat'
 
 export async function queryIgdbTimeToBeats(
   settings: IgdbSettings,

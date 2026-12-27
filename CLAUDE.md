@@ -37,6 +37,7 @@ Use Node from `.nvmrc` (`nvm use`) and `corepack enable` once for Yarn.
 | `yarn dev` | Run the site locally |
 | `yarn validate` | Check `config/` data files |
 | `yarn lint` / `yarn typecheck` | ESLint / TypeScript |
+| `yarn check:folders` | Fail if a folder holds more than 20 source files |
 | `yarn test:coverage` | Unit tests with the 80% gate |
 | `yarn test:integration` | UI and pipeline integration tests |
 | `yarn art:fetch` | Fetch missing cover art (needs IGDB credentials) |

@@ -7,7 +7,7 @@ import {
 } from '../testing/create-temporary-directory'
 import { validWishlistYaml } from '../testing/valid-wishlist-yaml'
 import { writeProjectFiles } from '../testing/write-project-files'
-import type { IgdbClient } from '../types/igdb-client'
+import type { IgdbClient } from '../types/igdb/igdb-client'
 import type { RunFetchCoverArtDependencies } from './run-fetch-cover-art'
 import { runFetchCoverArt } from './run-fetch-cover-art'
 

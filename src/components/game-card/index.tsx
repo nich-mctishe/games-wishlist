@@ -10,9 +10,9 @@ import Chip from '@mui/material/Chip'
 import Stack from '@mui/material/Stack'
 import Typography from '@mui/material/Typography'
 import Image from 'next/image'
-import { pickHeadlineHours } from '../../lib/pick-headline-hours'
-import type { Console } from '../../types/console'
-import type { GameWithArt } from '../../types/game-with-art'
+import { pickHeadlineHours } from '../../lib/facts/pick-headline-hours'
+import type { Console } from '../../types/wishlist/console'
+import type { GameWithArt } from '../../types/wishlist/game-with-art'
 import { ConsoleLogoPills } from '../console-logo-pills'
 
 type GameCardProps = {

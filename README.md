@@ -66,6 +66,7 @@ yarn availability --apply      # add the consoles IGDB lists (--prune also remov
 | `yarn validate` | Check the data files in `config/` |
 | `yarn lint` | ESLint |
 | `yarn typecheck` | TypeScript |
+| `yarn check:folders` | Fail if a folder holds more than 20 source files |
 | `yarn test:coverage` | Unit tests, failing below 80% coverage |
 | `yarn test:integration` | UI and pipeline integration tests |
 | `yarn art:fetch` | Fetch missing cover art |
@@ -82,16 +83,17 @@ src/
   components/      one MUI component per folder, with its test
   hooks/           React state glue
   services/        orchestration: load data, sync cover art, CLI runners
-  lib/             pure functions: filtering, sorting, matching, parsing
+  lib/<theme>/     pure functions, grouped by theme: igdb, view, facts, ...
   io/              the only code with side effects: files, network, process
-  schemas/ types/  Zod schemas and the types inferred from them
+  schemas/ types/  Zod schemas and the types inferred from them (types
+                   are grouped by theme like lib)
   testing/         test builders and helpers
 tools/             command-line entry points (thin)
 tests/integration/ UI tests and Cucumber pipeline tests
 ```
 
-Each file holds one function or component, and each layer depends only on the
-ones below it. The rules are in [`CLAUDE.md`](CLAUDE.md) and `.claude/rules/`.
+Each file holds one function or component, no folder holds more than 20
+source files, and each layer depends only on the ones below it. The rules are in [`CLAUDE.md`](CLAUDE.md) and `.claude/rules/`.
 
 ## Testing
 

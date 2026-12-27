@@ -1,7 +1,7 @@
 import { buildGame } from '../testing/build-game'
 import { buildIgdbGame } from '../testing/build-igdb-game'
-import type { IgdbClient } from '../types/igdb-client'
-import type { IgdbTimeToBeat } from '../types/igdb-time-to-beat'
+import type { IgdbClient } from '../types/igdb/igdb-client'
+import type { IgdbTimeToBeat } from '../types/igdb/igdb-time-to-beat'
 import { syncGameFacts } from './sync-game-facts'
 
 const entry = (igdbId: number) => ({

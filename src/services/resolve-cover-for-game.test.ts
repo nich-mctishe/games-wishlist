@@ -1,4 +1,4 @@
-import type { ArtManifestEntry } from '../types/art-manifest-entry'
+import type { ArtManifestEntry } from '../types/covers/art-manifest-entry'
 import { buildGame } from '../testing/build-game'
 import { buildIgdbGame } from '../testing/build-igdb-game'
 import { resolveCoverForGame } from './resolve-cover-for-game'

@@ -7,8 +7,8 @@ import Tabs from '@mui/material/Tabs'
 import { useTheme } from '@mui/material/styles'
 import useMediaQuery from '@mui/material/useMediaQuery'
 import AppsIcon from '@mui/icons-material/Apps'
-import { ALL_CONSOLES } from '../../lib/default-view-options'
-import type { Console } from '../../types/console'
+import { ALL_CONSOLES } from '../../lib/view/default-view-options'
+import type { Console } from '../../types/wishlist/console'
 import { ConsoleIcon } from '../console-icon'
 
 type ConsoleTabsProps = {
