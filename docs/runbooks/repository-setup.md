@@ -65,7 +65,9 @@ new jobs never need the ruleset to be edited.
 ## 6. Local setup
 
 ```bash
-nvm use && corepack enable && yarn install
+nvm use
+npm install -g corepack        # once per Node install: Node 25+ no longer bundles it
+corepack enable && yarn install
 yarn dev                       # the site, at http://localhost:3000
 ```
 
