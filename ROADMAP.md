@@ -217,7 +217,30 @@ change lands as a commit.
 - [ ] PWA/offline for the read path.
 - [x] Tests for `src/lib/`: already in place for every module, and they are
       the spec for any later port.
-- [ ] Basic accessibility audit and Lighthouse pass.
+- [ ] **Accessibility.** Today the page has named controls, keyboard access and
+      tests for both, but no audit. Make it a standing check:
+  - [ ] Automated checks with axe in the UI integration tests, so a regression
+        fails CI, plus a Lighthouse pass on the built site.
+  - [ ] Colour contrast checked in both light and dark.
+  - [ ] Never rely on colour alone. The console pills use a green or blue
+        border for "you own the console", so add a non-colour signal for "you
+        own the game here" (a tick badge) and spell it out in the hover text.
+  - [ ] Keyboard and screen reader walk-through of the filters, the game panel
+        and the console tabs, including focus returning to the card when the
+        panel closes.
+  - [ ] Respect reduced motion and large text sizes.
+- [ ] **Dark mode.** The theme already follows the operating system, with no
+      flash on load. Add a light / dark / system choice in the page that is
+      remembered in the browser, and check the cover placeholder and every logo
+      in both.
+- [ ] **Real console logos.** The local SVGs are a mixed set, and the Xbox 360
+      and Switch 2 are placeholder badges. IGDB has a logo for all nine
+      consoles but four have no transparency, so they need a backing tile in
+      dark mode. Monochrome icon sets cover most of the rest (Simple Icons is
+      CC0 and has PlayStation 4 and 5, Android and macOS; Material Design Icons
+      has the Switch and Xbox) and can follow the theme colour, but none has
+      the Xbox 360 or Switch 2. Check each licence and the trademark position
+      before adopting any.
 
 ## Phase 7 — Rust and WebAssembly (on hold)
 

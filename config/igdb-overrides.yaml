@@ -20,3 +20,9 @@ monster-hunter-world-iceborne: 113344 # Monster Hunter: World - Iceborne
 # The default match was a 2022 port that is on none of the owned consoles.
 total-war-medieval-2: 440 # Medieval II: Total War (2006)
 pokemon-lets-go-pikachu: 25877 # Pokémon: Let's Go, Pikachu!
+# The default match was the 2023 Advance Wars remake alone; this is the 1+2 bundle.
+advance-wars-1-and-2-re-boot-camp: 152360 # Advance Wars 1+2: Re-Boot Camp
+# Right game; IGDB only lists PlayStation VR2, so it never looks like an exact match.
+horizon-call-of-the-mountain: 186309 # Horizon Call of the Mountain
+# The exact title is also the 1998 original; this is the 2026 remake.
+the-legend-of-zelda-ocarina-of-time-remake: 405460 # The Legend of Zelda: Ocarina of Time (2026)

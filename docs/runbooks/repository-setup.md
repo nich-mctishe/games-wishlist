@@ -72,7 +72,7 @@ yarn dev                       # the site, at http://localhost:3000
 ### Where the IGDB credentials live
 
 The same two variable names are used everywhere, and the code only ever reads
-them from the process environment (`src/lib/read-igdb-settings.ts`):
+them from the process environment (`src/lib/igdb/read-igdb-settings.ts`):
 
 | Where | How | Used for |
 |-------|-----|----------|

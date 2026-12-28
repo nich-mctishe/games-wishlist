@@ -1,4 +1,4 @@
-import type { CoverArtPorts } from '../types/cover-art-ports'
+import type { CoverArtPorts } from '../types/covers/cover-art-ports'
 import { buildConsole } from '../testing/build-console'
 import { buildGame } from '../testing/build-game'
 import { buildIgdbGame } from '../testing/build-igdb-game'

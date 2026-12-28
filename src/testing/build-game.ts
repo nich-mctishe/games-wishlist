@@ -1,4 +1,4 @@
-import type { Game } from '../types/game'
+import type { Game } from '../types/wishlist/game'
 
 export function buildGame(overrides: Partial<Game> = {}): Game {
   return {

@@ -1,4 +1,4 @@
-import { InvalidWishlistError } from '../lib/invalid-wishlist-error'
+import { InvalidWishlistError } from '../lib/validation/invalid-wishlist-error'
 import { loadWishlist } from './load-wishlist'
 
 const validYaml = [

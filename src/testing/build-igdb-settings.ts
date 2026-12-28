@@ -1,4 +1,4 @@
-import type { IgdbSettings } from '../types/igdb-settings'
+import type { IgdbSettings } from '../types/igdb/igdb-settings'
 
 export function buildIgdbSettings(
   overrides: Partial<IgdbSettings> = {}

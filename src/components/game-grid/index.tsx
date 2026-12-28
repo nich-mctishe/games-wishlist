@@ -1,7 +1,7 @@
 import Box from '@mui/material/Box'
 import Typography from '@mui/material/Typography'
-import type { Console } from '../../types/console'
-import type { GameWithArt } from '../../types/game-with-art'
+import type { Console } from '../../types/wishlist/console'
+import type { GameWithArt } from '../../types/wishlist/game-with-art'
 import { GameCard } from '../game-card'
 
 type GameGridProps = {

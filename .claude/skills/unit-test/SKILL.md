@@ -10,7 +10,7 @@ description: Write and maintain BDD-style Vitest unit tests for TypeScript helpe
 
 Unit tests are **colocated** with their source:
 
-- `src/lib/sort-games.ts` → `src/lib/sort-games.test.ts`
+- `src/lib/view/sort-games.ts` → `src/lib/view/sort-games.test.ts`
 - `src/components/game-card/index.tsx` → `…/game-card/index.test.tsx`
 
 Runner: **Vitest** (`vitest.config.ts`, `jsdom`, globals on). Components use
@@ -19,7 +19,7 @@ Runner: **Vitest** (`vitest.config.ts`, `jsdom`, globals on). Components use
 ```bash
 yarn test:unit          # all unit tests once
 yarn test:coverage      # with the 80% gate
-npx vitest src/lib      # watch one folder
+npx vitest src/lib/view # watch one folder
 ```
 
 ## BDD structure (mandatory)

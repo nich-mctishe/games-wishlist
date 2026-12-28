@@ -32,11 +32,17 @@ file and immediately understand its responsibility.
   | Components | `src/components/<name>/index.tsx` | One component per folder, with its test beside it |
   | Hooks | `src/hooks/` | React state glue only |
   | Services | `src/services/` | Orchestrate helpers and I/O. Take their I/O as parameters |
-  | Helpers | `src/lib/` | Pure functions. No I/O, no `process.env`, no clock |
+  | Helpers | `src/lib/<theme>/` | Pure functions. No I/O, no `process.env`, no clock |
   | I/O edge | `src/io/` | Thin wrappers over the filesystem, network and process. The only place side effects live |
-  | Schemas and types | `src/schemas/`, `src/types/` | Data shapes |
+  | Schemas and types | `src/schemas/`, `src/types/<theme>/` | Data shapes |
   | Test support | `src/testing/` | Builders and temp-directory helpers. Never imported by production code |
 
+- **No more than 20 files in a folder.** Count source files only: a test sits
+  beside the file it tests, so it does not count. A folder that grows past 20
+  is split into subfolders by **theme** (`igdb/`, `facts/`, `view/`), not by
+  verb (`find-`, `parse-`): people open a file because they are working on a
+  feature, so the files of one feature belong together. `yarn check:folders`
+  enforces it and CI runs it. It covers `src/`, `tests/` and `tools/`.
 - **No copy-paste.** Extract the third repetition into a shared helper.
 
 ## Lightweight and no unused code
@@ -51,6 +57,6 @@ file and immediately understand its responsibility.
 ## Configuration
 
 - Everything environment-specific is an environment variable, read in one
-  place (`src/lib/read-*.ts`) and validated there.
+  place (`src/lib/**/read-*.ts`) and validated there.
 - Fail loudly on missing configuration: throw, don't silently default.
   Defaults are only for values that are genuinely safe, such as public URLs.

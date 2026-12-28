@@ -1,7 +1,7 @@
-import { pickBestIgdbMatch } from '../lib/pick-best-igdb-match'
-import type { ArtManifestEntry } from '../types/art-manifest-entry'
-import type { Game } from '../types/game'
-import type { IgdbClient } from '../types/igdb-client'
+import { pickBestIgdbMatch } from '../lib/igdb/pick-best-igdb-match'
+import type { ArtManifestEntry } from '../types/covers/art-manifest-entry'
+import type { Game } from '../types/wishlist/game'
+import type { IgdbClient } from '../types/igdb/igdb-client'
 
 export async function resolveCoverForGame(
   game: Game,

@@ -1,4 +1,4 @@
-import type { Console } from '../types/console'
+import type { Console } from '../types/wishlist/console'
 
 export function buildConsole(overrides: Partial<Console> = {}): Console {
   return {

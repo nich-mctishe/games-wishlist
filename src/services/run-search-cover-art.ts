@@ -1,11 +1,11 @@
 import { createIgdbClient } from './create-igdb-client'
 import { loadWishlist } from './load-wishlist'
-import { formatIgdbCandidates } from '../lib/format-igdb-candidates'
-import { rankIgdbCandidates } from '../lib/rank-igdb-candidates'
-import { readIgdbSettings } from '../lib/read-igdb-settings'
-import { resolveProjectPaths } from '../lib/resolve-project-paths'
-import type { IgdbClient } from '../types/igdb-client'
-import type { IgdbSettings } from '../types/igdb-settings'
+import { formatIgdbCandidates } from '../lib/igdb/format-igdb-candidates'
+import { rankIgdbCandidates } from '../lib/igdb/rank-igdb-candidates'
+import { readIgdbSettings } from '../lib/igdb/read-igdb-settings'
+import { resolveProjectPaths } from '../lib/project/resolve-project-paths'
+import type { IgdbClient } from '../types/igdb/igdb-client'
+import type { IgdbSettings } from '../types/igdb/igdb-settings'
 
 export type RunSearchCoverArtDependencies = {
   createClient: (settings: IgdbSettings) => IgdbClient
