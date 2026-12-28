@@ -130,6 +130,9 @@ All notable changes to this project are documented here. The format follows
   pinned Node 24 in `.nvmrc`.
 - Corrected the names "Anno 1800", "Ghost of Tsushima", "Link's Awakening" and
   "It Takes Two" (the Tsushima slug changed to match).
+- The roadmap now shows the tick badge and the console logos as done, and
+  lists what is left of the logos: the Xbox 360 and Switch 2 badges and the
+  IGDB terms check.
 
 ### Removed
 
