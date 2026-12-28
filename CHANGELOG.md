@@ -8,6 +8,10 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 
+- An "Hours to beat" filter narrows the games to under 10 hours, 10 to 25, 25
+  to 50, or 50 and over, using the same figure each card shows. Games IGDB has
+  no time for are hidden while a band is chosen. It is kept in the address as
+  `?hours=25-to-50`, so a filtered view can be linked.
 - Clicking a game opens a side panel with its cover, whether it is owned and
   played, its genres, IGDB synopsis and time to beat (quick run, normal pace,
   everything), and pills for the consoles it is owned on and available on (green: you own the console, blue: it is on your wishlist). The

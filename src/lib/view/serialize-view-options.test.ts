@@ -17,6 +17,7 @@ describe('Testing serializeViewOptions options:ViewOptions', () => {
       console: 'ps5',
       searchTerm: 'zelda & link',
       ownership: 'library' as const,
+      hoursToBeat: '25-to-50' as const,
       game: 'stray',
       sortBy: 'owned' as const,
     }
@@ -33,7 +34,8 @@ describe('Testing serializeViewOptions options:ViewOptions', () => {
 
       it('Then it should start with ? and include every changed option', () => {
         expect(query).toBe(
-          '?console=ps5&q=zelda+%26+link&show=library&game=stray&sort=owned'
+          '?console=ps5&q=zelda+%26+link&show=library&hours=25-to-50' +
+          '&game=stray&sort=owned'
         )
       })
 
@@ -42,6 +44,17 @@ describe('Testing serializeViewOptions options:ViewOptions', () => {
           new URLSearchParams(query!),
           [buildConsole({ slug: 'ps5' })]
         )).toEqual(options)
+      })
+    })
+  })
+
+  describe('Given only the hours to beat changed', () => {
+    describe('When they are serialized', () => {
+      it('Then only that option should appear', () => {
+        expect(serializeViewOptions({
+          ...DEFAULT_VIEW_OPTIONS,
+          hoursToBeat: 'under-10',
+        })).toBe('?hours=under-10')
       })
     })
   })

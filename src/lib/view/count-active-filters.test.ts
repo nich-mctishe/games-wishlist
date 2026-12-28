@@ -23,6 +23,17 @@ describe('Testing countActiveFilters options:ViewOptions', () => {
     })
   })
 
+  describe('Given only an hours to beat band', () => {
+    describe('When the active filters are counted', () => {
+      it('Then it should count once', () => {
+        expect(countActiveFilters({
+          ...DEFAULT_VIEW_OPTIONS,
+          hoursToBeat: '50-or-more',
+        })).toBe(1)
+      })
+    })
+  })
+
   describe('Given only a search term and an open game', () => {
     describe('When the active filters are counted', () => {
       it('Then neither should count', () => {

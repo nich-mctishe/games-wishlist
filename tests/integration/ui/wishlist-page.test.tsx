@@ -141,6 +141,24 @@ describe('Integration: the wishlist page built from config/wishlist.yaml', () =>
       })
     })
 
+    describe('When the visitor chooses games of 10 to 25 hours', () => {
+      it('Then every game shown should say it takes 10 to 25 hours', async () => {
+        await userEvent.selectOptions(
+          screen.getByRole('combobox', { name: 'Hours to beat' }),
+          '10-to-25'
+        )
+
+        const cards = screen.getAllByRole('listitem')
+        const hours = cards.map((card) =>
+          Number(/About (\d+) h to beat/.exec(card.textContent ?? '')?.[1]))
+
+        expect(cards.length).toBeGreaterThan(0)
+        expect(cards.length).toBeLessThan(wishlist!.games.length)
+        expect(hours.every((value) => value >= 10 && value < 25)).toBe(true)
+        expect(window.location.search).toBe('?hours=10-to-25')
+      })
+    })
+
     describe('When the visitor searches for something that is not there', () => {
       it('Then they should see the empty message', async () => {
         await userEvent.type(screen.getByRole('searchbox'), 'qqqqqq')
@@ -216,6 +234,26 @@ describe('Integration: the wishlist page built from config/wishlist.yaml', () =>
         )
 
         expect(screen.getAllByRole('listitem')).toHaveLength(expected.length)
+      })
+    })
+  })
+
+  describe('Given a visitor follows a shared link to /?hours=under-10', () => {
+    beforeEach(async () => {
+      window.history.replaceState(null, '', '/?hours=under-10')
+      render(await HomePage())
+    })
+
+    describe('When the page renders', () => {
+      it('Then the control and the list should already reflect the link', () => {
+        expect(screen.getByRole('combobox', { name: 'Hours to beat' }))
+          .toHaveValue('under-10')
+
+        const hours = screen.getAllByRole('listitem').map((card) =>
+          Number(/About (\d+) h to beat/.exec(card.textContent ?? '')?.[1]))
+
+        expect(hours.length).toBeGreaterThan(0)
+        expect(hours.every((value) => value < 10)).toBe(true)
       })
     })
   })

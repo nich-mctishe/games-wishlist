@@ -25,6 +25,7 @@ describe('Testing parseViewOptions searchParams:URLSearchParams consoles:Console
           console: 'all',
           searchTerm: '',
           ownership: 'all',
+          hoursToBeat: 'any',
           game: '',
           sortBy: 'name',
         })
@@ -36,12 +37,13 @@ describe('Testing parseViewOptions searchParams:URLSearchParams consoles:Console
     describe('When the options are parsed', () => {
       it('Then every value should be picked up', () => {
         expect(parseViewOptions(
-          new URLSearchParams('console=ps5&q=zelda&show=library&game=stray&sort=played'),
+          new URLSearchParams('console=ps5&q=zelda&show=library&hours=10-to-25&game=stray&sort=played'),
           consoles
         )).toEqual({
           console: 'ps5',
           searchTerm: 'zelda',
           ownership: 'library',
+          hoursToBeat: '10-to-25',
           game: 'stray',
           sortBy: 'played',
         })
@@ -60,16 +62,17 @@ describe('Testing parseViewOptions searchParams:URLSearchParams consoles:Console
     })
   })
 
-  describe('Given hand-edited nonsense: an unknown console, a bad sort, show=everything', () => {
+  describe('Given hand-edited nonsense: an unknown console, a bad sort, show=everything, hours=forever', () => {
     describe('When the options are parsed', () => {
       it('Then it should fall back to the defaults instead of failing', () => {
         expect(parseViewOptions(
-          new URLSearchParams('console=dreamcast&sort=price&show=everything'),
+          new URLSearchParams('console=dreamcast&sort=price&show=everything&hours=forever'),
           consoles
         )).toEqual({
           console: 'all',
           searchTerm: '',
           ownership: 'all',
+          hoursToBeat: 'any',
           game: '',
           sortBy: 'name',
         })
