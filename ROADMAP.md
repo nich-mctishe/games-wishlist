@@ -75,6 +75,8 @@ generated files. (True once the secret is rotated.)
 - [x] Game details side panel (`?game=slug`): cover, synopsis, and pills for
       the consoles a game is owned and available on.
 - [x] On a phone the filters collapse behind a Filters button.
+- [x] An "Hours to beat" filter (`?hours=25-to-50`) narrows the games by the
+      figure each card shows.
 - [x] SCSS removed.
 - [x] Data is loaded in a server component at build time; only the view is a
       client component.
@@ -222,9 +224,9 @@ change lands as a commit.
   - [ ] Automated checks with axe in the UI integration tests, so a regression
         fails CI, plus a Lighthouse pass on the built site.
   - [ ] Colour contrast checked in both light and dark.
-  - [ ] Never rely on colour alone. The console pills use a green or blue
-        border for "you own the console", so add a non-colour signal for "you
-        own the game here" (a tick badge) and spell it out in the hover text.
+  - [x] Never rely on colour alone. The console pills use a green or blue
+        border for "you own the console", so a tick badge marks "you own the
+        game here", and the hover and screen reader text spell it out.
   - [ ] Keyboard and screen reader walk-through of the filters, the game panel
         and the console tabs, including focus returning to the card when the
         panel closes.
@@ -233,14 +235,15 @@ change lands as a commit.
       flash on load. Add a light / dark / system choice in the page that is
       remembered in the browser, and check the cover placeholder and every logo
       in both.
-- [ ] **Real console logos.** The local SVGs are a mixed set, and the Xbox 360
-      and Switch 2 are placeholder badges. IGDB has a logo for all nine
-      consoles but four have no transparency, so they need a backing tile in
-      dark mode. Monochrome icon sets cover most of the rest (Simple Icons is
-      CC0 and has PlayStation 4 and 5, Android and macOS; Material Design Icons
-      has the Switch and Xbox) and can follow the theme colour, but none has
-      the Xbox 360 or Switch 2. Check each licence and the trademark position
-      before adopting any.
+- [x] **Real console logos.** The PlayStation 4 and 5, Xbox Series X, Nintendo
+      Switch, Mac, Android and PC logos now come from the open Simple Icons
+      (CC0) and Material Design Icons (Apache 2.0) sets, recoloured to pass
+      contrast on white and dark backgrounds. Sources, versions and licences
+      are in `docs/console-logos.md`.
+  - [ ] The Xbox 360 and Switch 2 are still placeholder badges, because no open
+        set has them. Replace them if one appears, or draw them.
+  - [ ] Check IGDB's terms before linking or storing its own platform logos,
+        and the trademark position of every logo.
 
 ## Phase 7 — Rust and WebAssembly (on hold)
 
