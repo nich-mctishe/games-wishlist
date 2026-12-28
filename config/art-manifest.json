@@ -1,9 +1,21 @@
 {
+  "007-first-light": {
+    "igdbId": 141114,
+    "igdbName": "007 First Light",
+    "imageId": "coaoiz",
+    "matchKind": "exact"
+  },
   "a-way-out": {
     "igdbId": 36897,
     "igdbName": "A Way Out",
     "imageId": "co1vca",
     "matchKind": "exact"
+  },
+  "advance-wars-1-and-2-re-boot-camp": {
+    "igdbId": 152360,
+    "igdbName": "Advance Wars 1+2: Re-Boot Camp",
+    "imageId": "cobblq",
+    "matchKind": "override"
   },
   "alien-isolation": {
     "igdbId": 4754,
@@ -17,10 +29,22 @@
     "imageId": "co1r67",
     "matchKind": "exact"
   },
+  "assassins-creed-black-flag-resynced": {
+    "igdbId": 337738,
+    "igdbName": "Assassin's Creed Black Flag Resynced",
+    "imageId": "cobyue",
+    "matchKind": "exact"
+  },
   "assassins-creed-valhalla": {
     "igdbId": 133004,
     "igdbName": "Assassin's Creed Valhalla",
     "imageId": "co2ed3",
+    "matchKind": "exact"
+  },
+  "atomfall": {
+    "igdbId": 305159,
+    "igdbName": "Atomfall",
+    "imageId": "co9dar",
     "matchKind": "exact"
   },
   "black-and-white-2": {
@@ -119,6 +143,12 @@
     "imageId": "coaarv",
     "matchKind": "exact"
   },
+  "europa-universalis-5": {
+    "igdbId": 342919,
+    "igdbName": "Europa Universalis V",
+    "imageId": "co9s5c",
+    "matchKind": "exact"
+  },
   "fallout-4": {
     "igdbId": 9630,
     "igdbName": "Fallout 4",
@@ -147,6 +177,12 @@
     "igdbId": 133236,
     "igdbName": "Final Fantasy VII Rebirth",
     "imageId": "cob9k6",
+    "matchKind": "exact"
+  },
+  "final-fantasy-7-revelation": {
+    "igdbId": 404721,
+    "igdbName": "Final Fantasy VII Revelation",
+    "imageId": "cocbgb",
     "matchKind": "exact"
   },
   "firewatch": {
@@ -197,6 +233,12 @@
     "imageId": "co2g84",
     "matchKind": "exact"
   },
+  "grand-theft-auto-5": {
+    "igdbId": 1020,
+    "igdbName": "Grand Theft Auto V",
+    "imageId": "co2lbd",
+    "matchKind": "exact"
+  },
   "gta-6": {
     "igdbId": 52189,
     "igdbName": "Grand Theft Auto VI",
@@ -215,6 +257,12 @@
     "imageId": "coaav6",
     "matchKind": "exact"
   },
+  "horizon-call-of-the-mountain": {
+    "igdbId": 186309,
+    "igdbName": "Horizon Call of the Mountain",
+    "imageId": "co4ti4",
+    "matchKind": "override"
+  },
   "horizon-forbidden-west": {
     "igdbId": 112874,
     "igdbName": "Horizon Forbidden West",
@@ -225,6 +273,12 @@
     "igdbId": 11156,
     "igdbName": "Horizon Zero Dawn",
     "imageId": "co2una",
+    "matchKind": "exact"
+  },
+  "indiana-jones-and-the-great-circle": {
+    "igdbId": 142415,
+    "igdbName": "Indiana Jones and the Great Circle",
+    "imageId": "co7nbc",
     "matchKind": "exact"
   },
   "intergalactic": {
@@ -251,10 +305,28 @@
     "imageId": "co4aqi",
     "matchKind": "exact"
   },
+  "kingdom-come-deliverance-2": {
+    "igdbId": 298526,
+    "igdbName": "Kingdom Come: Deliverance II",
+    "imageId": "co8qmv",
+    "matchKind": "exact"
+  },
   "kona": {
     "igdbId": 14404,
     "igdbName": "Kona",
     "imageId": "co5vwz",
+    "matchKind": "exact"
+  },
+  "la-noire": {
+    "igdbId": 59849,
+    "igdbName": "L.A. Noire",
+    "imageId": "co2ld0",
+    "matchKind": "exact"
+  },
+  "mafia-the-old-country": {
+    "igdbId": 314276,
+    "igdbName": "Mafia: The Old Country",
+    "imageId": "coa9dq",
     "matchKind": "exact"
   },
   "manor-lords": {
@@ -281,6 +353,18 @@
     "imageId": "co1pds",
     "matchKind": "override"
   },
+  "mount-and-blade-2-bannerlord": {
+    "igdbId": 9608,
+    "igdbName": "Mount & Blade II: Bannerlord",
+    "imageId": "coaar4",
+    "matchKind": "exact"
+  },
+  "nhl-26": {
+    "igdbId": 359477,
+    "igdbName": "NHL 26",
+    "imageId": "coa8gi",
+    "matchKind": "exact"
+  },
   "no-mans-sky": {
     "igdbId": 3225,
     "igdbName": "No Man's Sky",
@@ -297,6 +381,18 @@
     "igdbId": 217592,
     "igdbName": "Pacific Drive",
     "imageId": "co7t2e",
+    "matchKind": "exact"
+  },
+  "pokemon-legends-arceus": {
+    "igdbId": 144054,
+    "igdbName": "Pokémon Legends: Arceus",
+    "imageId": "co3d03",
+    "matchKind": "exact"
+  },
+  "pokemon-legends-z-a": {
+    "igdbId": 288327,
+    "igdbName": "Pokémon Legends: Z-A",
+    "imageId": "co9wzc",
     "matchKind": "exact"
   },
   "pokemon-lets-go-pikachu": {
@@ -323,6 +419,12 @@
     "imageId": "coazqu",
     "matchKind": "closest"
   },
+  "red-dead-redemption-2": {
+    "igdbId": 25076,
+    "igdbName": "Red Dead Redemption 2",
+    "imageId": "co1q1f",
+    "matchKind": "exact"
+  },
   "resident-evil": {
     "igdbId": 8254,
     "igdbName": "Resident Evil",
@@ -333,6 +435,12 @@
     "igdbId": 19686,
     "igdbName": "Resident Evil 2",
     "imageId": "co1ir3",
+    "matchKind": "exact"
+  },
+  "resident-evil-requiem": {
+    "igdbId": 347668,
+    "igdbName": "Resident Evil Requiem",
+    "imageId": "cobmj0",
     "matchKind": "exact"
   },
   "resident-evil-village": {
@@ -352,6 +460,12 @@
     "igdbName": "Satisfactory",
     "imageId": "co8tfy",
     "matchKind": "closest"
+  },
+  "shadow-of-the-tomb-raider": {
+    "igdbId": 37777,
+    "igdbName": "Shadow of the Tomb Raider",
+    "imageId": "co1vcn",
+    "matchKind": "exact"
   },
   "silent-hill": {
     "igdbId": 222343,
@@ -431,6 +545,12 @@
     "imageId": "co5ziw",
     "matchKind": "exact"
   },
+  "the-last-of-us-remastered": {
+    "igdbId": 6036,
+    "igdbName": "The Last of Us Remastered",
+    "imageId": "co5zks",
+    "matchKind": "exact"
+  },
   "the-legend-of-zelda-breath-of-the-wild": {
     "igdbId": 7346,
     "igdbName": "The Legend of Zelda: Breath of the Wild",
@@ -449,6 +569,12 @@
     "imageId": "co1qve",
     "matchKind": "exact"
   },
+  "the-legend-of-zelda-ocarina-of-time-remake": {
+    "igdbId": 405460,
+    "igdbName": "The Legend of Zelda: Ocarina of Time",
+    "imageId": "cocv5r",
+    "matchKind": "override"
+  },
   "the-legend-of-zelda-tears-of-the-kingdom": {
     "igdbId": 119388,
     "igdbName": "The Legend of Zelda: Tears of the Kingdom",
@@ -465,6 +591,18 @@
     "igdbId": 193664,
     "igdbName": "The Oregon Trail",
     "imageId": "co5nt9",
+    "matchKind": "exact"
+  },
+  "the-outer-worlds": {
+    "igdbId": 113114,
+    "igdbName": "The Outer Worlds",
+    "imageId": "co2eew",
+    "matchKind": "exact"
+  },
+  "the-outer-worlds-2": {
+    "igdbId": 152246,
+    "igdbName": "The Outer Worlds 2",
+    "imageId": "co9xx4",
     "matchKind": "exact"
   },
   "the-precinct": {
@@ -527,10 +665,28 @@
     "imageId": "co235d",
     "matchKind": "exact"
   },
+  "uncharted-4": {
+    "igdbId": 7331,
+    "igdbName": "Uncharted 4: A Thief's End",
+    "imageId": "co1r7h",
+    "matchKind": "exact"
+  },
+  "uncharted-the-lost-legacy": {
+    "igdbId": 26193,
+    "igdbName": "Uncharted: The Lost Legacy",
+    "imageId": "co1tp9",
+    "matchKind": "exact"
+  },
   "untitled-goose-game": {
     "igdbId": 72813,
     "igdbName": "Untitled Goose Game",
     "imageId": "co1vqc",
+    "matchKind": "exact"
+  },
+  "vampyr": {
+    "igdbId": 8729,
+    "igdbName": "Vampyr",
+    "imageId": "co8lrg",
     "matchKind": "exact"
   },
   "victoria-3": {

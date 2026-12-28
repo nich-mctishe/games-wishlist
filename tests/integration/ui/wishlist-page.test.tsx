@@ -52,11 +52,28 @@ describe('Integration: the wishlist page built from config/wishlist.yaml', () =>
           .sort((first, second) => first.localeCompare(second))
 
         await userEvent.click(
-          screen.getByRole('tab', { name: /^Nintendo Switch/ })
+          screen.getByRole('tab', { name: /^Nintendo Switch(?! 2)/ })
         )
 
         expect(shownTitles()).toEqual(expected)
         expect(window.location.search).toBe('?console=nintendo-switch')
+      })
+    })
+
+    describe('When the visitor picks the Nintendo Switch 2 tab', () => {
+      it('Then exactly the Switch 2 games should remain', async () => {
+        const expected = wishlist!.games
+          .filter(({ consoles }) => consoles.includes('nintendo-switch-2'))
+          .map(({ name }) => name)
+          .sort((first, second) => first.localeCompare(second))
+
+        await userEvent.click(
+          screen.getByRole('tab', { name: /^Nintendo Switch 2/ })
+        )
+
+        expect(expected.length).toBeGreaterThan(1)
+        expect(shownTitles()).toEqual(expected)
+        expect(window.location.search).toBe('?console=nintendo-switch-2')
       })
     })
 
