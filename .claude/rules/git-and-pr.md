@@ -17,6 +17,10 @@
 
 ## Pull requests
 
+- **Open a draft PR as soon as a branch has its first commit.** Every branch
+  gets its own pull request, opened as a draft after the first push (GitHub
+  cannot open one with no commits). Mark it ready for review when the work is
+  done and the checks pass. Do not wait until the end to open it.
 - Title: plain English, imperative, capitalised, under 72 characters.
 - Body sections: Summary, Changes, Testing, Risk and rollback.
 - A PR merges only when the `CI gate` check passes and review is satisfied.
