@@ -10,6 +10,7 @@ See [`ROADMAP.md`](ROADMAP.md) for where it is going.
 
 ```bash
 nvm use                 # Node version from .nvmrc
+npm install -g corepack # once per Node install: Node 25+ no longer bundles it
 corepack enable         # provides the Yarn version pinned in package.json
 yarn install
 yarn dev                # http://localhost:3000

@@ -104,6 +104,9 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- The project now runs on Node 26 (LTS), set in `.nvmrc`, which CI and the
+  deploy workflows read, and in `engines`. Node 25 and later no longer bundle
+  Corepack, so local setup installs it once with `npm install -g corepack`.
 - Console logos for the PlayStation 4 and 5, Xbox Series X, Nintendo Switch,
   Mac, Android and PC now come from the open Simple Icons and Material Design
   Icons sets, in brand colours that stay readable in light and dark. The
