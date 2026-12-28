@@ -96,6 +96,11 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- Console logos for the PlayStation 4 and 5, Xbox Series X, Nintendo Switch,
+  Mac, Android and PC now come from the open Simple Icons and Material Design
+  Icons sets, in brand colours that stay readable in light and dark. The
+  Xbox 360 and Switch 2 keep their placeholder badges. Sources and licences are
+  in `docs/console-logos.md`.
 - `src/lib` and `src/types` are split into subfolders by theme (`igdb`, `covers`,
   `availability`, `facts`, `validation`, `view`, `project`, `text`), and no
   folder may hold more than 20 source files. `yarn check:folders` enforces it
