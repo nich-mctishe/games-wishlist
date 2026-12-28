@@ -101,6 +101,8 @@ All notable changes to this project are documented here. The format follows
 - Project rules, and testing, linting, review and changelog skills, in
   `CLAUDE.md` and `.claude/`.
 - `ROADMAP.md`, and a runbook for one-time repository setup.
+- `AGENTS.md`, the Next.js guidance that `next dev` writes for coding agents,
+  is now committed, so it no longer shows up as an untracked file.
 
 ### Changed
 
