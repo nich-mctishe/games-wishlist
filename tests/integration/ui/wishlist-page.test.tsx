@@ -159,6 +159,28 @@ describe('Integration: the wishlist page built from config/wishlist.yaml', () =>
       })
     })
 
+    describe('When the visitor looks up Firewatch, owned on the PlayStation 4 only', () => {
+      it('Then only the PlayStation 4 should say the game is owned', async () => {
+        await userEvent.type(screen.getByRole('searchbox'), 'firewatch')
+
+        const card = screen.getByRole('listitem')
+
+        expect(within(card).getByRole('img', {
+          name: 'PlayStation 4: you own this game here',
+        })).toBeInTheDocument()
+        expect(within(card).getByRole('img', {
+          name: 'Nintendo Switch: you have the console, not this game',
+        })).toBeInTheDocument()
+        // The card's own Owned and Played chips use the same icon, so count
+        // only the ticks inside the console pills.
+        const pills = within(card).getByRole('group', {
+          name: 'Available on, for Firewatch',
+        })
+
+        expect(within(pills).getAllByTestId('CheckCircleIcon')).toHaveLength(1)
+      })
+    })
+
     describe('When the visitor searches for something that is not there', () => {
       it('Then they should see the empty message', async () => {
         await userEvent.type(screen.getByRole('searchbox'), 'qqqqqq')

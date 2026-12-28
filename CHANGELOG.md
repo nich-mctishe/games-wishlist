@@ -12,6 +12,10 @@ All notable changes to this project are documented here. The format follows
   to 50, or 50 and over, using the same figure each card shows. Games IGDB has
   no time for are hidden while a band is chosen. It is kept in the address as
   `?hours=25-to-50`, so a filtered view can be linked.
+- A tick on a console's pill shows where you own the game itself, so it no
+  longer depends on colour. The green border still means you have the console.
+  Hovering or listening to a pill says it in words: "you own this game here",
+  or "you have the console, not this game".
 - Clicking a game opens a side panel with its cover, whether it is owned and
   played, its genres, IGDB synopsis and time to beat (quick run, normal pace,
   everything), and pills for the consoles it is owned on and available on (green: you own the console, blue: it is on your wishlist). The

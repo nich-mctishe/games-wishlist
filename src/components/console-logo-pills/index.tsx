@@ -1,5 +1,7 @@
+import CheckCircleIcon from '@mui/icons-material/CheckCircle'
 import Box from '@mui/material/Box'
 import Stack from '@mui/material/Stack'
+import { describeConsolePill } from '../../lib/view/describe-console-pill'
 import { listGameConsoleGroups } from '../../lib/view/list-game-console-groups'
 import type { Console } from '../../types/wishlist/console'
 import type { Game } from '../../types/wishlist/game'
@@ -11,9 +13,10 @@ type ConsoleLogoPillsProps = {
 }
 
 // Logos only, to keep a card quiet. The border says whether you own the
-// console (green) or still want it (blue); a tint marks where the game itself
-// is owned. Each pill is named for screen readers, since the logo alone is
-// only a picture.
+// console (green) or still want it (blue). Where you own the game itself the
+// pill is tinted and carries a tick, so that does not depend on colour. Each
+// pill is named in words for screen readers and as a tooltip, since the logo
+// alone is only a picture.
 export function ConsoleLogoPills({ game, consoles }: ConsoleLogoPillsProps) {
   const groups = listGameConsoleGroups(game, consoles)
   const ownedHere = new Set(
@@ -30,9 +33,11 @@ export function ConsoleLogoPills({ game, consoles }: ConsoleLogoPillsProps) {
       sx={{ flexWrap: 'wrap', gap: 0.75, mt: 1.5 }}
     >
       {available.consoles.map(({ slug, label, consoleOwned }) => {
-        const description = ownedHere.has(slug)
-          ? `${label}, game owned here`
-          : label
+        const gameOwnedHere = ownedHere.has(slug)
+        const description = describeConsolePill(
+          { slug, label, consoleOwned },
+          gameOwnedHere
+        )
 
         return (
           <Box
@@ -41,6 +46,7 @@ export function ConsoleLogoPills({ game, consoles }: ConsoleLogoPillsProps) {
             aria-label={description}
             title={description}
             sx={{
+              position: 'relative',
               display: 'flex',
               alignItems: 'center',
               px: 1,
@@ -48,10 +54,25 @@ export function ConsoleLogoPills({ game, consoles }: ConsoleLogoPillsProps) {
               border: 2,
               borderRadius: 999,
               borderColor: consoleOwned ? 'success.main' : 'primary.main',
-              bgcolor: ownedHere.has(slug) ? 'action.selected' : 'transparent',
+              bgcolor: gameOwnedHere ? 'action.selected' : 'transparent',
             }}
           >
             <ConsoleIcon slug={slug} size={20} />
+            {gameOwnedHere && (
+              <CheckCircleIcon
+                sx={{
+                  position: 'absolute',
+                  top: -8,
+                  right: -6,
+                  fontSize: 16,
+                  color: 'success.main',
+                  // A ring in the page colour keeps the tick clear of the
+                  // border behind it.
+                  bgcolor: 'background.paper',
+                  borderRadius: '50%',
+                }}
+              />
+            )}
           </Box>
         )
       })}

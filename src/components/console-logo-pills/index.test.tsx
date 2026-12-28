@@ -1,5 +1,5 @@
 import { createTheme } from '@mui/material/styles'
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import { buildConsole } from '../../testing/build-console'
 import { buildGame } from '../../testing/build-game'
 import { ConsoleLogoPills } from './index'
@@ -38,21 +38,31 @@ describe('Testing <ConsoleLogoPills game:Game consoles:Console[]>', () => {
         expect(screen.getAllByRole('img').map((pill) =>
           pill.getAttribute('aria-label'))).toEqual([
           'PlayStation 5 (wishlist)',
-          'PlayStation 4',
-          'Mac, game owned here',
+          'PlayStation 4: you have the console, not this game',
+          'Mac: you own this game here',
         ])
       })
 
       it('And each pill should carry its name as a tooltip too', () => {
         expect(screen.getByRole('img', { name: 'PlayStation 5 (wishlist)' }))
           .toHaveAttribute('title', 'PlayStation 5 (wishlist)')
+        expect(screen.getByRole('img', { name: 'Mac: you own this game here' }))
+          .toHaveAttribute('title', 'Mac: you own this game here')
+      })
+
+      it('And only the console where the game is owned should carry a tick', () => {
+        expect(screen.getAllByTestId('CheckCircleIcon')).toHaveLength(1)
+        expect(within(screen.getByRole('img', {
+          name: 'Mac: you own this game here',
+        })).getByTestId('CheckCircleIcon')).toBeInTheDocument()
       })
 
       it('And the border should be blue for a wishlist console and green for an owned one', () => {
         expect(screen.getByRole('img', { name: 'PlayStation 5 (wishlist)' }))
           .toHaveStyle({ borderColor: palette.primary.main })
-        expect(screen.getByRole('img', { name: 'PlayStation 4' }))
-          .toHaveStyle({ borderColor: palette.success.main })
+        expect(screen.getByRole('img', {
+          name: 'PlayStation 4: you have the console, not this game',
+        })).toHaveStyle({ borderColor: palette.success.main })
       })
     })
   })
@@ -69,7 +79,9 @@ describe('Testing <ConsoleLogoPills game:Game consoles:Console[]>', () => {
 
         expect(screen.getByRole('img', { name: 'PlayStation 5 (wishlist)' }))
           .toBeInTheDocument()
-        expect(screen.queryByRole('img', { name: /game owned here/ }))
+        expect(screen.queryByRole('img', { name: /you own this game here/ }))
+          .not.toBeInTheDocument()
+        expect(screen.queryByTestId('CheckCircleIcon'))
           .not.toBeInTheDocument()
       })
     })
